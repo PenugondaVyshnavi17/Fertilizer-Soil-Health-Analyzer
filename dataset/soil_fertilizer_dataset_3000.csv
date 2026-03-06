@@ -1,0 +1,3001 @@
+N,P,K,temperature,humidity,ph,rainfall,soil_type,region,crop,fertilizer
+35,28,39,39,53,5.3,100,Loamy,Telangana,Groundnut,Urea
+35,36,30,21,92,6.4,105,Sandy,Haryana,Groundnut,Urea
+90,75,15,32,92,7.1,243,Clay,Karnataka,Maize,MOP
+20,14,70,29,70,6.4,299,Clay,Kerala,Groundnut,Urea
+53,35,34,32,78,6.1,314,Silty,Tamil Nadu,Rice,Balanced NPK
+108,38,53,32,70,7.3,179,Silty,Gujarat,Maize,Balanced NPK
+25,41,19,25,72,7.2,228,Loamy,Gujarat,Cotton,Urea
+31,66,28,25,90,6.0,172,Loamy,Haryana,Wheat,Urea
+20,27,34,18,55,5.4,248,Sandy,Tamil Nadu,Maize,Urea
+56,41,27,22,77,7.1,95,Loamy,Rajasthan,Wheat,MOP
+58,64,46,31,90,6.7,271,Clay,Punjab,Rice,Balanced NPK
+101,40,17,39,92,7.1,268,Silty,Punjab,Millets,MOP
+13,10,79,38,87,7.3,118,Sandy,Punjab,Cotton,Urea
+98,13,5,18,81,7.1,195,Sandy,Kerala,Wheat,DAP
+113,28,51,34,40,5.4,118,Clay,Punjab,Millets,DAP
+112,53,69,21,78,5.6,224,Loamy,Karnataka,Cotton,Balanced NPK
+107,77,35,37,44,4.7,56,Silty,Tamil Nadu,Millets,Lime
+49,60,55,21,40,4.9,288,Silty,Kerala,Wheat,Lime
+49,13,69,35,47,6.5,162,Loamy,Gujarat,Wheat,DAP
+79,54,42,37,94,4.8,129,Clay,Haryana,Rice,Lime
+110,21,52,32,44,5.8,135,Sandy,Kerala,Groundnut,DAP
+85,75,13,21,77,6.0,201,Loamy,Telangana,Wheat,MOP
+12,69,71,25,77,7.4,232,Loamy,Gujarat,Groundnut,Urea
+93,44,35,24,88,5.5,166,Clay,West Bengal,Wheat,Balanced NPK
+43,68,18,38,40,6.7,238,Loamy,Karnataka,Maize,MOP
+107,27,61,35,55,6.1,341,Loamy,Kerala,Rice,DAP
+50,30,6,29,70,4.9,86,Sandy,Karnataka,Cotton,MOP
+38,24,23,29,48,4.6,299,Clay,Rajasthan,Groundnut,Urea
+32,59,21,37,78,7.0,301,Clay,Kerala,Groundnut,Urea
+46,30,47,34,45,5.3,222,Silty,Kerala,Cotton,Lime
+33,53,57,33,82,5.1,116,Sandy,Gujarat,Millets,Urea
+12,13,17,31,61,7.4,346,Silty,Karnataka,Millets,Urea
+52,8,32,40,59,7.1,227,Sandy,Tamil Nadu,Maize,DAP
+39,70,35,39,69,6.4,157,Silty,Kerala,Groundnut,Urea
+15,65,27,18,43,7.5,347,Clay,Karnataka,Wheat,Urea
+39,61,5,39,43,5.9,286,Silty,Gujarat,Millets,Urea
+105,60,37,24,47,6.4,223,Sandy,West Bengal,Maize,Balanced NPK
+113,19,56,30,51,6.1,77,Clay,Haryana,Millets,DAP
+105,68,79,22,84,6.3,83,Loamy,Gujarat,Millets,Balanced NPK
+100,67,56,39,71,6.1,308,Silty,Haryana,Maize,Balanced NPK
+53,41,60,18,77,6.3,222,Loamy,Telangana,Wheat,Balanced NPK
+60,40,35,23,86,6.3,126,Silty,Gujarat,Cotton,Balanced NPK
+72,54,26,21,68,4.5,223,Clay,Telangana,Cotton,MOP
+73,64,55,34,51,5.0,286,Sandy,Haryana,Millets,Lime
+97,18,7,26,42,7.2,174,Silty,Kerala,Millets,DAP
+24,9,50,23,42,6.6,81,Loamy,Punjab,Rice,Urea
+69,48,55,28,90,7.1,268,Clay,Haryana,Cotton,Balanced NPK
+109,28,80,27,61,5.4,119,Silty,Haryana,Groundnut,DAP
+37,34,23,25,95,6.3,286,Silty,Punjab,Rice,Urea
+61,39,78,27,77,7.0,214,Sandy,Telangana,Maize,Balanced NPK
+90,9,70,20,83,5.0,250,Clay,West Bengal,Rice,DAP
+55,30,30,18,50,6.7,240,Silty,Punjab,Wheat,Balanced NPK
+108,32,65,37,57,5.9,147,Clay,Rajasthan,Millets,Balanced NPK
+24,74,22,27,85,5.0,299,Sandy,Gujarat,Rice,Urea
+70,56,36,32,81,5.7,283,Loamy,Punjab,Rice,Balanced NPK
+31,28,12,31,65,5.3,101,Loamy,West Bengal,Rice,Urea
+67,71,62,24,57,6.6,166,Loamy,Gujarat,Wheat,Balanced NPK
+42,9,9,26,64,7.0,303,Silty,Rajasthan,Cotton,DAP
+46,44,9,28,73,6.5,215,Loamy,Haryana,Maize,MOP
+109,24,54,34,80,4.7,231,Clay,West Bengal,Cotton,DAP
+46,36,33,19,87,7.0,260,Loamy,Tamil Nadu,Maize,Balanced NPK
+35,44,26,31,56,6.0,235,Loamy,Rajasthan,Rice,Urea
+33,6,30,19,62,5.0,97,Clay,Andhra Pradesh,Wheat,Urea
+42,49,72,33,47,7.5,313,Silty,Kerala,Wheat,Balanced NPK
+102,34,35,36,55,6.8,52,Silty,Andhra Pradesh,Millets,Balanced NPK
+61,48,51,22,53,5.4,301,Clay,Andhra Pradesh,Rice,Lime
+77,30,49,18,49,4.9,306,Sandy,Gujarat,Cotton,Lime
+15,64,78,31,81,6.1,154,Clay,Gujarat,Maize,Urea
+23,38,47,39,75,7.3,57,Sandy,Kerala,Maize,Urea
+102,26,20,28,71,6.3,181,Sandy,Telangana,Wheat,DAP
+66,48,35,31,63,5.1,97,Sandy,Rajasthan,Wheat,Lime
+75,38,56,29,73,7.3,139,Sandy,Gujarat,Groundnut,Balanced NPK
+40,53,42,37,95,5.5,276,Silty,Rajasthan,Cotton,Balanced NPK
+27,19,27,26,44,5.1,108,Loamy,Karnataka,Wheat,Urea
+88,7,13,31,65,5.9,220,Loamy,Punjab,Millets,DAP
+54,62,70,23,61,6.6,99,Silty,Haryana,Millets,Balanced NPK
+87,28,69,34,55,4.7,70,Silty,Gujarat,Millets,DAP
+18,17,33,34,48,6.9,180,Loamy,Andhra Pradesh,Groundnut,Urea
+15,77,43,33,59,4.9,190,Sandy,Haryana,Maize,Urea
+37,63,62,34,62,6.3,122,Silty,Karnataka,Groundnut,Urea
+108,34,55,31,68,5.0,305,Clay,Rajasthan,Wheat,Lime
+61,54,14,37,73,5.2,154,Loamy,Telangana,Groundnut,MOP
+109,14,51,25,92,6.9,346,Clay,West Bengal,Groundnut,DAP
+60,70,72,37,81,5.4,205,Sandy,West Bengal,Wheat,Lime
+17,23,27,32,71,6.0,344,Silty,Karnataka,Rice,Urea
+30,71,32,27,65,5.4,197,Clay,Karnataka,Cotton,Urea
+105,41,38,38,91,7.2,113,Loamy,West Bengal,Groundnut,Balanced NPK
+16,6,6,40,59,4.6,279,Loamy,Andhra Pradesh,Wheat,Urea
+84,60,6,29,95,5.0,342,Silty,Haryana,Maize,MOP
+25,51,63,29,71,5.4,132,Silty,Punjab,Millets,Urea
+35,8,5,27,69,5.3,215,Loamy,Tamil Nadu,Rice,Urea
+30,30,32,19,54,5.0,107,Sandy,Tamil Nadu,Rice,Urea
+18,40,5,31,81,4.8,311,Sandy,Kerala,Cotton,Urea
+51,36,18,19,47,5.7,199,Sandy,West Bengal,Wheat,MOP
+59,71,5,28,71,4.7,238,Loamy,Andhra Pradesh,Groundnut,MOP
+49,65,18,33,89,5.4,169,Clay,Gujarat,Groundnut,MOP
+114,67,59,33,69,6.8,250,Clay,Gujarat,Rice,Balanced NPK
+120,69,8,36,50,6.7,186,Silty,Andhra Pradesh,Maize,MOP
+57,17,76,40,83,6.6,296,Sandy,West Bengal,Wheat,DAP
+79,22,71,32,64,6.7,90,Loamy,West Bengal,Cotton,DAP
+21,33,34,32,81,6.0,151,Silty,Karnataka,Millets,Urea
+69,56,29,18,49,5.0,279,Loamy,Punjab,Rice,MOP
+120,9,34,22,91,6.5,123,Loamy,Rajasthan,Rice,DAP
+84,64,10,32,43,6.7,145,Clay,Tamil Nadu,Rice,MOP
+86,45,10,28,59,6.0,207,Clay,West Bengal,Maize,MOP
+20,46,46,34,48,7.3,144,Silty,Gujarat,Millets,Urea
+85,57,75,40,93,5.4,134,Clay,Kerala,Groundnut,Lime
+15,75,68,34,52,6.4,109,Sandy,West Bengal,Groundnut,Urea
+27,34,76,36,53,6.4,142,Silty,Punjab,Millets,Urea
+54,56,7,30,77,6.0,181,Clay,Rajasthan,Cotton,MOP
+48,48,27,24,42,6.0,249,Sandy,Tamil Nadu,Groundnut,MOP
+36,64,66,18,67,6.7,56,Loamy,Tamil Nadu,Rice,Urea
+13,30,26,34,67,5.9,339,Loamy,Haryana,Rice,Urea
+17,37,10,28,70,4.6,65,Loamy,Gujarat,Rice,Urea
+111,48,56,21,61,5.1,265,Clay,Rajasthan,Millets,Lime
+77,61,6,36,52,5.7,242,Clay,Andhra Pradesh,Maize,MOP
+26,47,28,30,86,5.7,57,Loamy,Gujarat,Cotton,Urea
+78,57,26,26,70,7.0,66,Clay,Haryana,Cotton,MOP
+92,77,43,40,54,5.2,326,Loamy,Haryana,Rice,Lime
+118,16,43,40,87,6.7,245,Clay,Rajasthan,Wheat,DAP
+71,70,42,35,53,7.5,163,Loamy,West Bengal,Millets,Balanced NPK
+58,42,29,27,65,5.7,273,Silty,Rajasthan,Maize,MOP
+115,63,13,19,51,6.4,337,Sandy,West Bengal,Maize,MOP
+15,25,25,31,88,4.9,259,Clay,Rajasthan,Millets,Urea
+75,72,75,26,64,7.1,254,Sandy,Rajasthan,Wheat,Balanced NPK
+69,24,31,29,94,5.6,200,Loamy,Karnataka,Millets,DAP
+70,7,36,18,43,6.4,289,Silty,Andhra Pradesh,Cotton,DAP
+113,19,11,33,65,5.0,243,Clay,West Bengal,Wheat,DAP
+120,44,20,33,53,5.4,102,Loamy,West Bengal,Cotton,MOP
+61,58,71,28,74,6.3,115,Loamy,Karnataka,Millets,Balanced NPK
+70,42,52,39,62,7.1,345,Clay,Kerala,Cotton,Balanced NPK
+15,77,10,24,89,7.4,190,Silty,Gujarat,Millets,Urea
+18,41,62,30,73,4.9,79,Clay,Andhra Pradesh,Cotton,Urea
+75,57,75,22,52,5.0,136,Loamy,Tamil Nadu,Cotton,Lime
+95,60,11,39,71,5.5,342,Sandy,Gujarat,Wheat,MOP
+43,54,32,28,61,5.9,266,Silty,Telangana,Wheat,Balanced NPK
+20,12,22,21,55,4.7,302,Clay,Haryana,Millets,Urea
+90,27,38,30,88,7.4,169,Loamy,Gujarat,Wheat,DAP
+70,47,52,22,45,6.4,315,Clay,Andhra Pradesh,Maize,Balanced NPK
+34,44,10,30,81,5.8,279,Loamy,Telangana,Millets,Urea
+69,40,31,37,75,5.1,139,Loamy,Gujarat,Millets,Lime
+11,62,38,18,55,6.7,97,Loamy,Kerala,Rice,Urea
+83,13,68,21,81,6.6,323,Clay,Haryana,Maize,DAP
+48,17,37,19,82,4.9,226,Sandy,Gujarat,Maize,DAP
+114,78,13,32,49,6.4,82,Clay,Tamil Nadu,Cotton,MOP
+63,55,54,20,73,6.2,88,Loamy,Punjab,Rice,Balanced NPK
+118,16,75,38,71,6.8,135,Sandy,Kerala,Millets,DAP
+10,29,52,18,60,6.6,145,Loamy,Andhra Pradesh,Wheat,Urea
+31,44,40,21,90,6.7,168,Clay,West Bengal,Maize,Urea
+28,76,14,21,43,4.8,111,Loamy,Punjab,Groundnut,Urea
+61,31,56,37,40,7.5,155,Loamy,Andhra Pradesh,Groundnut,Balanced NPK
+101,67,43,19,79,4.9,94,Clay,Telangana,Cotton,Lime
+85,72,59,22,76,5.2,136,Sandy,Kerala,Cotton,Lime
+45,69,27,28,45,6.9,88,Sandy,Rajasthan,Cotton,MOP
+85,5,28,32,50,7.4,120,Clay,Karnataka,Cotton,DAP
+26,64,43,21,95,6.2,97,Sandy,Haryana,Maize,Urea
+97,57,37,25,44,6.9,188,Loamy,Rajasthan,Maize,Balanced NPK
+103,59,41,40,42,5.5,321,Loamy,West Bengal,Millets,Balanced NPK
+80,16,43,33,89,6.8,262,Clay,Tamil Nadu,Maize,DAP
+47,52,69,28,88,7.3,308,Silty,Telangana,Cotton,Balanced NPK
+83,23,17,19,40,4.8,112,Sandy,Karnataka,Wheat,DAP
+100,50,76,18,69,6.4,304,Sandy,Rajasthan,Millets,Balanced NPK
+99,29,18,31,54,4.5,237,Silty,West Bengal,Cotton,DAP
+47,67,16,31,49,6.7,136,Loamy,Kerala,Groundnut,MOP
+103,78,67,36,54,7.3,230,Clay,West Bengal,Groundnut,Balanced NPK
+10,28,18,27,92,4.9,326,Silty,Tamil Nadu,Cotton,Urea
+112,36,53,35,85,7.0,328,Silty,Gujarat,Groundnut,Balanced NPK
+112,27,25,31,66,7.4,155,Silty,Punjab,Cotton,DAP
+46,74,69,31,69,6.1,188,Clay,Kerala,Millets,Balanced NPK
+39,66,20,20,73,6.7,144,Clay,Gujarat,Maize,Urea
+68,43,70,20,61,7.0,319,Sandy,Rajasthan,Millets,Balanced NPK
+38,36,17,39,71,7.2,52,Sandy,Haryana,Groundnut,Urea
+116,54,18,25,68,7.4,337,Silty,West Bengal,Cotton,MOP
+49,12,53,32,80,4.6,96,Silty,Kerala,Wheat,DAP
+61,44,13,24,52,5.9,325,Clay,Tamil Nadu,Rice,MOP
+23,57,47,35,47,5.9,241,Loamy,Gujarat,Millets,Urea
+116,69,6,25,79,5.3,157,Clay,Telangana,Millets,MOP
+10,59,23,20,72,5.0,307,Sandy,Punjab,Cotton,Urea
+101,53,47,39,54,7.3,296,Clay,Rajasthan,Wheat,Balanced NPK
+110,10,63,28,84,6.6,217,Silty,Rajasthan,Groundnut,DAP
+72,22,45,39,62,6.4,87,Clay,Gujarat,Cotton,DAP
+63,27,5,38,72,6.5,262,Silty,Telangana,Groundnut,DAP
+98,75,64,19,48,6.9,209,Clay,Haryana,Cotton,Balanced NPK
+98,68,41,18,44,5.9,206,Loamy,Punjab,Rice,Balanced NPK
+93,11,11,40,60,4.8,248,Loamy,Andhra Pradesh,Cotton,DAP
+96,64,50,40,70,4.6,345,Clay,Rajasthan,Millets,Lime
+90,49,78,28,63,5.3,215,Sandy,Punjab,Wheat,Lime
+49,5,28,20,65,6.1,304,Clay,Gujarat,Rice,DAP
+77,38,63,38,71,4.9,205,Clay,Punjab,Wheat,Lime
+16,28,37,36,88,6.9,72,Clay,Rajasthan,Rice,Urea
+62,21,64,33,82,6.5,154,Loamy,Gujarat,Groundnut,DAP
+26,79,54,26,71,6.3,287,Sandy,Tamil Nadu,Rice,Urea
+89,9,32,26,42,5.3,140,Loamy,Haryana,Millets,DAP
+71,55,14,31,90,6.0,220,Clay,Punjab,Millets,MOP
+91,55,58,28,52,6.1,344,Clay,Karnataka,Millets,Balanced NPK
+15,7,33,25,60,5.2,190,Loamy,Telangana,Groundnut,Urea
+82,55,56,19,46,5.6,194,Loamy,Rajasthan,Groundnut,Balanced NPK
+84,45,72,22,47,6.5,286,Loamy,Tamil Nadu,Rice,Balanced NPK
+23,15,35,40,43,5.8,263,Clay,Rajasthan,Cotton,Urea
+86,18,25,28,44,4.7,258,Clay,Rajasthan,Maize,DAP
+43,26,7,34,55,6.1,65,Silty,Tamil Nadu,Groundnut,DAP
+36,45,74,22,90,5.7,235,Clay,West Bengal,Rice,Urea
+78,40,45,35,58,6.8,127,Clay,West Bengal,Maize,Balanced NPK
+116,76,76,26,90,4.7,342,Clay,Telangana,Cotton,Lime
+74,77,64,22,95,5.7,230,Loamy,Punjab,Millets,Balanced NPK
+118,12,60,20,58,6.9,119,Loamy,Tamil Nadu,Millets,DAP
+61,21,21,18,52,6.7,98,Clay,Gujarat,Rice,DAP
+93,61,32,33,81,4.5,232,Sandy,Kerala,Wheat,Lime
+95,17,61,37,70,7.1,187,Clay,Tamil Nadu,Millets,DAP
+30,10,54,20,48,5.0,231,Silty,Rajasthan,Millets,Urea
+21,41,29,21,79,6.2,134,Loamy,West Bengal,Wheat,Urea
+108,14,61,29,82,6.7,157,Sandy,Telangana,Rice,DAP
+49,34,40,36,47,5.1,162,Sandy,West Bengal,Rice,Lime
+36,11,77,31,66,7.0,163,Silty,Karnataka,Rice,Urea
+34,13,66,38,95,6.5,64,Clay,Telangana,Wheat,Urea
+119,49,28,19,62,5.0,129,Silty,Telangana,Wheat,MOP
+36,43,51,40,59,6.0,146,Loamy,Telangana,Rice,Urea
+48,71,37,39,94,6.5,339,Sandy,Kerala,Rice,Balanced NPK
+96,63,19,24,92,6.9,337,Clay,Karnataka,Rice,MOP
+36,34,30,21,65,4.7,93,Clay,Telangana,Rice,Urea
+10,27,24,28,59,7.4,164,Silty,Rajasthan,Rice,Urea
+51,48,14,19,93,6.5,289,Loamy,Tamil Nadu,Millets,MOP
+99,33,40,39,72,7.5,159,Silty,Karnataka,Wheat,Balanced NPK
+27,52,17,39,77,6.6,148,Clay,Punjab,Maize,Urea
+55,12,79,34,46,6.4,346,Clay,Kerala,Millets,DAP
+104,35,57,37,48,5.2,315,Silty,Tamil Nadu,Wheat,Lime
+21,47,9,19,56,6.3,309,Loamy,Telangana,Rice,Urea
+61,6,40,33,87,5.2,135,Loamy,Kerala,Groundnut,DAP
+98,78,49,36,82,5.6,94,Sandy,Andhra Pradesh,Groundnut,Balanced NPK
+74,70,23,28,76,5.3,83,Loamy,Haryana,Maize,MOP
+37,38,52,30,71,6.1,59,Sandy,Kerala,Maize,Urea
+51,38,69,38,53,5.6,199,Silty,Haryana,Maize,Balanced NPK
+51,17,15,31,43,5.2,128,Clay,Tamil Nadu,Groundnut,DAP
+21,38,46,34,81,6.5,272,Clay,West Bengal,Groundnut,Urea
+47,79,10,39,60,4.6,191,Silty,Haryana,Wheat,MOP
+115,68,52,40,42,6.7,340,Clay,Haryana,Rice,Balanced NPK
+88,20,7,27,58,6.8,251,Sandy,Gujarat,Millets,DAP
+58,5,78,33,75,5.2,215,Silty,Rajasthan,Groundnut,DAP
+89,33,46,40,41,6.2,159,Loamy,Karnataka,Cotton,Balanced NPK
+34,29,12,30,76,7.4,287,Silty,Karnataka,Groundnut,Urea
+80,59,75,29,45,5.4,129,Loamy,Haryana,Groundnut,Lime
+49,57,57,20,81,6.1,151,Loamy,Kerala,Maize,Balanced NPK
+111,12,12,38,63,4.8,162,Silty,West Bengal,Cotton,DAP
+111,13,9,36,72,7.3,189,Clay,Karnataka,Millets,DAP
+103,26,29,18,50,5.3,283,Silty,West Bengal,Wheat,DAP
+88,71,73,38,59,7.2,213,Silty,Andhra Pradesh,Rice,Balanced NPK
+18,19,76,35,74,5.9,266,Clay,Andhra Pradesh,Rice,Urea
+82,70,64,33,57,5.4,350,Sandy,Gujarat,Rice,Lime
+29,49,73,35,42,7.3,318,Silty,Rajasthan,Rice,Urea
+92,14,56,21,60,6.5,206,Sandy,Tamil Nadu,Rice,DAP
+81,47,42,31,92,6.7,336,Clay,Karnataka,Cotton,Balanced NPK
+21,28,29,19,90,6.6,229,Clay,Haryana,Maize,Urea
+95,56,77,24,63,7.4,297,Loamy,Punjab,Maize,Balanced NPK
+117,25,73,39,59,6.0,111,Silty,West Bengal,Rice,DAP
+40,42,56,29,92,5.6,152,Loamy,Haryana,Millets,Balanced NPK
+44,66,26,28,65,4.5,320,Clay,West Bengal,Maize,MOP
+25,30,21,34,95,6.2,177,Sandy,Telangana,Wheat,Urea
+51,30,60,37,74,5.3,208,Loamy,Kerala,Millets,Lime
+37,34,51,24,62,6.9,284,Loamy,West Bengal,Millets,Urea
+107,80,68,38,90,5.9,63,Sandy,Kerala,Groundnut,Balanced NPK
+34,54,74,18,75,4.7,99,Clay,Telangana,Rice,Urea
+84,49,16,25,62,6.4,234,Loamy,Kerala,Millets,MOP
+37,7,39,38,77,4.7,60,Clay,West Bengal,Millets,Urea
+35,55,79,32,41,7.0,275,Silty,Telangana,Cotton,Urea
+86,74,18,36,44,6.6,169,Loamy,Andhra Pradesh,Cotton,MOP
+88,59,27,28,90,6.3,65,Clay,Karnataka,Maize,MOP
+53,27,56,31,46,7.4,102,Loamy,Rajasthan,Groundnut,DAP
+49,14,55,23,49,6.9,107,Clay,Tamil Nadu,Rice,DAP
+28,9,80,27,71,6.1,108,Silty,Karnataka,Groundnut,Urea
+48,73,77,25,67,4.8,85,Sandy,Kerala,Groundnut,Lime
+105,63,21,21,55,6.1,115,Loamy,Telangana,Wheat,MOP
+28,53,44,26,71,6.8,322,Silty,Rajasthan,Rice,Urea
+103,47,32,29,43,6.8,89,Loamy,Karnataka,Wheat,Balanced NPK
+72,58,63,34,71,4.8,269,Clay,Karnataka,Wheat,Lime
+93,33,63,33,55,5.3,204,Clay,West Bengal,Millets,Lime
+56,12,47,32,56,7.2,150,Sandy,Tamil Nadu,Groundnut,DAP
+43,60,80,37,89,5.7,185,Clay,Andhra Pradesh,Wheat,Balanced NPK
+79,41,17,36,94,4.9,140,Silty,Punjab,Wheat,MOP
+46,54,12,33,91,4.8,249,Clay,West Bengal,Millets,MOP
+81,10,29,29,51,6.5,226,Clay,Kerala,Millets,DAP
+43,44,51,38,51,4.7,121,Sandy,Rajasthan,Maize,Lime
+59,12,60,30,69,5.9,235,Silty,Gujarat,Groundnut,DAP
+84,43,44,23,95,7.2,126,Loamy,Punjab,Groundnut,Balanced NPK
+104,61,27,25,95,6.1,347,Clay,Tamil Nadu,Maize,MOP
+82,24,76,21,94,7.1,230,Loamy,Andhra Pradesh,Wheat,DAP
+92,26,14,40,92,6.6,230,Sandy,Karnataka,Maize,DAP
+22,30,28,37,57,6.4,97,Loamy,Andhra Pradesh,Groundnut,Urea
+31,75,6,32,92,5.3,85,Sandy,Tamil Nadu,Maize,Urea
+97,35,5,19,82,7.2,205,Clay,West Bengal,Maize,MOP
+78,9,17,37,51,6.1,242,Sandy,Punjab,Cotton,DAP
+11,73,39,30,76,6.5,181,Loamy,Rajasthan,Maize,Urea
+82,72,13,30,88,5.5,185,Silty,Karnataka,Groundnut,MOP
+78,43,51,22,95,7.2,116,Sandy,West Bengal,Groundnut,Balanced NPK
+15,44,5,25,60,6.7,314,Clay,Kerala,Rice,Urea
+28,53,70,22,52,5.9,159,Clay,Haryana,Wheat,Urea
+119,60,55,26,71,5.8,149,Loamy,Karnataka,Millets,Balanced NPK
+115,42,24,20,71,4.6,238,Sandy,Punjab,Maize,MOP
+38,11,43,21,46,5.9,128,Loamy,Haryana,Wheat,Urea
+102,17,23,31,48,5.8,212,Clay,Gujarat,Millets,DAP
+40,72,44,36,45,4.6,65,Loamy,Haryana,Rice,Lime
+70,53,70,30,49,6.0,225,Silty,Rajasthan,Maize,Balanced NPK
+89,74,33,36,93,5.2,325,Loamy,Haryana,Wheat,Lime
+77,77,63,25,63,5.0,168,Loamy,Kerala,Maize,Lime
+111,66,21,38,60,4.6,108,Loamy,Gujarat,Wheat,MOP
+24,11,9,40,89,5.3,79,Loamy,Tamil Nadu,Maize,Urea
+45,27,54,22,44,7.4,55,Sandy,Andhra Pradesh,Maize,DAP
+30,64,34,32,92,7.4,291,Silty,Punjab,Rice,Urea
+10,5,61,29,64,7.2,122,Sandy,Andhra Pradesh,Maize,Urea
+78,42,22,35,66,6.4,231,Clay,Punjab,Maize,MOP
+58,30,73,30,51,6.3,176,Clay,Telangana,Millets,Balanced NPK
+104,13,59,40,57,6.7,338,Loamy,Telangana,Cotton,DAP
+104,67,6,28,64,5.7,252,Clay,Telangana,Maize,MOP
+32,39,15,29,80,6.6,167,Loamy,Rajasthan,Millets,Urea
+52,57,79,22,40,4.9,274,Loamy,Haryana,Rice,Lime
+61,50,32,18,62,7.5,60,Silty,Haryana,Rice,Balanced NPK
+99,6,76,33,50,6.4,331,Silty,Andhra Pradesh,Maize,DAP
+120,53,29,31,76,5.3,95,Loamy,Gujarat,Rice,MOP
+37,30,9,39,73,4.6,176,Sandy,Haryana,Cotton,Urea
+19,73,22,33,95,4.7,279,Sandy,Tamil Nadu,Groundnut,Urea
+116,38,31,30,50,7.5,228,Silty,Andhra Pradesh,Millets,Balanced NPK
+86,64,54,18,92,7.4,277,Loamy,Haryana,Rice,Balanced NPK
+13,53,63,37,94,7.1,173,Loamy,Telangana,Wheat,Urea
+23,73,72,22,41,6.9,260,Silty,Andhra Pradesh,Maize,Urea
+102,57,60,30,54,6.4,208,Sandy,Rajasthan,Rice,Balanced NPK
+72,10,9,32,85,4.9,260,Loamy,Rajasthan,Cotton,DAP
+13,27,27,20,49,5.1,174,Sandy,Rajasthan,Rice,Urea
+44,64,52,22,93,7.0,190,Sandy,Telangana,Groundnut,Balanced NPK
+34,15,63,27,66,7.3,99,Clay,Gujarat,Rice,Urea
+23,10,68,23,53,5.1,126,Sandy,Karnataka,Maize,Urea
+51,9,69,18,87,4.8,250,Loamy,Andhra Pradesh,Wheat,DAP
+38,80,6,27,86,5.5,184,Sandy,Gujarat,Wheat,Urea
+118,46,68,38,47,6.3,146,Sandy,Andhra Pradesh,Millets,Balanced NPK
+47,66,48,33,89,4.6,237,Silty,Gujarat,Millets,Lime
+44,29,60,22,92,5.5,334,Silty,Haryana,Millets,DAP
+107,47,27,30,53,5.6,108,Loamy,Gujarat,Groundnut,MOP
+104,7,22,33,83,5.0,279,Loamy,Rajasthan,Groundnut,DAP
+94,25,55,34,88,6.7,122,Loamy,Karnataka,Groundnut,DAP
+67,25,26,30,56,7.2,147,Sandy,Andhra Pradesh,Millets,DAP
+15,41,54,39,92,6.9,208,Loamy,Karnataka,Groundnut,Urea
+108,26,72,31,93,6.6,186,Sandy,Telangana,Millets,DAP
+103,59,71,18,88,6.8,203,Clay,Punjab,Millets,Balanced NPK
+25,77,74,37,61,6.6,270,Sandy,Gujarat,Rice,Urea
+14,20,53,33,60,5.2,221,Silty,Telangana,Millets,Urea
+69,78,56,19,93,7.1,332,Silty,Haryana,Groundnut,Balanced NPK
+49,35,38,22,54,5.1,90,Silty,Kerala,Wheat,Lime
+102,52,68,28,76,4.6,142,Silty,Haryana,Rice,Lime
+83,70,10,34,70,7.1,79,Sandy,Andhra Pradesh,Cotton,MOP
+16,69,56,19,53,5.5,125,Sandy,West Bengal,Groundnut,Urea
+87,26,10,18,43,6.1,332,Clay,Gujarat,Cotton,DAP
+92,47,63,35,54,5.9,60,Loamy,Karnataka,Maize,Balanced NPK
+34,6,26,36,90,5.9,350,Sandy,Rajasthan,Groundnut,Urea
+87,41,55,35,50,6.1,342,Loamy,Telangana,Wheat,Balanced NPK
+93,73,61,26,59,4.7,116,Clay,Tamil Nadu,Millets,Lime
+62,48,42,30,47,5.2,123,Loamy,Karnataka,Wheat,Lime
+62,69,28,19,54,6.6,159,Loamy,Telangana,Maize,MOP
+98,61,5,24,55,5.0,88,Clay,Rajasthan,Groundnut,MOP
+71,49,7,25,53,4.5,133,Sandy,Haryana,Rice,MOP
+105,73,28,27,95,7.2,325,Clay,West Bengal,Groundnut,MOP
+108,6,54,30,48,5.0,234,Sandy,Rajasthan,Millets,DAP
+10,60,9,40,80,5.0,228,Silty,Rajasthan,Rice,Urea
+99,40,65,22,60,7.0,153,Loamy,Kerala,Wheat,Balanced NPK
+60,9,52,20,48,6.9,120,Silty,Gujarat,Maize,DAP
+110,14,79,18,87,5.2,233,Clay,Haryana,Maize,DAP
+120,16,34,40,52,5.4,232,Clay,Haryana,Maize,DAP
+32,5,6,21,72,6.1,70,Clay,Punjab,Millets,Urea
+29,8,15,23,79,4.8,262,Loamy,Telangana,Rice,Urea
+40,53,48,18,77,6.2,163,Silty,Kerala,Wheat,Balanced NPK
+23,79,13,22,95,4.7,162,Clay,Tamil Nadu,Wheat,Urea
+117,40,23,23,82,6.7,139,Loamy,Karnataka,Wheat,MOP
+112,41,73,26,50,5.0,54,Sandy,Telangana,Rice,Lime
+84,46,48,30,89,5.5,335,Loamy,Rajasthan,Millets,Balanced NPK
+28,23,57,21,71,6.0,82,Sandy,Kerala,Wheat,Urea
+13,42,76,35,89,6.2,317,Sandy,Gujarat,Groundnut,Urea
+107,80,19,29,93,4.7,317,Silty,Karnataka,Rice,MOP
+55,34,71,23,49,7.2,210,Sandy,Haryana,Maize,Balanced NPK
+38,5,47,18,90,6.7,136,Clay,Punjab,Groundnut,Urea
+115,59,71,32,51,4.7,179,Loamy,Rajasthan,Maize,Lime
+57,19,42,20,90,7.2,197,Clay,Rajasthan,Cotton,DAP
+25,74,35,18,55,7.2,314,Sandy,Tamil Nadu,Rice,Urea
+44,67,27,32,49,5.8,142,Clay,Rajasthan,Rice,MOP
+57,13,9,22,65,5.9,157,Clay,Tamil Nadu,Maize,DAP
+52,54,15,35,78,4.6,349,Clay,West Bengal,Millets,MOP
+14,40,73,21,74,5.4,220,Clay,Tamil Nadu,Rice,Urea
+108,58,35,28,45,5.8,111,Loamy,Karnataka,Cotton,Balanced NPK
+66,10,52,35,41,5.6,349,Sandy,Kerala,Maize,DAP
+113,6,36,36,62,6.4,110,Loamy,Andhra Pradesh,Groundnut,DAP
+104,80,36,39,67,7.5,269,Loamy,West Bengal,Wheat,Balanced NPK
+79,18,57,19,73,6.2,186,Silty,Andhra Pradesh,Groundnut,DAP
+89,53,39,28,63,7.0,169,Loamy,Karnataka,Rice,Balanced NPK
+87,48,53,22,67,6.3,109,Sandy,Gujarat,Cotton,Balanced NPK
+15,73,6,39,95,6.8,252,Clay,Rajasthan,Millets,Urea
+80,37,58,26,58,6.8,313,Sandy,Haryana,Groundnut,Balanced NPK
+19,11,12,27,82,6.1,253,Silty,Kerala,Wheat,Urea
+32,25,52,27,49,6.4,249,Silty,Gujarat,Maize,Urea
+58,26,22,39,79,7.0,232,Clay,Karnataka,Maize,DAP
+60,47,68,38,72,7.5,57,Sandy,West Bengal,Millets,Balanced NPK
+35,80,28,28,81,6.5,313,Loamy,Rajasthan,Wheat,Urea
+77,42,62,20,92,5.2,287,Sandy,Tamil Nadu,Rice,Lime
+74,56,22,33,57,6.4,294,Silty,Haryana,Groundnut,MOP
+98,79,67,20,74,6.3,188,Clay,West Bengal,Millets,Balanced NPK
+53,39,42,31,61,5.1,125,Loamy,West Bengal,Maize,Lime
+67,42,12,32,47,4.8,185,Clay,Tamil Nadu,Maize,MOP
+15,15,18,33,80,7.2,348,Silty,Andhra Pradesh,Wheat,Urea
+84,33,16,24,80,7.4,313,Sandy,Karnataka,Millets,MOP
+41,54,13,40,80,7.0,197,Sandy,Punjab,Wheat,MOP
+92,76,47,22,79,7.2,110,Sandy,West Bengal,Millets,Balanced NPK
+27,40,48,26,78,6.6,318,Silty,Kerala,Millets,Urea
+87,52,68,19,40,6.1,304,Clay,Rajasthan,Rice,Balanced NPK
+98,62,38,31,45,7.2,206,Silty,Kerala,Rice,Balanced NPK
+101,37,48,18,69,7.5,328,Clay,Karnataka,Groundnut,Balanced NPK
+64,27,8,28,43,6.2,293,Clay,Andhra Pradesh,Maize,DAP
+22,62,46,28,58,5.2,101,Clay,West Bengal,Groundnut,Urea
+79,48,7,27,63,6.3,135,Silty,Telangana,Cotton,MOP
+104,71,37,22,66,6.5,178,Sandy,Haryana,Millets,Balanced NPK
+74,11,32,24,53,4.7,345,Loamy,Tamil Nadu,Cotton,DAP
+17,74,68,37,69,4.6,300,Silty,Karnataka,Wheat,Urea
+37,63,13,21,87,7.4,120,Clay,Punjab,Rice,Urea
+12,21,80,22,88,7.0,81,Silty,Telangana,Cotton,Urea
+111,34,47,33,58,4.8,267,Clay,Rajasthan,Millets,Lime
+69,55,14,37,58,5.9,150,Silty,Haryana,Millets,MOP
+11,35,45,30,45,5.6,131,Sandy,Karnataka,Maize,Urea
+45,67,79,23,56,6.8,322,Silty,Karnataka,Millets,Balanced NPK
+11,72,28,20,79,6.8,210,Clay,Karnataka,Millets,Urea
+28,32,51,19,73,6.1,224,Loamy,Tamil Nadu,Maize,Urea
+82,23,34,29,64,4.6,281,Sandy,Rajasthan,Wheat,DAP
+30,72,26,31,62,5.8,280,Loamy,West Bengal,Cotton,Urea
+110,50,57,38,78,6.3,166,Sandy,Tamil Nadu,Groundnut,Balanced NPK
+80,7,74,22,69,5.6,109,Silty,Punjab,Millets,DAP
+101,69,79,34,95,5.9,125,Sandy,Andhra Pradesh,Groundnut,Balanced NPK
+17,27,55,39,41,7.1,68,Loamy,Rajasthan,Groundnut,Urea
+12,53,13,19,83,6.1,186,Loamy,Telangana,Maize,Urea
+53,73,5,26,69,6.6,252,Loamy,Kerala,Millets,MOP
+78,65,62,29,60,5.3,349,Sandy,Karnataka,Rice,Lime
+86,5,65,32,71,7.5,327,Sandy,Andhra Pradesh,Rice,DAP
+64,23,55,32,58,6.2,280,Loamy,Punjab,Wheat,DAP
+90,47,55,18,58,6.4,230,Silty,Karnataka,Maize,Balanced NPK
+45,45,47,18,51,7.2,342,Sandy,Gujarat,Groundnut,Balanced NPK
+22,6,64,38,44,5.3,135,Sandy,Haryana,Wheat,Urea
+55,12,65,20,89,5.3,294,Sandy,Kerala,Millets,DAP
+93,9,18,27,67,7.3,133,Silty,Haryana,Cotton,DAP
+42,58,49,35,58,6.4,161,Silty,Rajasthan,Rice,Balanced NPK
+14,64,17,20,74,5.6,343,Silty,Tamil Nadu,Cotton,Urea
+94,43,39,30,58,7.4,54,Sandy,Telangana,Cotton,Balanced NPK
+65,65,17,36,90,7.0,270,Loamy,Andhra Pradesh,Wheat,MOP
+109,78,74,33,68,6.6,256,Silty,Karnataka,Groundnut,Balanced NPK
+74,67,21,25,82,5.1,211,Clay,Rajasthan,Wheat,MOP
+77,77,62,26,70,6.3,263,Sandy,Kerala,Groundnut,Balanced NPK
+13,42,79,30,52,6.1,188,Silty,West Bengal,Maize,Urea
+79,20,20,27,59,4.6,50,Silty,Telangana,Millets,DAP
+64,10,64,36,81,6.7,225,Sandy,West Bengal,Rice,DAP
+82,7,37,39,50,6.8,338,Sandy,Rajasthan,Millets,DAP
+120,42,75,37,80,6.6,195,Loamy,Andhra Pradesh,Cotton,Balanced NPK
+47,59,64,31,55,7.5,289,Loamy,Punjab,Rice,Balanced NPK
+58,53,36,39,69,6.6,305,Clay,Kerala,Cotton,Balanced NPK
+27,14,71,39,71,6.5,339,Loamy,Punjab,Groundnut,Urea
+107,77,51,35,57,5.1,224,Sandy,Telangana,Maize,Lime
+114,77,68,27,82,7.2,287,Clay,Karnataka,Cotton,Balanced NPK
+10,60,66,31,73,5.4,102,Silty,Kerala,Maize,Urea
+103,47,62,31,77,5.3,140,Loamy,Tamil Nadu,Cotton,Lime
+120,23,14,39,73,7.2,320,Loamy,Punjab,Millets,DAP
+73,71,23,25,53,6.5,240,Sandy,Andhra Pradesh,Wheat,MOP
+89,75,7,33,41,7.5,203,Clay,Tamil Nadu,Wheat,MOP
+91,74,65,18,89,6.4,225,Sandy,West Bengal,Rice,Balanced NPK
+18,73,51,31,53,7.2,90,Silty,Karnataka,Maize,Urea
+88,35,47,29,58,6.9,99,Clay,Punjab,Wheat,Balanced NPK
+118,16,79,19,91,4.9,56,Loamy,Gujarat,Maize,DAP
+20,11,43,23,78,4.7,270,Silty,Rajasthan,Millets,Urea
+52,16,64,33,93,5.3,172,Loamy,Rajasthan,Maize,DAP
+102,15,62,22,88,7.4,253,Loamy,Tamil Nadu,Wheat,DAP
+88,73,64,28,72,7.4,68,Clay,Haryana,Groundnut,Balanced NPK
+13,8,29,18,90,5.0,59,Loamy,Andhra Pradesh,Cotton,Urea
+95,37,78,18,54,5.4,198,Loamy,Haryana,Millets,Lime
+93,68,65,39,66,4.6,85,Clay,Haryana,Millets,Lime
+29,48,77,20,78,6.3,296,Loamy,Karnataka,Maize,Urea
+103,53,30,38,94,5.4,137,Clay,Punjab,Wheat,Lime
+100,6,22,26,63,6.0,309,Loamy,Andhra Pradesh,Wheat,DAP
+56,50,20,38,78,6.2,216,Silty,Andhra Pradesh,Cotton,MOP
+50,13,47,26,85,6.5,119,Sandy,Andhra Pradesh,Wheat,DAP
+103,76,17,20,94,5.6,177,Loamy,Kerala,Millets,MOP
+94,27,21,21,61,7.1,167,Clay,Rajasthan,Cotton,DAP
+13,13,29,24,89,5.1,344,Loamy,West Bengal,Groundnut,Urea
+15,63,44,22,84,6.6,252,Sandy,Haryana,Wheat,Urea
+24,20,45,20,76,6.4,211,Sandy,Rajasthan,Cotton,Urea
+24,49,35,18,88,4.7,318,Loamy,Rajasthan,Wheat,Urea
+108,74,54,37,75,5.7,281,Loamy,Andhra Pradesh,Groundnut,Balanced NPK
+53,16,25,21,40,5.0,256,Clay,Telangana,Cotton,DAP
+15,11,34,20,69,4.8,188,Sandy,Punjab,Groundnut,Urea
+87,36,61,40,53,5.6,106,Clay,Andhra Pradesh,Millets,Balanced NPK
+85,35,50,22,47,6.3,79,Loamy,Karnataka,Maize,Balanced NPK
+23,44,57,36,40,6.0,260,Silty,Punjab,Cotton,Urea
+60,37,75,33,55,6.9,218,Loamy,Gujarat,Millets,Balanced NPK
+85,19,50,32,79,4.9,304,Clay,Punjab,Wheat,DAP
+82,14,76,38,81,7.0,103,Silty,Gujarat,Cotton,DAP
+18,21,68,23,82,7.0,293,Silty,West Bengal,Millets,Urea
+62,55,77,24,75,6.0,161,Clay,Haryana,Cotton,Balanced NPK
+39,42,28,20,76,7.3,203,Loamy,Gujarat,Rice,Urea
+93,51,73,32,45,5.4,137,Clay,Haryana,Millets,Lime
+92,79,73,32,87,5.4,51,Sandy,Kerala,Groundnut,Lime
+90,24,54,21,75,5.1,316,Clay,Karnataka,Millets,DAP
+17,8,39,19,86,5.5,189,Loamy,Tamil Nadu,Groundnut,Urea
+71,75,58,28,46,5.1,106,Loamy,Karnataka,Cotton,Lime
+61,6,61,32,73,7.2,79,Loamy,Telangana,Maize,DAP
+94,37,34,34,77,5.9,185,Loamy,Telangana,Groundnut,Balanced NPK
+71,65,69,25,70,5.5,74,Sandy,Tamil Nadu,Rice,Balanced NPK
+113,80,71,18,53,7.3,223,Sandy,Karnataka,Groundnut,Balanced NPK
+77,76,8,35,76,4.6,212,Sandy,Tamil Nadu,Maize,MOP
+106,57,79,27,44,6.7,265,Clay,Gujarat,Wheat,Balanced NPK
+115,55,40,25,46,6.7,295,Silty,Punjab,Cotton,Balanced NPK
+26,42,24,32,83,6.2,110,Loamy,Punjab,Maize,Urea
+31,24,66,21,48,4.8,180,Clay,Andhra Pradesh,Groundnut,Urea
+51,71,53,36,40,5.0,193,Silty,West Bengal,Cotton,Lime
+90,57,74,37,59,5.8,97,Silty,Karnataka,Rice,Balanced NPK
+120,21,76,28,75,5.4,160,Clay,Haryana,Wheat,DAP
+15,33,70,21,82,7.4,228,Clay,Andhra Pradesh,Wheat,Urea
+62,5,8,36,75,7.3,298,Sandy,Tamil Nadu,Wheat,DAP
+117,24,72,23,60,7.0,86,Loamy,Kerala,Wheat,DAP
+37,39,51,31,63,7.1,199,Clay,Gujarat,Millets,Urea
+46,67,80,22,61,6.3,287,Sandy,Rajasthan,Rice,Balanced NPK
+48,13,26,33,94,5.5,288,Loamy,Gujarat,Cotton,DAP
+64,38,25,38,81,5.9,203,Loamy,Rajasthan,Rice,MOP
+40,24,62,25,41,6.9,138,Silty,Telangana,Maize,DAP
+61,52,70,37,90,6.9,168,Sandy,Tamil Nadu,Maize,Balanced NPK
+91,19,43,23,48,5.7,246,Silty,Haryana,Rice,DAP
+111,11,6,30,55,7.4,55,Loamy,Tamil Nadu,Millets,DAP
+77,18,24,40,66,6.9,247,Clay,Karnataka,Rice,DAP
+86,50,57,33,82,7.3,174,Loamy,Andhra Pradesh,Millets,Balanced NPK
+24,67,33,33,69,7.1,51,Loamy,Rajasthan,Millets,Urea
+56,39,80,28,59,7.3,206,Loamy,Telangana,Groundnut,Balanced NPK
+101,31,49,20,70,5.6,217,Sandy,Rajasthan,Wheat,Balanced NPK
+68,65,59,38,88,6.3,217,Silty,Kerala,Rice,Balanced NPK
+20,39,44,33,94,4.8,211,Sandy,Punjab,Wheat,Urea
+64,22,49,19,61,4.6,260,Clay,Haryana,Cotton,DAP
+72,64,56,21,51,6.5,98,Clay,Karnataka,Wheat,Balanced NPK
+88,76,8,36,42,5.3,223,Silty,Tamil Nadu,Rice,MOP
+103,70,34,34,77,6.7,143,Clay,Andhra Pradesh,Rice,Balanced NPK
+107,43,31,35,86,7.0,347,Loamy,Rajasthan,Wheat,Balanced NPK
+93,9,49,18,66,7.4,229,Silty,Punjab,Wheat,DAP
+23,55,48,30,88,7.2,336,Sandy,Gujarat,Maize,Urea
+14,57,13,38,77,6.3,99,Sandy,Gujarat,Maize,Urea
+63,69,38,20,73,6.0,310,Loamy,Haryana,Rice,Balanced NPK
+117,69,73,22,76,6.5,80,Loamy,Gujarat,Groundnut,Balanced NPK
+78,57,43,40,72,6.1,58,Loamy,Gujarat,Groundnut,Balanced NPK
+16,75,64,21,66,5.2,127,Clay,Kerala,Maize,Urea
+47,75,69,40,45,6.2,125,Clay,Tamil Nadu,Maize,Balanced NPK
+107,57,76,27,58,5.7,153,Clay,Gujarat,Maize,Balanced NPK
+55,65,51,31,49,5.7,248,Loamy,Punjab,Groundnut,Balanced NPK
+91,24,50,33,64,7.5,57,Loamy,Andhra Pradesh,Wheat,DAP
+82,74,72,25,61,6.6,219,Sandy,Kerala,Wheat,Balanced NPK
+22,10,38,29,58,5.0,295,Clay,Gujarat,Groundnut,Urea
+77,54,19,34,44,7.1,326,Sandy,Karnataka,Rice,MOP
+32,20,21,18,62,6.9,262,Sandy,Andhra Pradesh,Rice,Urea
+81,13,24,35,93,6.3,137,Silty,Andhra Pradesh,Cotton,DAP
+23,50,66,36,87,6.1,221,Sandy,West Bengal,Wheat,Urea
+99,21,66,28,94,5.7,54,Sandy,West Bengal,Maize,DAP
+41,15,76,40,61,6.3,258,Silty,Andhra Pradesh,Millets,DAP
+33,10,76,28,78,7.0,93,Loamy,Punjab,Rice,Urea
+38,79,12,24,93,4.5,112,Sandy,Tamil Nadu,Millets,Urea
+61,8,16,24,58,5.9,269,Loamy,Haryana,Groundnut,DAP
+45,73,75,31,40,7.0,175,Silty,Kerala,Wheat,Balanced NPK
+55,36,34,26,88,6.6,252,Sandy,Andhra Pradesh,Cotton,Balanced NPK
+88,69,71,40,45,4.8,279,Silty,Kerala,Millets,Lime
+23,54,75,30,59,5.8,293,Loamy,Andhra Pradesh,Wheat,Urea
+16,66,27,35,89,6.4,87,Clay,Telangana,Maize,Urea
+63,33,60,19,68,7.2,349,Loamy,Tamil Nadu,Maize,Balanced NPK
+81,12,62,30,87,5.1,71,Clay,Tamil Nadu,Millets,DAP
+60,47,10,23,74,5.7,143,Silty,Karnataka,Wheat,MOP
+42,46,16,38,92,4.8,293,Silty,Punjab,Millets,MOP
+93,42,75,20,81,6.4,261,Sandy,Rajasthan,Maize,Balanced NPK
+97,36,13,29,91,5.2,185,Silty,Punjab,Millets,MOP
+29,63,12,30,79,6.5,295,Clay,Karnataka,Cotton,Urea
+15,72,58,37,64,5.2,56,Clay,Kerala,Maize,Urea
+112,49,68,25,72,6.9,242,Clay,Gujarat,Wheat,Balanced NPK
+45,24,32,24,58,6.7,219,Clay,Tamil Nadu,Wheat,DAP
+101,37,50,25,93,5.2,73,Silty,Andhra Pradesh,Maize,Lime
+87,17,20,33,68,6.1,76,Silty,Karnataka,Maize,DAP
+120,52,9,31,75,6.0,306,Sandy,Tamil Nadu,Maize,MOP
+17,6,68,39,53,5.2,197,Sandy,Karnataka,Cotton,Urea
+54,22,9,28,92,7.3,291,Silty,Andhra Pradesh,Rice,DAP
+41,67,21,18,53,6.3,278,Silty,Rajasthan,Cotton,MOP
+92,37,59,36,41,4.7,249,Sandy,Kerala,Groundnut,Lime
+24,69,7,37,81,7.5,240,Clay,Punjab,Millets,Urea
+104,79,25,30,87,4.9,222,Loamy,Gujarat,Millets,MOP
+31,7,68,37,56,4.8,164,Silty,West Bengal,Millets,Urea
+53,39,9,23,82,5.7,120,Loamy,Rajasthan,Cotton,MOP
+78,7,46,24,64,7.4,60,Sandy,West Bengal,Cotton,DAP
+34,51,48,27,92,5.0,301,Silty,Karnataka,Rice,Urea
+114,39,66,26,92,4.8,92,Sandy,Haryana,Groundnut,Lime
+10,54,54,31,65,5.2,178,Loamy,West Bengal,Rice,Urea
+52,5,29,21,88,6.2,134,Clay,Gujarat,Rice,DAP
+23,51,62,27,72,6.5,248,Loamy,Karnataka,Maize,Urea
+118,56,49,35,60,7.4,292,Loamy,Tamil Nadu,Millets,Balanced NPK
+18,27,7,31,81,5.5,305,Loamy,Haryana,Wheat,Urea
+57,76,25,25,72,6.2,318,Clay,Kerala,Maize,MOP
+36,37,32,32,58,5.5,325,Clay,Karnataka,Wheat,Urea
+81,12,20,23,91,4.5,124,Silty,Telangana,Maize,DAP
+10,24,46,37,78,6.8,292,Loamy,Andhra Pradesh,Wheat,Urea
+99,53,61,29,89,6.9,219,Silty,Karnataka,Cotton,Balanced NPK
+64,46,20,29,75,6.5,102,Sandy,Gujarat,Millets,MOP
+115,35,33,22,78,6.0,280,Sandy,Telangana,Rice,Balanced NPK
+68,37,21,37,75,6.9,95,Loamy,Rajasthan,Millets,MOP
+107,33,7,34,79,7.2,128,Loamy,Punjab,Rice,MOP
+53,5,73,27,95,7.3,83,Clay,Rajasthan,Rice,DAP
+26,74,56,21,82,5.2,82,Clay,Haryana,Cotton,Urea
+72,9,39,20,68,5.8,239,Clay,Andhra Pradesh,Cotton,DAP
+78,36,45,38,54,5.8,282,Sandy,Andhra Pradesh,Cotton,Balanced NPK
+101,14,6,22,58,5.3,176,Sandy,Punjab,Cotton,DAP
+83,77,62,39,87,7.3,199,Loamy,Haryana,Wheat,Balanced NPK
+78,24,34,35,51,4.8,105,Sandy,Haryana,Millets,DAP
+52,16,16,32,54,7.4,305,Silty,Punjab,Rice,DAP
+114,53,62,24,42,6.9,246,Clay,Punjab,Millets,Balanced NPK
+52,55,80,26,49,5.1,349,Silty,Andhra Pradesh,Groundnut,Lime
+82,5,8,20,63,5.5,330,Clay,Kerala,Wheat,DAP
+118,68,77,29,65,5.7,113,Silty,Rajasthan,Wheat,Balanced NPK
+19,11,31,38,71,5.1,246,Clay,Rajasthan,Groundnut,Urea
+59,80,14,18,76,6.8,278,Silty,West Bengal,Rice,MOP
+86,48,76,21,74,4.7,291,Silty,Andhra Pradesh,Cotton,Lime
+51,43,54,29,60,5.4,80,Clay,Haryana,Maize,Lime
+74,76,46,35,64,7.3,330,Sandy,Telangana,Cotton,Balanced NPK
+72,53,66,19,79,6.0,213,Loamy,Rajasthan,Millets,Balanced NPK
+78,80,21,25,81,5.3,340,Silty,Kerala,Millets,MOP
+77,56,62,40,95,6.6,193,Clay,Haryana,Groundnut,Balanced NPK
+119,61,65,25,65,6.6,101,Sandy,Haryana,Millets,Balanced NPK
+59,32,21,27,51,5.5,71,Sandy,Tamil Nadu,Maize,MOP
+13,56,21,32,81,4.9,287,Loamy,Gujarat,Rice,Urea
+37,9,23,31,70,5.3,250,Loamy,Punjab,Rice,Urea
+60,6,48,28,62,6.5,264,Silty,Tamil Nadu,Rice,DAP
+60,66,30,35,49,5.6,120,Silty,Andhra Pradesh,Millets,Balanced NPK
+108,59,12,39,80,5.9,52,Sandy,Andhra Pradesh,Maize,MOP
+11,32,35,36,64,5.6,209,Sandy,West Bengal,Rice,Urea
+12,73,7,27,74,6.6,75,Clay,Gujarat,Millets,Urea
+56,70,15,36,82,4.8,176,Clay,Punjab,Millets,MOP
+120,31,78,36,69,5.6,203,Loamy,Tamil Nadu,Maize,Balanced NPK
+57,30,61,26,50,5.6,276,Silty,Karnataka,Wheat,Balanced NPK
+104,24,61,38,89,6.6,255,Silty,Telangana,Groundnut,DAP
+48,17,77,25,87,7.1,178,Silty,Telangana,Rice,DAP
+16,15,80,34,81,7.3,243,Silty,Haryana,Millets,Urea
+35,39,28,39,87,5.7,328,Loamy,Punjab,Cotton,Urea
+51,64,78,26,84,7.3,334,Sandy,Gujarat,Millets,Balanced NPK
+103,64,23,22,67,6.6,149,Loamy,West Bengal,Maize,MOP
+29,18,57,32,60,7.3,277,Sandy,Karnataka,Cotton,Urea
+98,25,48,21,53,5.2,311,Loamy,Gujarat,Millets,DAP
+114,63,18,32,64,6.5,113,Silty,Karnataka,Millets,MOP
+93,72,28,21,91,7.1,177,Loamy,Gujarat,Wheat,MOP
+50,15,25,23,48,7.3,298,Loamy,Karnataka,Millets,DAP
+66,47,32,33,60,6.6,182,Clay,Kerala,Rice,Balanced NPK
+42,28,65,23,71,7.3,124,Loamy,Kerala,Millets,DAP
+63,38,57,35,86,6.0,186,Sandy,Kerala,Wheat,Balanced NPK
+34,75,22,25,84,6.3,326,Silty,Andhra Pradesh,Rice,Urea
+62,45,19,22,56,6.5,293,Loamy,West Bengal,Groundnut,MOP
+42,52,15,25,91,6.0,131,Loamy,West Bengal,Cotton,MOP
+18,74,16,24,49,5.7,89,Sandy,Gujarat,Millets,Urea
+119,60,41,25,65,6.6,75,Silty,Telangana,Maize,Balanced NPK
+79,69,58,39,94,5.4,175,Sandy,Andhra Pradesh,Maize,Lime
+86,56,62,34,95,7.0,100,Silty,Gujarat,Groundnut,Balanced NPK
+53,77,56,19,58,4.5,268,Sandy,Gujarat,Groundnut,Lime
+100,46,65,33,53,7.5,204,Sandy,Gujarat,Wheat,Balanced NPK
+103,34,10,29,62,7.4,274,Loamy,Haryana,Wheat,MOP
+28,7,15,19,77,6.7,54,Clay,West Bengal,Maize,Urea
+109,6,53,34,89,6.7,349,Clay,Andhra Pradesh,Groundnut,DAP
+60,61,24,22,42,6.7,268,Loamy,West Bengal,Millets,MOP
+17,62,32,20,70,6.4,70,Clay,Haryana,Maize,Urea
+23,70,64,37,56,7.4,310,Silty,Haryana,Rice,Urea
+110,26,34,20,80,4.9,338,Sandy,Andhra Pradesh,Millets,DAP
+20,16,73,20,68,4.9,184,Sandy,West Bengal,Millets,Urea
+42,31,34,25,69,7.4,306,Sandy,Punjab,Cotton,Balanced NPK
+44,40,57,34,61,6.2,262,Clay,Andhra Pradesh,Wheat,Balanced NPK
+14,51,70,28,95,5.1,74,Loamy,Telangana,Millets,Urea
+21,31,34,30,57,7.3,245,Loamy,Gujarat,Groundnut,Urea
+47,22,34,23,51,5.2,263,Silty,Haryana,Rice,DAP
+29,78,58,25,94,7.4,99,Silty,Gujarat,Wheat,Urea
+61,67,23,27,50,7.0,123,Clay,West Bengal,Rice,MOP
+36,6,12,31,45,6.5,53,Sandy,West Bengal,Rice,Urea
+13,75,39,30,66,6.8,200,Clay,Rajasthan,Maize,Urea
+45,15,32,24,54,5.7,180,Loamy,West Bengal,Cotton,DAP
+53,31,14,18,95,5.9,254,Sandy,Kerala,Cotton,MOP
+30,69,27,29,94,4.7,278,Clay,Telangana,Millets,Urea
+108,48,11,29,70,6.2,283,Clay,Gujarat,Wheat,MOP
+60,74,68,21,73,5.1,63,Sandy,Kerala,Wheat,Lime
+58,51,23,19,89,6.7,153,Silty,West Bengal,Rice,MOP
+25,16,35,33,81,5.2,248,Clay,West Bengal,Groundnut,Urea
+120,53,50,33,48,5.4,333,Clay,Tamil Nadu,Wheat,Lime
+111,25,39,18,41,4.8,307,Clay,Gujarat,Millets,DAP
+72,44,74,24,75,4.5,338,Sandy,Punjab,Groundnut,Lime
+40,17,33,25,49,5.1,250,Clay,Tamil Nadu,Maize,DAP
+69,23,21,36,48,6.5,281,Clay,Gujarat,Maize,DAP
+107,67,28,32,79,5.1,302,Loamy,Telangana,Cotton,MOP
+22,78,45,30,91,5.8,150,Silty,Gujarat,Millets,Urea
+25,43,21,27,40,5.0,183,Sandy,Karnataka,Wheat,Urea
+32,25,78,40,91,7.0,198,Loamy,Punjab,Maize,Urea
+13,77,64,23,56,4.7,111,Clay,Rajasthan,Rice,Urea
+13,24,23,24,51,5.2,105,Clay,Andhra Pradesh,Cotton,Urea
+86,56,34,24,60,7.3,142,Silty,Andhra Pradesh,Wheat,Balanced NPK
+68,53,76,32,46,7.3,138,Clay,Gujarat,Wheat,Balanced NPK
+50,41,47,28,74,6.1,196,Silty,West Bengal,Wheat,Balanced NPK
+105,15,57,21,60,6.3,268,Clay,Gujarat,Millets,DAP
+90,14,66,34,43,4.9,199,Silty,Telangana,Rice,DAP
+74,47,30,33,91,6.0,192,Sandy,Haryana,Rice,Balanced NPK
+81,35,76,22,50,7.3,274,Clay,Haryana,Maize,Balanced NPK
+55,10,72,32,47,6.7,184,Silty,Tamil Nadu,Maize,DAP
+73,48,69,21,81,7.0,202,Silty,West Bengal,Rice,Balanced NPK
+50,67,69,30,64,7.2,158,Loamy,Haryana,Wheat,Balanced NPK
+70,40,31,32,95,5.8,115,Sandy,Haryana,Cotton,Balanced NPK
+100,33,48,40,61,5.9,247,Sandy,Kerala,Maize,Balanced NPK
+115,35,40,22,60,6.1,85,Sandy,Andhra Pradesh,Groundnut,Balanced NPK
+15,79,25,33,90,5.8,104,Silty,Telangana,Wheat,Urea
+15,12,29,34,45,5.7,310,Clay,Haryana,Wheat,Urea
+53,59,51,38,71,4.7,238,Clay,Kerala,Maize,Lime
+23,42,74,28,87,4.8,264,Silty,Tamil Nadu,Millets,Urea
+55,71,66,24,58,5.7,90,Loamy,Tamil Nadu,Rice,Balanced NPK
+120,42,28,29,91,6.2,128,Silty,Rajasthan,Groundnut,MOP
+49,67,35,26,50,6.0,276,Clay,Kerala,Groundnut,Balanced NPK
+16,77,70,22,68,6.6,348,Loamy,Telangana,Maize,Urea
+24,26,41,29,47,7.0,196,Loamy,Haryana,Rice,Urea
+35,7,44,24,64,5.5,110,Clay,Andhra Pradesh,Maize,Urea
+88,21,35,31,46,6.9,84,Sandy,West Bengal,Wheat,DAP
+29,39,22,33,72,6.0,57,Clay,Tamil Nadu,Rice,Urea
+37,13,7,20,52,5.3,200,Loamy,Tamil Nadu,Millets,Urea
+20,63,30,29,93,5.6,179,Silty,Punjab,Rice,Urea
+76,26,50,28,46,5.3,115,Clay,Kerala,Wheat,DAP
+78,73,17,38,74,5.1,262,Clay,Karnataka,Wheat,MOP
+81,23,47,22,81,5.4,227,Loamy,Telangana,Maize,DAP
+44,66,68,39,81,6.6,222,Silty,Andhra Pradesh,Millets,Balanced NPK
+27,79,70,20,41,4.8,152,Clay,Telangana,Wheat,Urea
+55,30,75,30,86,4.7,334,Silty,Kerala,Wheat,Lime
+29,62,16,21,86,5.5,177,Silty,Haryana,Cotton,Urea
+54,30,59,33,50,5.2,318,Silty,Karnataka,Cotton,Lime
+109,38,77,36,47,7.4,273,Silty,Haryana,Groundnut,Balanced NPK
+72,52,72,21,46,6.1,108,Loamy,Punjab,Rice,Balanced NPK
+36,63,49,20,56,6.3,105,Sandy,Punjab,Rice,Urea
+63,53,5,23,45,6.3,325,Sandy,West Bengal,Groundnut,MOP
+73,79,62,28,86,6.8,252,Loamy,West Bengal,Cotton,Balanced NPK
+39,17,30,34,83,4.7,215,Clay,Rajasthan,Cotton,Urea
+69,41,67,37,72,5.0,224,Silty,Punjab,Groundnut,Lime
+104,15,80,20,57,5.3,337,Clay,Gujarat,Wheat,DAP
+115,9,16,31,67,7.2,279,Silty,Rajasthan,Maize,DAP
+88,74,6,32,75,5.0,134,Silty,Telangana,Rice,MOP
+40,58,63,40,63,7.0,63,Clay,Karnataka,Cotton,Balanced NPK
+94,39,48,29,47,7.2,134,Silty,Tamil Nadu,Groundnut,Balanced NPK
+15,42,65,24,66,6.2,284,Sandy,West Bengal,Wheat,Urea
+104,33,20,36,55,6.7,273,Clay,Karnataka,Millets,MOP
+59,6,48,18,63,5.2,117,Sandy,Andhra Pradesh,Maize,DAP
+77,59,36,25,88,6.4,69,Silty,Telangana,Groundnut,Balanced NPK
+111,40,15,29,51,5.6,131,Loamy,Telangana,Millets,MOP
+59,24,57,22,74,4.9,272,Sandy,Haryana,Rice,DAP
+74,23,59,40,45,4.9,127,Clay,Tamil Nadu,Cotton,DAP
+26,24,29,22,88,6.4,210,Sandy,West Bengal,Rice,Urea
+70,65,78,37,91,6.6,100,Sandy,West Bengal,Groundnut,Balanced NPK
+77,36,37,30,79,4.9,226,Loamy,Karnataka,Maize,Lime
+52,38,69,38,73,6.4,62,Clay,Kerala,Cotton,Balanced NPK
+113,51,52,36,45,5.9,221,Clay,West Bengal,Maize,Balanced NPK
+88,8,60,34,79,6.0,346,Loamy,Tamil Nadu,Maize,DAP
+72,26,58,24,86,4.9,245,Sandy,Kerala,Cotton,DAP
+67,76,49,33,79,5.2,265,Silty,West Bengal,Groundnut,Lime
+68,43,80,30,90,6.9,315,Clay,Karnataka,Maize,Balanced NPK
+97,54,67,20,54,5.2,225,Silty,Punjab,Groundnut,Lime
+114,24,58,25,91,5.9,266,Silty,Andhra Pradesh,Groundnut,DAP
+45,49,55,22,78,5.7,102,Sandy,Tamil Nadu,Cotton,Balanced NPK
+62,22,55,37,88,5.9,272,Clay,Telangana,Maize,DAP
+13,57,76,30,68,5.1,204,Silty,Tamil Nadu,Cotton,Urea
+70,18,35,30,52,7.0,215,Loamy,Gujarat,Rice,DAP
+91,73,76,22,65,4.7,310,Clay,Tamil Nadu,Millets,Lime
+84,39,6,19,71,4.7,336,Clay,Andhra Pradesh,Wheat,MOP
+41,36,74,18,60,7.1,133,Sandy,Telangana,Rice,Balanced NPK
+116,49,32,29,83,6.4,150,Sandy,Telangana,Wheat,Balanced NPK
+34,11,75,18,52,7.0,319,Clay,Punjab,Millets,Urea
+27,8,76,29,77,7.3,96,Clay,West Bengal,Wheat,Urea
+69,15,27,20,68,6.9,139,Sandy,Karnataka,Millets,DAP
+23,38,38,20,94,4.8,236,Loamy,Kerala,Wheat,Urea
+79,42,35,25,44,7.4,271,Silty,West Bengal,Rice,Balanced NPK
+107,63,35,40,83,6.3,336,Loamy,Gujarat,Wheat,Balanced NPK
+22,39,39,26,60,5.7,69,Loamy,Gujarat,Groundnut,Urea
+15,24,23,29,63,5.9,97,Clay,Telangana,Cotton,Urea
+45,28,44,20,72,5.7,293,Clay,Andhra Pradesh,Rice,DAP
+21,24,31,31,74,6.9,181,Sandy,Kerala,Wheat,Urea
+30,25,7,25,45,7.1,151,Sandy,Andhra Pradesh,Wheat,Urea
+53,40,44,26,54,6.3,212,Silty,Telangana,Wheat,Balanced NPK
+27,68,20,28,82,6.3,278,Clay,Punjab,Wheat,Urea
+64,74,55,27,59,6.1,234,Loamy,Rajasthan,Millets,Balanced NPK
+20,18,79,24,86,7.0,62,Clay,Rajasthan,Wheat,Urea
+110,56,31,26,75,6.1,182,Loamy,Haryana,Millets,Balanced NPK
+26,34,47,22,80,7.2,227,Silty,Telangana,Rice,Urea
+107,68,63,36,77,7.0,346,Loamy,Karnataka,Maize,Balanced NPK
+36,15,57,33,73,6.5,244,Sandy,Rajasthan,Cotton,Urea
+90,5,10,20,41,4.8,78,Silty,West Bengal,Cotton,DAP
+92,69,48,27,49,5.3,255,Sandy,Haryana,Maize,Lime
+87,29,45,40,87,4.6,232,Silty,West Bengal,Cotton,DAP
+21,21,52,25,43,5.3,338,Clay,Gujarat,Rice,Urea
+26,31,77,40,41,6.7,227,Clay,Kerala,Millets,Urea
+35,61,15,39,74,5.2,106,Silty,Punjab,Cotton,Urea
+32,15,72,36,91,6.9,310,Sandy,Rajasthan,Wheat,Urea
+60,50,25,20,71,6.6,158,Clay,Telangana,Rice,MOP
+46,53,52,20,46,7.4,52,Loamy,Andhra Pradesh,Cotton,Balanced NPK
+30,28,48,25,52,7.2,318,Loamy,Haryana,Wheat,Urea
+35,71,17,33,67,4.7,107,Silty,Haryana,Cotton,Urea
+53,28,61,34,82,6.0,76,Clay,Kerala,Millets,DAP
+76,21,13,31,62,6.0,192,Clay,Haryana,Groundnut,DAP
+55,74,73,24,51,7.2,220,Loamy,Kerala,Maize,Balanced NPK
+73,16,18,18,86,5.7,132,Sandy,Rajasthan,Cotton,DAP
+23,42,7,19,92,6.8,235,Sandy,Tamil Nadu,Rice,Urea
+49,29,72,32,71,5.0,242,Silty,Andhra Pradesh,Rice,DAP
+116,23,72,37,83,5.8,153,Sandy,Andhra Pradesh,Rice,DAP
+88,25,37,20,55,6.3,142,Clay,Kerala,Wheat,DAP
+88,25,48,22,77,6.3,133,Loamy,Gujarat,Wheat,DAP
+13,70,42,32,78,6.3,287,Clay,Karnataka,Rice,Urea
+26,34,42,21,47,6.7,55,Silty,Rajasthan,Wheat,Urea
+67,31,69,27,73,7.4,86,Silty,Tamil Nadu,Maize,Balanced NPK
+61,26,41,20,55,5.9,192,Loamy,West Bengal,Groundnut,DAP
+75,19,35,31,73,7.0,93,Silty,Karnataka,Wheat,DAP
+42,55,29,39,62,7.4,82,Loamy,Kerala,Cotton,MOP
+22,48,29,33,95,7.2,323,Silty,Tamil Nadu,Rice,Urea
+75,23,50,24,62,6.9,292,Sandy,Haryana,Groundnut,DAP
+29,69,73,38,71,4.8,52,Silty,Telangana,Wheat,Urea
+57,10,56,32,82,5.0,56,Silty,Gujarat,Rice,DAP
+113,22,80,37,87,5.8,197,Clay,Gujarat,Millets,DAP
+106,72,23,28,91,6.2,101,Clay,Haryana,Groundnut,MOP
+15,52,54,19,77,5.2,335,Sandy,Kerala,Groundnut,Urea
+42,10,77,19,75,4.8,277,Silty,Rajasthan,Wheat,DAP
+99,51,11,31,89,5.7,288,Sandy,Haryana,Rice,MOP
+62,57,21,23,66,4.8,96,Sandy,Rajasthan,Maize,MOP
+86,49,42,22,56,6.4,129,Loamy,Punjab,Maize,Balanced NPK
+17,73,66,39,54,6.5,150,Sandy,Gujarat,Maize,Urea
+29,38,28,25,52,7.2,127,Loamy,Haryana,Maize,Urea
+84,78,70,39,71,6.4,100,Sandy,Punjab,Wheat,Balanced NPK
+22,7,8,18,47,6.6,139,Clay,Karnataka,Groundnut,Urea
+34,77,9,25,78,5.7,112,Silty,Kerala,Rice,Urea
+109,62,43,26,46,6.0,50,Silty,Gujarat,Rice,Balanced NPK
+90,35,13,38,51,4.9,289,Sandy,Telangana,Rice,MOP
+77,12,25,39,95,4.9,306,Sandy,Rajasthan,Cotton,DAP
+82,9,65,21,80,5.2,241,Sandy,West Bengal,Maize,DAP
+106,64,52,40,50,7.0,103,Sandy,Kerala,Cotton,Balanced NPK
+29,19,25,20,48,5.0,115,Sandy,Punjab,Rice,Urea
+44,55,9,36,61,6.4,326,Clay,Haryana,Millets,MOP
+88,66,51,39,80,7.3,207,Sandy,Tamil Nadu,Cotton,Balanced NPK
+83,7,48,25,92,6.1,135,Silty,Punjab,Millets,DAP
+85,77,75,38,75,6.9,87,Loamy,Andhra Pradesh,Rice,Balanced NPK
+113,39,60,26,45,6.9,318,Clay,Punjab,Wheat,Balanced NPK
+65,52,18,37,92,5.1,261,Sandy,Rajasthan,Maize,MOP
+26,41,74,23,41,7.4,192,Clay,Tamil Nadu,Millets,Urea
+45,36,47,21,69,5.5,127,Sandy,Haryana,Groundnut,Balanced NPK
+44,47,13,28,45,6.5,253,Silty,Telangana,Millets,MOP
+45,18,33,25,86,5.0,200,Loamy,Tamil Nadu,Maize,DAP
+61,13,53,29,58,6.5,339,Loamy,Gujarat,Rice,DAP
+48,20,7,39,59,4.7,73,Loamy,Punjab,Groundnut,DAP
+53,11,38,31,74,5.0,319,Sandy,Telangana,Groundnut,DAP
+119,16,10,19,73,4.5,347,Clay,Gujarat,Rice,DAP
+115,67,35,40,47,5.2,319,Loamy,Haryana,Groundnut,Lime
+67,6,25,27,64,5.7,102,Loamy,Andhra Pradesh,Cotton,DAP
+108,65,7,40,44,5.7,211,Loamy,Telangana,Wheat,MOP
+43,37,17,23,49,6.5,79,Loamy,Rajasthan,Millets,MOP
+94,6,29,40,76,5.3,294,Silty,Punjab,Groundnut,DAP
+107,22,63,18,92,4.5,250,Silty,Tamil Nadu,Wheat,DAP
+75,58,41,35,88,7.1,73,Loamy,Haryana,Wheat,Balanced NPK
+48,23,71,25,89,6.5,116,Loamy,Tamil Nadu,Wheat,DAP
+80,9,36,23,66,5.8,251,Clay,Punjab,Groundnut,DAP
+59,17,53,18,54,6.5,179,Silty,West Bengal,Wheat,DAP
+51,66,78,33,55,4.6,305,Clay,West Bengal,Maize,Lime
+24,56,48,27,51,6.7,268,Clay,Kerala,Maize,Urea
+102,30,78,25,93,6.3,195,Loamy,Punjab,Cotton,Balanced NPK
+101,60,37,38,93,7.2,150,Loamy,Punjab,Millets,Balanced NPK
+28,41,20,40,48,6.0,266,Loamy,Telangana,Wheat,Urea
+35,48,61,27,74,4.9,237,Silty,Kerala,Wheat,Urea
+29,16,50,19,44,4.5,184,Silty,Haryana,Cotton,Urea
+118,71,65,37,46,6.4,313,Sandy,Gujarat,Rice,Balanced NPK
+98,16,32,33,65,5.3,213,Clay,Andhra Pradesh,Maize,DAP
+73,74,55,30,75,5.3,63,Loamy,Telangana,Rice,Lime
+42,56,9,30,44,4.8,276,Silty,West Bengal,Maize,MOP
+94,66,17,31,67,5.1,241,Sandy,Haryana,Millets,MOP
+53,54,45,39,56,4.9,316,Silty,Karnataka,Maize,Lime
+44,70,63,33,94,5.6,175,Loamy,Rajasthan,Cotton,Balanced NPK
+110,20,24,27,85,7.4,178,Clay,Tamil Nadu,Cotton,DAP
+51,48,73,36,63,5.0,123,Sandy,Punjab,Wheat,Lime
+100,80,59,22,79,6.9,248,Clay,Kerala,Maize,Balanced NPK
+68,67,73,19,66,5.1,293,Clay,Rajasthan,Maize,Lime
+72,63,17,19,53,4.6,188,Silty,Gujarat,Cotton,MOP
+98,43,7,35,86,4.8,206,Loamy,Karnataka,Rice,MOP
+51,6,80,29,75,6.9,236,Sandy,West Bengal,Wheat,DAP
+98,34,65,27,44,5.4,324,Loamy,Karnataka,Groundnut,Lime
+37,9,66,33,91,5.1,122,Clay,Tamil Nadu,Wheat,Urea
+59,53,45,32,66,7.3,99,Loamy,Punjab,Wheat,Balanced NPK
+120,78,77,38,61,5.0,228,Loamy,Haryana,Cotton,Lime
+75,57,74,30,40,7.3,335,Silty,Gujarat,Wheat,Balanced NPK
+86,50,24,39,60,5.5,274,Silty,Haryana,Maize,MOP
+84,18,33,28,57,7.0,114,Loamy,Rajasthan,Wheat,DAP
+92,69,40,31,66,5.4,336,Clay,Karnataka,Millets,Lime
+13,15,58,40,51,7.1,288,Sandy,Punjab,Groundnut,Urea
+31,11,66,21,87,5.8,146,Loamy,West Bengal,Rice,Urea
+99,51,67,18,49,5.9,271,Silty,Punjab,Wheat,Balanced NPK
+111,53,34,20,92,7.1,250,Loamy,Punjab,Cotton,Balanced NPK
+115,6,13,30,93,6.3,328,Silty,Haryana,Millets,DAP
+83,9,59,21,72,4.5,309,Loamy,Kerala,Groundnut,DAP
+61,10,25,20,78,6.9,153,Clay,Andhra Pradesh,Wheat,DAP
+94,34,23,28,42,6.2,331,Silty,Karnataka,Groundnut,MOP
+13,39,39,31,57,6.0,119,Clay,Andhra Pradesh,Millets,Urea
+54,79,45,39,84,4.5,271,Silty,West Bengal,Millets,Lime
+28,76,28,39,51,6.0,152,Sandy,Tamil Nadu,Wheat,Urea
+94,29,43,34,75,6.2,298,Loamy,Kerala,Groundnut,DAP
+50,49,19,19,58,5.2,174,Clay,West Bengal,Maize,MOP
+34,12,47,23,69,6.4,198,Loamy,Telangana,Groundnut,Urea
+38,68,41,29,53,5.0,126,Loamy,Kerala,Rice,Urea
+42,42,30,33,56,6.2,151,Clay,Kerala,Wheat,Balanced NPK
+97,42,34,32,72,6.3,212,Loamy,Telangana,Cotton,Balanced NPK
+83,13,11,35,85,5.2,346,Loamy,Gujarat,Cotton,DAP
+86,12,37,32,56,7.3,100,Clay,Rajasthan,Rice,DAP
+99,58,43,23,73,4.6,168,Silty,Tamil Nadu,Maize,Lime
+106,23,40,36,72,5.2,70,Loamy,Tamil Nadu,Rice,DAP
+32,48,25,20,77,5.8,107,Loamy,Gujarat,Rice,Urea
+82,6,7,22,76,4.6,298,Sandy,Gujarat,Cotton,DAP
+15,23,80,25,57,6.5,229,Loamy,West Bengal,Wheat,Urea
+106,41,25,36,83,4.6,249,Clay,Tamil Nadu,Millets,MOP
+66,51,34,31,83,4.8,65,Loamy,Tamil Nadu,Cotton,Lime
+111,66,69,21,40,6.7,132,Loamy,Karnataka,Wheat,Balanced NPK
+100,24,69,39,72,7.1,207,Sandy,Kerala,Rice,DAP
+93,36,27,25,50,4.8,212,Clay,Karnataka,Groundnut,MOP
+83,32,62,30,50,6.5,214,Silty,Gujarat,Rice,Balanced NPK
+113,17,69,36,70,7.2,80,Sandy,Rajasthan,Maize,DAP
+89,78,73,40,64,6.4,241,Clay,Karnataka,Groundnut,Balanced NPK
+97,8,24,21,77,5.5,98,Clay,Andhra Pradesh,Millets,DAP
+76,66,61,20,58,6.2,124,Sandy,Gujarat,Cotton,Balanced NPK
+107,25,51,33,70,5.9,274,Silty,Gujarat,Maize,DAP
+106,49,79,25,73,4.8,242,Clay,Haryana,Maize,Lime
+80,52,76,37,56,7.1,239,Silty,Tamil Nadu,Rice,Balanced NPK
+120,59,78,34,69,6.8,263,Clay,Karnataka,Groundnut,Balanced NPK
+88,44,23,36,84,5.3,70,Silty,Haryana,Rice,MOP
+85,70,31,33,82,7.2,176,Clay,Tamil Nadu,Groundnut,Balanced NPK
+63,10,63,22,60,5.5,302,Sandy,Punjab,Groundnut,DAP
+35,50,77,39,82,6.8,245,Silty,Tamil Nadu,Groundnut,Urea
+29,7,47,22,51,5.3,142,Loamy,Telangana,Millets,Urea
+19,8,24,40,79,6.5,250,Clay,Punjab,Maize,Urea
+66,53,53,21,78,5.0,175,Clay,Kerala,Millets,Lime
+75,36,27,25,63,6.1,284,Sandy,Haryana,Wheat,MOP
+83,80,37,21,46,6.6,309,Silty,Rajasthan,Rice,Balanced NPK
+105,57,15,30,80,5.9,73,Silty,Telangana,Groundnut,MOP
+107,35,77,33,68,5.5,290,Silty,Kerala,Groundnut,Balanced NPK
+39,39,56,25,61,5.2,176,Clay,Rajasthan,Millets,Urea
+47,78,14,32,53,5.0,292,Sandy,Tamil Nadu,Rice,MOP
+29,17,17,39,56,6.8,152,Clay,Gujarat,Rice,Urea
+73,23,37,29,57,6.1,154,Sandy,Telangana,Cotton,DAP
+42,76,80,29,62,6.5,222,Clay,Andhra Pradesh,Groundnut,Balanced NPK
+114,70,44,37,45,5.1,219,Loamy,Haryana,Maize,Lime
+30,60,21,33,44,6.4,130,Clay,West Bengal,Wheat,Urea
+43,31,5,27,95,7.3,350,Clay,Karnataka,Groundnut,MOP
+64,40,52,35,41,5.2,63,Loamy,Rajasthan,Millets,Lime
+66,24,49,30,75,6.3,276,Loamy,Gujarat,Millets,DAP
+19,70,39,30,86,5.2,126,Clay,Telangana,Maize,Urea
+91,6,76,18,61,5.9,254,Loamy,Tamil Nadu,Groundnut,DAP
+71,77,28,29,75,5.6,308,Silty,Gujarat,Wheat,MOP
+41,54,77,28,79,4.7,105,Silty,Kerala,Rice,Lime
+72,28,45,33,91,6.8,122,Sandy,Andhra Pradesh,Wheat,DAP
+68,46,26,27,67,5.4,141,Silty,Gujarat,Millets,MOP
+55,9,57,40,69,6.0,183,Sandy,Punjab,Cotton,DAP
+109,65,45,18,66,5.0,182,Clay,Andhra Pradesh,Groundnut,Lime
+91,64,47,34,90,5.5,303,Silty,Haryana,Cotton,Balanced NPK
+45,77,73,32,56,5.3,125,Loamy,Tamil Nadu,Groundnut,Lime
+37,9,21,29,72,7.2,143,Silty,Haryana,Rice,Urea
+110,14,56,23,53,6.2,289,Loamy,Tamil Nadu,Rice,DAP
+14,30,60,31,94,6.0,271,Sandy,Telangana,Wheat,Urea
+41,5,12,25,59,6.8,65,Clay,Karnataka,Groundnut,DAP
+98,23,5,28,46,4.7,264,Loamy,West Bengal,Groundnut,DAP
+80,34,60,27,82,4.8,336,Silty,Andhra Pradesh,Groundnut,Lime
+108,70,33,34,70,5.2,188,Sandy,Kerala,Cotton,Lime
+55,47,13,23,68,4.7,69,Loamy,Tamil Nadu,Maize,MOP
+50,57,38,28,53,5.6,158,Loamy,Kerala,Groundnut,Balanced NPK
+55,31,48,31,65,4.5,167,Sandy,West Bengal,Millets,Lime
+44,9,35,21,79,7.0,257,Silty,Kerala,Millets,DAP
+116,55,24,28,72,6.7,199,Sandy,Rajasthan,Millets,MOP
+89,43,63,39,75,6.4,341,Sandy,Andhra Pradesh,Rice,Balanced NPK
+80,39,21,29,79,7.2,246,Silty,Kerala,Millets,MOP
+12,39,19,24,84,5.1,343,Silty,West Bengal,Cotton,Urea
+39,47,55,27,56,6.7,278,Silty,Karnataka,Maize,Urea
+120,49,74,26,72,7.0,278,Silty,Kerala,Rice,Balanced NPK
+115,74,57,32,74,7.2,271,Silty,Rajasthan,Cotton,Balanced NPK
+16,80,59,40,76,6.0,170,Silty,Gujarat,Groundnut,Urea
+64,34,76,36,59,6.0,235,Sandy,Haryana,Rice,Balanced NPK
+63,41,74,22,63,6.4,85,Silty,Punjab,Rice,Balanced NPK
+67,72,37,20,63,5.5,64,Loamy,Kerala,Maize,Balanced NPK
+37,18,50,19,59,5.4,248,Silty,Andhra Pradesh,Groundnut,Urea
+30,63,31,31,76,6.4,336,Loamy,Gujarat,Rice,Urea
+94,49,34,20,42,7.0,267,Silty,Kerala,Wheat,Balanced NPK
+96,34,68,23,75,7.0,272,Sandy,Andhra Pradesh,Cotton,Balanced NPK
+38,10,75,28,52,6.8,312,Clay,Telangana,Groundnut,Urea
+48,63,40,20,59,7.1,127,Clay,Kerala,Cotton,Balanced NPK
+108,9,16,21,76,4.7,100,Loamy,Karnataka,Cotton,DAP
+41,52,76,18,52,5.8,89,Sandy,Telangana,Cotton,Balanced NPK
+14,40,15,27,43,4.6,255,Loamy,West Bengal,Maize,Urea
+110,34,67,25,81,6.1,347,Loamy,Kerala,Millets,Balanced NPK
+38,10,13,30,40,6.1,188,Loamy,Haryana,Cotton,Urea
+70,30,50,39,74,6.0,281,Silty,Karnataka,Millets,Balanced NPK
+19,10,26,30,81,6.8,302,Silty,Tamil Nadu,Maize,Urea
+91,40,20,21,82,7.3,102,Clay,West Bengal,Groundnut,MOP
+36,18,15,18,91,5.8,210,Loamy,Telangana,Cotton,Urea
+115,56,29,18,57,6.2,330,Clay,Kerala,Rice,MOP
+114,61,46,33,82,6.4,274,Silty,Punjab,Rice,Balanced NPK
+116,46,34,32,92,5.2,268,Silty,Kerala,Groundnut,Lime
+101,57,43,35,77,5.6,258,Silty,Gujarat,Wheat,Balanced NPK
+18,20,47,21,89,7.4,285,Loamy,West Bengal,Millets,Urea
+45,38,67,34,66,5.3,144,Clay,Andhra Pradesh,Groundnut,Lime
+112,11,22,39,64,6.5,170,Silty,West Bengal,Groundnut,DAP
+107,61,47,31,77,4.5,312,Silty,West Bengal,Wheat,Lime
+38,10,16,33,52,5.5,321,Silty,Kerala,Cotton,Urea
+64,21,69,26,50,7.1,196,Clay,Rajasthan,Millets,DAP
+37,29,78,37,69,6.6,212,Clay,Haryana,Cotton,Urea
+116,24,78,22,69,5.6,176,Loamy,Punjab,Wheat,DAP
+71,57,67,35,49,6.7,111,Sandy,Kerala,Millets,Balanced NPK
+29,42,42,39,80,5.6,107,Sandy,Haryana,Millets,Urea
+13,43,7,23,65,5.1,204,Sandy,Andhra Pradesh,Cotton,Urea
+34,40,79,34,44,6.2,175,Loamy,Tamil Nadu,Cotton,Urea
+11,77,51,39,40,5.0,128,Silty,Haryana,Rice,Urea
+63,41,22,27,77,7.4,134,Loamy,Tamil Nadu,Wheat,MOP
+105,28,80,36,66,6.8,259,Sandy,Karnataka,Rice,DAP
+10,27,62,29,56,7.3,51,Clay,Punjab,Maize,Urea
+32,53,12,39,71,7.5,296,Loamy,West Bengal,Wheat,Urea
+100,23,68,40,54,5.9,240,Clay,Tamil Nadu,Groundnut,DAP
+42,70,57,29,54,5.4,69,Silty,Punjab,Millets,Lime
+100,21,72,34,80,4.7,150,Clay,Telangana,Wheat,DAP
+52,13,28,28,77,6.5,100,Clay,Tamil Nadu,Millets,DAP
+33,16,74,21,49,4.7,65,Loamy,Rajasthan,Rice,Urea
+114,75,32,37,69,7.4,59,Loamy,Haryana,Cotton,Balanced NPK
+46,10,25,30,52,7.0,328,Silty,Rajasthan,Groundnut,DAP
+41,20,36,32,47,6.5,211,Sandy,West Bengal,Groundnut,DAP
+87,10,50,33,60,4.7,249,Loamy,West Bengal,Cotton,DAP
+82,35,45,32,45,5.6,242,Clay,Rajasthan,Wheat,Balanced NPK
+101,41,51,31,82,6.3,338,Silty,West Bengal,Maize,Balanced NPK
+97,39,35,37,64,7.5,329,Silty,Haryana,Cotton,Balanced NPK
+105,10,31,38,64,6.0,88,Sandy,Punjab,Cotton,DAP
+11,23,17,23,82,6.7,155,Sandy,Andhra Pradesh,Groundnut,Urea
+57,15,8,21,77,6.2,261,Loamy,Telangana,Wheat,DAP
+45,79,22,36,95,6.0,276,Loamy,Andhra Pradesh,Cotton,MOP
+13,59,80,28,48,6.1,304,Silty,Andhra Pradesh,Rice,Urea
+41,54,66,30,46,7.2,303,Silty,Gujarat,Wheat,Balanced NPK
+63,27,10,29,73,7.1,51,Loamy,Gujarat,Wheat,DAP
+111,78,26,20,75,7.3,181,Clay,Kerala,Wheat,MOP
+91,8,63,24,84,6.3,152,Silty,Haryana,Rice,DAP
+85,47,9,38,78,6.2,270,Silty,Telangana,Rice,MOP
+67,23,54,25,52,7.0,333,Silty,Tamil Nadu,Groundnut,DAP
+91,28,51,33,46,6.9,199,Sandy,West Bengal,Wheat,DAP
+10,51,40,38,47,6.3,156,Clay,Andhra Pradesh,Millets,Urea
+82,6,43,33,78,5.6,212,Clay,West Bengal,Maize,DAP
+94,35,43,24,89,4.7,253,Loamy,Rajasthan,Cotton,Lime
+15,31,7,21,88,5.9,98,Silty,West Bengal,Groundnut,Urea
+53,63,51,36,72,6.0,57,Silty,Rajasthan,Rice,Balanced NPK
+118,26,24,20,75,5.1,232,Loamy,West Bengal,Rice,DAP
+98,80,34,25,60,7.2,265,Silty,Rajasthan,Rice,Balanced NPK
+25,54,5,30,57,5.0,56,Sandy,Punjab,Wheat,Urea
+99,64,26,19,78,5.5,148,Sandy,Andhra Pradesh,Cotton,MOP
+34,13,49,22,65,5.9,294,Clay,Andhra Pradesh,Rice,Urea
+59,47,69,37,48,6.1,332,Clay,Haryana,Rice,Balanced NPK
+21,23,78,18,49,4.6,344,Sandy,Andhra Pradesh,Wheat,Urea
+84,8,13,28,71,6.4,120,Sandy,Tamil Nadu,Millets,DAP
+95,73,18,28,83,7.0,275,Clay,Kerala,Millets,MOP
+89,21,72,28,81,6.6,328,Silty,Karnataka,Rice,DAP
+10,9,76,26,91,6.7,335,Loamy,Gujarat,Cotton,Urea
+100,45,77,28,65,5.0,296,Sandy,Kerala,Millets,Lime
+111,18,36,23,87,7.2,257,Sandy,Karnataka,Wheat,DAP
+113,56,66,33,54,7.0,178,Sandy,Gujarat,Millets,Balanced NPK
+102,15,64,22,82,4.6,99,Loamy,Telangana,Maize,DAP
+64,64,47,39,79,6.1,53,Silty,Gujarat,Groundnut,Balanced NPK
+115,45,14,29,55,7.5,241,Sandy,Tamil Nadu,Millets,MOP
+23,42,8,24,85,5.7,297,Clay,Rajasthan,Wheat,Urea
+91,52,55,37,63,6.6,93,Loamy,Gujarat,Groundnut,Balanced NPK
+32,71,22,31,68,4.5,276,Sandy,Andhra Pradesh,Wheat,Urea
+72,38,49,28,54,5.4,178,Silty,Punjab,Millets,Lime
+32,24,21,23,46,6.8,84,Sandy,Kerala,Rice,Urea
+55,64,21,27,63,5.3,173,Loamy,Kerala,Maize,MOP
+120,34,14,18,54,7.1,349,Loamy,Telangana,Groundnut,MOP
+43,16,5,36,70,5.1,252,Sandy,West Bengal,Millets,DAP
+30,73,61,28,59,5.1,281,Sandy,Haryana,Maize,Urea
+110,80,55,34,44,4.9,277,Loamy,Rajasthan,Groundnut,Lime
+67,12,77,33,44,6.9,276,Loamy,Karnataka,Cotton,DAP
+71,17,63,35,43,7.5,328,Loamy,Rajasthan,Wheat,DAP
+110,32,12,31,73,7.4,123,Sandy,Karnataka,Maize,MOP
+18,80,80,39,60,6.9,143,Clay,Tamil Nadu,Maize,Urea
+92,63,42,39,41,7.0,58,Silty,Karnataka,Maize,Balanced NPK
+96,12,43,27,87,5.7,53,Sandy,Gujarat,Cotton,DAP
+108,20,76,39,60,5.6,68,Silty,Karnataka,Maize,DAP
+11,9,43,26,52,7.1,206,Loamy,Gujarat,Groundnut,Urea
+18,20,41,35,61,6.5,326,Sandy,Telangana,Groundnut,Urea
+52,32,38,34,70,5.5,184,Silty,West Bengal,Wheat,Balanced NPK
+118,69,32,23,50,5.3,50,Clay,Karnataka,Wheat,Lime
+60,52,19,20,80,5.5,225,Clay,Andhra Pradesh,Cotton,MOP
+111,42,68,33,46,5.8,259,Loamy,Telangana,Millets,Balanced NPK
+57,64,17,27,41,5.3,298,Sandy,Punjab,Cotton,MOP
+87,53,56,40,46,5.9,343,Loamy,Karnataka,Maize,Balanced NPK
+112,76,5,33,73,6.1,221,Sandy,West Bengal,Groundnut,MOP
+120,60,74,21,72,5.6,198,Sandy,Gujarat,Wheat,Balanced NPK
+97,54,39,40,89,6.5,123,Clay,Haryana,Maize,Balanced NPK
+16,61,42,23,81,6.6,289,Silty,West Bengal,Millets,Urea
+98,43,74,24,56,6.1,299,Sandy,Kerala,Groundnut,Balanced NPK
+48,69,51,37,74,5.2,182,Sandy,Andhra Pradesh,Cotton,Lime
+52,24,15,36,90,4.8,330,Clay,Karnataka,Wheat,DAP
+20,70,11,28,82,7.0,264,Loamy,Karnataka,Groundnut,Urea
+52,61,44,26,47,4.6,115,Loamy,Kerala,Rice,Lime
+64,21,41,31,71,6.4,217,Clay,Karnataka,Wheat,DAP
+25,34,40,20,87,7.4,163,Sandy,Rajasthan,Millets,Urea
+74,77,19,25,94,4.8,312,Clay,Punjab,Rice,MOP
+38,79,77,29,92,6.6,280,Clay,Rajasthan,Millets,Urea
+43,7,16,31,86,4.7,242,Loamy,Rajasthan,Cotton,DAP
+77,34,65,31,74,6.7,244,Silty,Gujarat,Millets,Balanced NPK
+47,66,38,30,79,5.1,94,Sandy,Gujarat,Cotton,Lime
+100,34,20,20,66,6.6,162,Loamy,Tamil Nadu,Groundnut,MOP
+34,64,29,21,49,5.5,345,Loamy,Gujarat,Groundnut,Urea
+33,41,61,30,79,6.5,263,Loamy,Rajasthan,Rice,Urea
+18,80,21,22,76,7.2,107,Silty,Tamil Nadu,Rice,Urea
+84,76,71,31,58,7.3,296,Clay,Punjab,Rice,Balanced NPK
+48,42,5,39,94,6.4,337,Sandy,Rajasthan,Rice,MOP
+48,44,31,39,78,7.5,214,Sandy,Andhra Pradesh,Millets,Balanced NPK
+98,24,8,32,82,5.9,160,Clay,Kerala,Millets,DAP
+21,54,65,25,78,7.5,322,Clay,Kerala,Wheat,Urea
+28,12,22,32,74,6.9,304,Clay,Kerala,Rice,Urea
+40,25,32,37,89,7.2,97,Clay,Andhra Pradesh,Cotton,DAP
+70,69,40,21,89,6.3,79,Sandy,Gujarat,Groundnut,Balanced NPK
+34,36,36,39,71,5.6,134,Loamy,Haryana,Millets,Urea
+119,69,25,37,47,7.1,83,Silty,Kerala,Maize,MOP
+58,10,42,40,91,5.6,331,Sandy,Rajasthan,Groundnut,DAP
+38,50,63,36,82,6.9,266,Silty,West Bengal,Maize,Urea
+35,16,42,21,76,5.7,65,Sandy,Haryana,Wheat,Urea
+47,47,56,28,94,7.2,147,Silty,Kerala,Groundnut,Balanced NPK
+13,8,58,25,76,5.7,316,Silty,Telangana,Cotton,Urea
+104,70,14,21,72,6.4,130,Clay,Haryana,Cotton,MOP
+99,53,44,30,43,5.2,341,Loamy,Punjab,Rice,Lime
+22,76,70,20,79,6.4,327,Silty,Tamil Nadu,Cotton,Urea
+65,47,19,22,59,6.7,118,Clay,Punjab,Cotton,MOP
+61,76,12,37,44,7.4,138,Clay,Telangana,Wheat,MOP
+109,79,18,24,81,4.8,218,Silty,Gujarat,Wheat,MOP
+83,62,62,36,57,7.2,197,Sandy,Haryana,Maize,Balanced NPK
+58,7,18,25,75,6.8,77,Silty,Haryana,Millets,DAP
+74,23,51,27,58,5.0,280,Silty,Andhra Pradesh,Rice,DAP
+56,58,50,39,62,6.7,249,Clay,Karnataka,Maize,Balanced NPK
+119,40,56,20,74,5.3,257,Clay,Karnataka,Millets,Lime
+10,35,13,39,63,5.9,66,Loamy,Haryana,Groundnut,Urea
+89,78,41,23,60,6.6,181,Clay,Karnataka,Wheat,Balanced NPK
+88,12,55,21,71,5.1,141,Sandy,Andhra Pradesh,Maize,DAP
+13,28,59,34,58,4.8,252,Silty,Karnataka,Maize,Urea
+27,13,10,30,61,6.4,299,Silty,Telangana,Cotton,Urea
+46,22,65,38,93,6.0,107,Clay,West Bengal,Wheat,DAP
+82,49,13,35,52,6.7,214,Clay,Telangana,Millets,MOP
+119,26,53,19,45,5.8,168,Loamy,Kerala,Cotton,DAP
+54,53,18,38,83,6.2,175,Loamy,Gujarat,Maize,MOP
+102,76,79,36,54,6.2,72,Loamy,Kerala,Rice,Balanced NPK
+47,77,9,21,51,7.0,77,Clay,Telangana,Cotton,MOP
+49,68,75,24,73,5.6,315,Sandy,Telangana,Rice,Balanced NPK
+55,72,60,20,85,6.5,120,Loamy,Kerala,Maize,Balanced NPK
+54,48,10,31,43,5.3,300,Loamy,Andhra Pradesh,Groundnut,MOP
+86,14,11,33,63,5.2,111,Sandy,West Bengal,Millets,DAP
+12,65,45,27,70,4.9,59,Loamy,Karnataka,Maize,Urea
+55,79,26,35,43,7.3,99,Sandy,Rajasthan,Wheat,MOP
+57,42,42,27,41,5.6,169,Silty,Rajasthan,Millets,Balanced NPK
+95,71,79,28,59,5.9,264,Silty,Rajasthan,Groundnut,Balanced NPK
+38,17,65,28,64,6.1,64,Sandy,Punjab,Wheat,Urea
+77,36,46,25,64,5.4,224,Clay,Tamil Nadu,Groundnut,Lime
+105,8,60,27,48,5.0,335,Loamy,Andhra Pradesh,Wheat,DAP
+21,22,31,40,85,6.7,334,Sandy,Gujarat,Wheat,Urea
+84,44,18,24,55,6.6,183,Silty,Gujarat,Millets,MOP
+84,60,51,36,69,5.6,345,Loamy,Rajasthan,Maize,Balanced NPK
+102,26,20,30,85,4.8,126,Silty,Telangana,Groundnut,DAP
+12,76,11,33,50,4.6,278,Clay,Telangana,Millets,Urea
+83,60,7,39,53,6.0,116,Loamy,Gujarat,Rice,MOP
+109,36,59,37,78,6.2,53,Loamy,Punjab,Millets,Balanced NPK
+64,34,74,31,64,5.7,285,Clay,Tamil Nadu,Maize,Balanced NPK
+68,31,23,28,46,6.3,55,Clay,Haryana,Cotton,MOP
+26,30,26,21,66,7.4,238,Silty,Kerala,Cotton,Urea
+73,72,12,33,56,4.9,317,Clay,West Bengal,Groundnut,MOP
+98,28,71,21,42,5.6,175,Sandy,Haryana,Groundnut,DAP
+120,26,51,25,90,5.8,123,Clay,Tamil Nadu,Maize,DAP
+20,9,9,31,66,7.4,52,Clay,West Bengal,Millets,Urea
+89,70,54,36,77,6.6,61,Clay,Gujarat,Rice,Balanced NPK
+84,78,79,19,46,7.1,246,Sandy,Tamil Nadu,Groundnut,Balanced NPK
+108,40,31,35,90,7.3,347,Silty,Kerala,Groundnut,Balanced NPK
+87,70,12,25,42,5.6,313,Sandy,Gujarat,Groundnut,MOP
+31,7,57,30,59,7.4,52,Sandy,Tamil Nadu,Wheat,Urea
+99,73,36,23,76,5.9,275,Clay,Kerala,Wheat,Balanced NPK
+20,49,45,29,86,5.0,334,Sandy,Punjab,Rice,Urea
+13,24,22,34,79,6.9,218,Sandy,West Bengal,Millets,Urea
+37,55,12,36,50,5.9,222,Sandy,Gujarat,Wheat,Urea
+17,64,5,32,84,7.1,296,Silty,Haryana,Maize,Urea
+67,13,30,21,59,5.5,115,Silty,Telangana,Wheat,DAP
+19,7,15,30,44,6.6,322,Silty,Karnataka,Groundnut,Urea
+107,47,14,38,52,6.9,319,Silty,Telangana,Groundnut,MOP
+40,49,65,23,47,5.8,216,Sandy,Kerala,Cotton,Balanced NPK
+13,74,47,32,57,6.8,172,Clay,Andhra Pradesh,Groundnut,Urea
+21,34,59,31,76,5.8,321,Silty,Karnataka,Groundnut,Urea
+13,70,71,19,93,7.4,112,Loamy,Gujarat,Rice,Urea
+13,37,31,30,40,6.0,153,Sandy,Kerala,Maize,Urea
+26,24,13,23,57,4.6,289,Loamy,Haryana,Millets,Urea
+51,6,56,21,90,6.9,289,Clay,West Bengal,Wheat,DAP
+117,42,31,20,81,5.7,242,Silty,Gujarat,Millets,Balanced NPK
+26,11,69,30,61,6.1,133,Clay,Telangana,Cotton,Urea
+84,17,54,37,50,7.4,223,Clay,Haryana,Wheat,DAP
+69,27,54,33,94,4.8,175,Clay,West Bengal,Rice,DAP
+36,57,46,29,46,6.6,242,Clay,Kerala,Maize,Urea
+23,6,18,22,90,5.0,169,Sandy,Andhra Pradesh,Millets,Urea
+101,52,73,27,93,7.0,301,Clay,Karnataka,Wheat,Balanced NPK
+74,41,7,20,58,6.5,94,Clay,Tamil Nadu,Wheat,MOP
+85,45,30,23,74,4.9,114,Sandy,Kerala,Rice,Lime
+16,36,66,31,62,7.5,79,Clay,Andhra Pradesh,Millets,Urea
+61,38,57,36,95,5.7,307,Sandy,Punjab,Rice,Balanced NPK
+37,29,43,25,68,6.8,339,Silty,Haryana,Millets,Urea
+53,31,50,22,85,6.5,289,Sandy,Karnataka,Wheat,Balanced NPK
+106,10,45,21,59,5.8,275,Loamy,Karnataka,Wheat,DAP
+74,76,43,27,91,4.9,198,Loamy,Gujarat,Rice,Lime
+56,67,26,20,50,5.8,166,Sandy,Andhra Pradesh,Millets,MOP
+11,22,79,29,61,7.5,320,Loamy,West Bengal,Wheat,Urea
+104,52,25,18,67,5.1,230,Sandy,Punjab,Wheat,MOP
+110,62,27,20,72,7.0,325,Clay,Gujarat,Wheat,MOP
+54,75,37,25,63,6.1,112,Loamy,Telangana,Wheat,Balanced NPK
+53,71,51,26,65,5.7,317,Clay,Tamil Nadu,Cotton,Balanced NPK
+31,35,25,22,76,7.2,318,Loamy,Andhra Pradesh,Groundnut,Urea
+36,52,7,26,85,5.1,175,Loamy,Haryana,Maize,Urea
+21,23,42,37,76,6.9,201,Clay,Punjab,Groundnut,Urea
+33,67,34,35,80,6.7,89,Sandy,Karnataka,Rice,Urea
+62,19,66,30,90,6.7,228,Sandy,Telangana,Millets,DAP
+62,12,58,25,52,5.2,187,Silty,Andhra Pradesh,Rice,DAP
+71,69,32,21,80,5.1,190,Loamy,Karnataka,Wheat,Lime
+92,73,74,19,76,5.7,272,Sandy,Rajasthan,Wheat,Balanced NPK
+76,68,63,33,78,5.7,70,Loamy,Rajasthan,Millets,Balanced NPK
+45,59,76,20,81,5.0,265,Silty,Haryana,Cotton,Lime
+88,58,23,25,57,6.4,245,Clay,Gujarat,Rice,MOP
+31,12,78,39,94,6.2,327,Clay,Punjab,Wheat,Urea
+58,39,20,18,79,5.7,216,Sandy,Kerala,Wheat,MOP
+68,61,26,24,70,6.7,277,Clay,Karnataka,Wheat,MOP
+64,67,12,39,52,6.2,85,Sandy,Andhra Pradesh,Cotton,MOP
+80,34,63,27,69,6.8,218,Loamy,Kerala,Groundnut,Balanced NPK
+115,75,69,28,55,6.9,82,Clay,Haryana,Millets,Balanced NPK
+77,60,19,29,61,5.4,347,Sandy,Haryana,Wheat,MOP
+103,52,18,32,73,6.9,178,Sandy,Kerala,Millets,MOP
+64,41,10,32,87,6.9,109,Clay,Punjab,Rice,MOP
+24,47,61,21,51,4.9,168,Silty,Tamil Nadu,Groundnut,Urea
+113,29,20,25,81,7.2,245,Sandy,Rajasthan,Cotton,DAP
+14,49,21,40,88,5.2,317,Loamy,Punjab,Groundnut,Urea
+94,60,18,34,84,6.5,69,Sandy,Telangana,Rice,MOP
+73,59,42,20,84,6.3,296,Sandy,Rajasthan,Cotton,Balanced NPK
+16,39,14,21,72,4.9,151,Silty,West Bengal,Millets,Urea
+87,46,7,20,41,6.4,173,Loamy,Haryana,Maize,MOP
+56,49,28,18,48,4.7,151,Sandy,Andhra Pradesh,Cotton,MOP
+118,8,25,29,66,7.5,51,Clay,Kerala,Rice,DAP
+32,21,44,18,65,4.6,128,Sandy,Haryana,Maize,Urea
+115,53,64,36,81,6.2,232,Silty,Karnataka,Maize,Balanced NPK
+60,53,60,24,41,6.7,57,Clay,Haryana,Groundnut,Balanced NPK
+109,19,60,27,70,6.7,287,Sandy,Tamil Nadu,Maize,DAP
+46,80,71,32,69,7.3,312,Silty,Gujarat,Groundnut,Balanced NPK
+82,7,51,19,68,4.8,58,Sandy,Telangana,Millets,DAP
+87,79,32,35,84,7.2,118,Silty,Karnataka,Millets,Balanced NPK
+30,55,50,38,95,5.5,54,Sandy,West Bengal,Cotton,Urea
+39,31,32,24,43,6.0,258,Clay,Andhra Pradesh,Groundnut,Urea
+65,17,9,36,57,7.0,79,Clay,Haryana,Cotton,DAP
+34,69,21,21,52,6.9,237,Silty,Telangana,Millets,Urea
+25,7,10,27,58,5.8,198,Silty,Karnataka,Millets,Urea
+41,17,48,29,41,6.2,187,Silty,Haryana,Rice,DAP
+31,54,24,37,44,5.9,161,Loamy,West Bengal,Millets,Urea
+40,67,38,32,84,5.6,181,Clay,Telangana,Maize,Balanced NPK
+85,14,47,36,79,6.9,177,Loamy,Telangana,Wheat,DAP
+68,41,59,40,83,7.0,78,Clay,West Bengal,Cotton,Balanced NPK
+35,23,51,25,65,6.6,309,Loamy,Andhra Pradesh,Maize,Urea
+73,80,21,40,80,6.6,342,Sandy,Telangana,Cotton,MOP
+71,77,62,34,56,7.3,65,Loamy,Kerala,Wheat,Balanced NPK
+60,61,53,32,78,5.2,248,Loamy,Kerala,Cotton,Lime
+33,40,48,27,50,5.5,187,Clay,Kerala,Cotton,Urea
+43,40,50,29,69,6.7,95,Loamy,Gujarat,Maize,Balanced NPK
+11,7,35,24,71,5.3,70,Loamy,Rajasthan,Wheat,Urea
+69,56,53,40,42,6.8,244,Loamy,Rajasthan,Wheat,Balanced NPK
+79,6,52,38,88,4.6,95,Sandy,West Bengal,Wheat,DAP
+53,33,40,40,50,6.0,202,Loamy,Haryana,Millets,Balanced NPK
+44,25,17,39,83,6.7,271,Clay,Gujarat,Maize,DAP
+99,62,11,29,88,5.8,177,Loamy,Punjab,Groundnut,MOP
+114,49,14,33,40,7.2,172,Silty,Punjab,Groundnut,MOP
+59,28,23,33,78,5.7,148,Sandy,Kerala,Wheat,DAP
+11,72,18,22,74,6.6,101,Silty,Gujarat,Millets,Urea
+107,65,56,18,59,4.9,141,Loamy,Gujarat,Groundnut,Lime
+29,31,45,20,68,6.6,57,Silty,West Bengal,Cotton,Urea
+103,52,51,37,75,7.0,113,Sandy,Rajasthan,Rice,Balanced NPK
+103,71,10,29,94,7.4,312,Sandy,Karnataka,Groundnut,MOP
+88,44,48,37,94,6.5,183,Sandy,West Bengal,Cotton,Balanced NPK
+44,62,9,32,95,5.8,281,Sandy,Telangana,Millets,MOP
+62,76,58,22,42,7.2,170,Sandy,Andhra Pradesh,Millets,Balanced NPK
+110,34,33,24,73,4.7,147,Loamy,Rajasthan,Millets,Lime
+57,45,23,34,63,5.6,72,Sandy,Tamil Nadu,Cotton,MOP
+100,65,34,36,53,6.1,122,Silty,Tamil Nadu,Rice,Balanced NPK
+49,67,28,35,79,5.7,57,Silty,West Bengal,Groundnut,MOP
+10,53,17,30,80,4.6,64,Loamy,Gujarat,Rice,Urea
+38,79,48,27,85,6.6,291,Silty,Karnataka,Cotton,Urea
+117,59,72,22,57,5.7,280,Clay,Tamil Nadu,Wheat,Balanced NPK
+66,73,5,24,77,5.7,178,Silty,Punjab,Millets,MOP
+101,79,73,34,48,4.7,77,Silty,Punjab,Maize,Lime
+55,10,62,25,60,7.1,164,Silty,West Bengal,Groundnut,DAP
+30,22,19,26,66,5.5,163,Loamy,Rajasthan,Rice,Urea
+82,75,73,29,54,6.0,293,Silty,Tamil Nadu,Rice,Balanced NPK
+97,31,37,32,79,7.3,246,Clay,Telangana,Cotton,Balanced NPK
+103,8,45,33,60,6.7,230,Sandy,Telangana,Wheat,DAP
+78,69,58,38,73,5.8,230,Clay,Telangana,Millets,Balanced NPK
+64,72,77,34,83,5.2,234,Clay,Karnataka,Cotton,Lime
+33,54,35,30,57,5.5,74,Sandy,Haryana,Wheat,Urea
+110,18,13,27,91,4.9,143,Silty,Karnataka,Wheat,DAP
+69,21,38,26,70,5.0,163,Silty,Haryana,Millets,DAP
+23,18,59,30,70,7.3,243,Loamy,Tamil Nadu,Cotton,Urea
+115,19,80,26,86,5.5,235,Silty,Andhra Pradesh,Cotton,DAP
+72,36,21,31,49,7.5,138,Loamy,Kerala,Groundnut,MOP
+102,76,43,23,87,6.0,171,Sandy,Tamil Nadu,Millets,Balanced NPK
+41,26,30,20,83,5.7,313,Sandy,Kerala,Cotton,DAP
+100,26,57,24,91,6.2,313,Clay,Kerala,Wheat,DAP
+105,66,60,26,90,6.7,198,Clay,Karnataka,Wheat,Balanced NPK
+34,8,76,35,44,5.2,282,Loamy,Andhra Pradesh,Rice,Urea
+64,11,35,25,92,5.7,343,Loamy,Andhra Pradesh,Cotton,DAP
+120,6,31,23,46,6.3,157,Sandy,Gujarat,Groundnut,DAP
+105,8,31,19,45,7.2,142,Clay,Rajasthan,Wheat,DAP
+50,73,39,19,56,6.1,138,Silty,Punjab,Wheat,Balanced NPK
+73,62,78,20,50,5.6,305,Sandy,West Bengal,Millets,Balanced NPK
+108,14,24,38,49,5.3,179,Loamy,Telangana,Cotton,DAP
+117,70,28,23,90,6.0,79,Clay,Telangana,Wheat,MOP
+75,56,29,23,86,4.9,204,Sandy,West Bengal,Groundnut,MOP
+61,40,59,38,91,5.1,314,Loamy,Andhra Pradesh,Rice,Lime
+87,37,67,35,57,7.0,250,Clay,West Bengal,Millets,Balanced NPK
+29,60,75,21,88,6.9,187,Clay,Haryana,Rice,Urea
+51,13,35,36,45,7.2,88,Silty,Andhra Pradesh,Maize,DAP
+39,12,21,31,81,4.6,88,Loamy,Punjab,Rice,Urea
+55,71,79,33,66,6.3,64,Clay,Gujarat,Maize,Balanced NPK
+54,6,35,34,79,6.2,142,Silty,Andhra Pradesh,Maize,DAP
+69,47,19,36,57,6.6,188,Loamy,Haryana,Rice,MOP
+85,50,10,36,89,4.5,242,Loamy,Punjab,Millets,MOP
+28,21,74,27,81,5.5,238,Clay,Karnataka,Maize,Urea
+48,31,29,22,76,5.7,252,Loamy,Gujarat,Cotton,MOP
+79,10,59,28,83,5.5,299,Loamy,Karnataka,Millets,DAP
+119,17,47,31,75,6.4,220,Loamy,Andhra Pradesh,Millets,DAP
+13,47,64,30,90,6.1,258,Sandy,Telangana,Maize,Urea
+92,49,6,19,49,5.4,311,Silty,Rajasthan,Millets,MOP
+53,49,56,23,85,5.9,308,Sandy,Punjab,Rice,Balanced NPK
+77,20,76,37,90,5.2,94,Sandy,Tamil Nadu,Maize,DAP
+47,7,19,30,60,5.7,276,Sandy,Haryana,Maize,DAP
+40,19,12,21,64,6.7,294,Silty,Kerala,Cotton,DAP
+76,46,58,32,95,5.3,126,Sandy,Haryana,Millets,Lime
+39,24,28,34,88,4.5,74,Silty,Andhra Pradesh,Groundnut,Urea
+56,48,74,24,67,6.4,243,Silty,Haryana,Groundnut,Balanced NPK
+113,70,47,28,92,6.4,198,Silty,Karnataka,Millets,Balanced NPK
+90,27,41,40,83,5.8,259,Silty,Gujarat,Groundnut,DAP
+46,16,50,38,60,6.0,63,Clay,Telangana,Rice,DAP
+71,7,66,18,86,5.1,328,Sandy,West Bengal,Maize,DAP
+107,55,20,37,71,4.7,300,Sandy,Gujarat,Cotton,MOP
+51,23,27,28,75,7.3,188,Clay,Kerala,Wheat,DAP
+61,72,45,35,63,6.9,72,Clay,Kerala,Millets,Balanced NPK
+20,13,55,25,78,6.2,341,Clay,Andhra Pradesh,Wheat,Urea
+32,70,60,40,66,5.0,226,Sandy,Punjab,Rice,Urea
+42,77,52,31,55,5.4,167,Sandy,Andhra Pradesh,Maize,Lime
+24,79,20,28,62,7.0,321,Clay,Andhra Pradesh,Wheat,Urea
+90,18,9,19,86,6.0,256,Silty,Telangana,Wheat,DAP
+11,79,43,36,72,5.5,131,Clay,Karnataka,Groundnut,Urea
+107,67,15,29,79,6.1,306,Silty,Punjab,Cotton,MOP
+102,73,42,20,68,5.8,122,Loamy,Gujarat,Millets,Balanced NPK
+17,57,66,38,49,6.1,298,Sandy,Telangana,Maize,Urea
+46,76,41,19,90,6.7,143,Silty,Karnataka,Rice,Balanced NPK
+91,70,42,28,51,5.1,168,Sandy,West Bengal,Millets,Lime
+29,66,78,19,88,5.9,318,Silty,Punjab,Groundnut,Urea
+99,59,25,32,70,6.7,54,Sandy,Telangana,Maize,MOP
+107,43,44,40,89,5.5,95,Silty,Rajasthan,Groundnut,Balanced NPK
+66,34,29,25,84,6.3,67,Loamy,Gujarat,Rice,MOP
+95,12,67,33,77,7.2,198,Loamy,West Bengal,Millets,DAP
+105,61,19,21,66,7.4,147,Loamy,Telangana,Groundnut,MOP
+39,53,34,20,75,6.3,194,Silty,Haryana,Groundnut,Urea
+88,48,67,22,57,6.7,56,Silty,Punjab,Millets,Balanced NPK
+47,73,69,19,49,5.6,207,Clay,Kerala,Wheat,Balanced NPK
+51,69,28,36,49,6.1,75,Clay,West Bengal,Maize,MOP
+54,8,54,38,44,4.5,161,Clay,Tamil Nadu,Maize,DAP
+62,25,31,38,47,4.6,219,Silty,West Bengal,Rice,DAP
+84,44,66,22,82,5.3,80,Sandy,Rajasthan,Rice,Lime
+105,30,47,27,57,4.7,239,Silty,Haryana,Rice,Lime
+88,49,21,23,89,6.9,204,Sandy,Andhra Pradesh,Wheat,MOP
+12,71,60,33,81,6.7,287,Sandy,Karnataka,Wheat,Urea
+70,79,72,36,43,6.8,233,Silty,Tamil Nadu,Millets,Balanced NPK
+87,64,27,37,72,7.1,225,Clay,Rajasthan,Groundnut,MOP
+119,13,62,19,41,4.8,83,Silty,Punjab,Wheat,DAP
+42,35,60,36,57,5.0,309,Sandy,Tamil Nadu,Wheat,Lime
+108,64,13,36,94,6.1,193,Silty,Telangana,Cotton,MOP
+79,61,77,20,95,4.7,52,Loamy,Haryana,Wheat,Lime
+65,11,30,29,41,5.8,254,Loamy,Karnataka,Maize,DAP
+116,7,15,36,69,5.7,234,Sandy,Karnataka,Groundnut,DAP
+72,38,46,32,75,7.3,331,Silty,Gujarat,Cotton,Balanced NPK
+18,49,21,21,75,5.0,72,Sandy,Telangana,Groundnut,Urea
+97,45,62,39,87,6.9,277,Clay,Karnataka,Rice,Balanced NPK
+76,63,53,28,85,5.7,337,Clay,Rajasthan,Cotton,Balanced NPK
+49,67,78,18,94,7.0,154,Silty,Kerala,Cotton,Balanced NPK
+13,25,42,39,72,7.1,211,Silty,Haryana,Wheat,Urea
+79,15,5,31,81,5.0,231,Silty,Karnataka,Rice,DAP
+111,41,69,32,40,6.8,128,Sandy,West Bengal,Rice,Balanced NPK
+88,39,78,36,63,5.7,177,Clay,Telangana,Cotton,Balanced NPK
+112,66,52,18,84,7.1,221,Loamy,Andhra Pradesh,Cotton,Balanced NPK
+78,9,55,37,64,5.2,337,Silty,Punjab,Rice,DAP
+111,27,74,19,85,6.9,252,Loamy,Tamil Nadu,Millets,DAP
+53,41,20,18,46,5.8,312,Clay,Gujarat,Maize,MOP
+84,71,31,39,93,4.6,89,Sandy,Karnataka,Groundnut,Lime
+56,46,5,37,43,5.6,144,Silty,Rajasthan,Groundnut,MOP
+46,30,23,33,95,6.4,130,Silty,Karnataka,Rice,MOP
+87,21,15,37,61,5.2,155,Loamy,Kerala,Maize,DAP
+87,59,35,33,85,6.9,95,Sandy,Telangana,Wheat,Balanced NPK
+70,20,11,32,54,7.4,283,Silty,Punjab,Millets,DAP
+100,12,7,29,50,7.2,192,Clay,Gujarat,Groundnut,DAP
+65,54,31,29,52,6.9,176,Sandy,Rajasthan,Wheat,Balanced NPK
+107,64,29,19,59,6.4,137,Silty,Karnataka,Cotton,MOP
+25,40,76,23,90,5.4,296,Clay,Kerala,Rice,Urea
+23,60,33,39,62,5.2,275,Loamy,Kerala,Wheat,Urea
+95,32,5,24,43,6.4,132,Sandy,Gujarat,Maize,MOP
+113,7,26,21,60,5.0,199,Silty,Karnataka,Groundnut,DAP
+77,43,36,20,59,4.8,172,Clay,Rajasthan,Maize,Lime
+85,54,26,29,63,5.7,205,Sandy,Gujarat,Rice,MOP
+48,54,13,25,84,7.4,251,Sandy,Karnataka,Rice,MOP
+48,27,27,23,77,6.4,226,Clay,Karnataka,Wheat,DAP
+104,43,63,30,52,6.5,179,Silty,Punjab,Groundnut,Balanced NPK
+86,12,74,36,43,6.7,346,Loamy,Haryana,Maize,DAP
+67,10,64,23,64,5.1,128,Silty,Rajasthan,Groundnut,DAP
+39,30,13,26,41,5.9,131,Loamy,Gujarat,Maize,Urea
+35,65,79,37,63,4.5,312,Clay,Kerala,Cotton,Urea
+25,6,38,37,95,6.3,269,Loamy,Tamil Nadu,Wheat,Urea
+51,30,46,32,71,4.8,195,Clay,Kerala,Groundnut,Lime
+35,59,43,38,60,6.8,244,Silty,Rajasthan,Wheat,Urea
+62,28,9,30,60,5.4,347,Loamy,Punjab,Millets,DAP
+16,30,61,40,71,5.4,110,Sandy,Punjab,Groundnut,Urea
+70,74,12,40,71,7.3,90,Sandy,Rajasthan,Cotton,MOP
+49,67,46,18,92,6.1,321,Silty,Rajasthan,Rice,Balanced NPK
+79,73,10,32,46,5.0,141,Sandy,Andhra Pradesh,Millets,MOP
+120,74,17,32,45,6.2,284,Sandy,Gujarat,Groundnut,MOP
+32,11,23,38,58,6.6,129,Loamy,Karnataka,Millets,Urea
+64,76,30,20,63,7.3,54,Loamy,Telangana,Cotton,Balanced NPK
+15,78,47,27,48,5.7,124,Silty,Tamil Nadu,Maize,Urea
+40,60,68,23,66,7.3,326,Clay,Haryana,Maize,Balanced NPK
+93,15,16,40,40,6.4,268,Clay,Kerala,Wheat,DAP
+91,8,77,33,68,5.9,83,Clay,Rajasthan,Millets,DAP
+64,66,70,18,76,5.4,104,Clay,Punjab,Maize,Lime
+105,43,12,23,86,6.1,300,Clay,Haryana,Cotton,MOP
+52,69,59,33,67,4.9,349,Loamy,West Bengal,Wheat,Lime
+111,54,59,30,86,6.3,231,Clay,Rajasthan,Groundnut,Balanced NPK
+104,48,11,35,76,7.5,203,Loamy,Haryana,Millets,MOP
+43,43,12,34,89,6.2,142,Clay,Punjab,Maize,MOP
+31,76,58,31,45,5.5,295,Sandy,Tamil Nadu,Millets,Urea
+98,58,62,39,41,5.6,288,Clay,Gujarat,Wheat,Balanced NPK
+37,19,34,34,84,7.5,190,Loamy,Tamil Nadu,Cotton,Urea
+109,45,23,37,78,6.4,321,Sandy,Gujarat,Millets,MOP
+57,57,5,33,64,5.3,213,Silty,Tamil Nadu,Groundnut,MOP
+57,5,67,28,52,6.2,196,Silty,Rajasthan,Wheat,DAP
+92,13,65,30,87,6.4,153,Silty,Andhra Pradesh,Wheat,DAP
+14,55,79,40,67,5.4,175,Loamy,Haryana,Groundnut,Urea
+108,44,38,24,89,6.6,183,Clay,Gujarat,Cotton,Balanced NPK
+114,55,48,20,44,6.6,134,Silty,Punjab,Wheat,Balanced NPK
+28,67,59,35,54,7.2,50,Clay,Punjab,Groundnut,Urea
+53,75,15,23,44,6.1,307,Clay,Kerala,Rice,MOP
+56,12,80,20,75,6.5,223,Silty,Gujarat,Cotton,DAP
+77,21,56,24,59,5.4,136,Silty,Gujarat,Wheat,DAP
+77,76,48,22,64,7.5,206,Loamy,Andhra Pradesh,Groundnut,Balanced NPK
+68,40,34,31,80,4.9,190,Sandy,Haryana,Rice,Lime
+35,55,67,27,91,4.6,332,Sandy,Kerala,Millets,Urea
+22,33,10,28,58,5.0,293,Loamy,Rajasthan,Cotton,Urea
+83,57,5,25,84,7.2,201,Clay,Punjab,Cotton,MOP
+43,77,47,32,90,6.9,211,Silty,Andhra Pradesh,Cotton,Balanced NPK
+29,69,29,18,43,4.6,57,Silty,Karnataka,Wheat,Urea
+35,40,21,38,50,5.9,345,Sandy,Haryana,Groundnut,Urea
+62,35,49,18,40,4.7,322,Clay,Kerala,Millets,Lime
+111,39,52,40,68,6.4,63,Silty,Gujarat,Wheat,Balanced NPK
+33,74,20,30,90,6.8,341,Sandy,Haryana,Groundnut,Urea
+101,30,7,40,92,6.0,211,Silty,Andhra Pradesh,Wheat,MOP
+82,71,18,34,43,5.7,195,Loamy,Rajasthan,Wheat,MOP
+120,40,77,35,58,4.7,226,Silty,West Bengal,Groundnut,Lime
+41,64,51,32,63,5.0,349,Clay,Haryana,Maize,Lime
+69,42,65,40,81,6.2,233,Silty,Tamil Nadu,Cotton,Balanced NPK
+41,72,6,35,51,4.7,209,Silty,Telangana,Rice,MOP
+88,79,72,24,84,6.7,133,Clay,Kerala,Maize,Balanced NPK
+68,66,68,18,65,6.1,99,Clay,West Bengal,Maize,Balanced NPK
+17,33,59,40,49,5.1,189,Sandy,Gujarat,Cotton,Urea
+23,68,61,35,94,6.6,100,Clay,Andhra Pradesh,Cotton,Urea
+46,17,19,34,48,5.7,317,Sandy,Rajasthan,Groundnut,DAP
+41,59,16,36,50,5.4,85,Clay,Haryana,Rice,MOP
+102,61,17,37,62,4.9,97,Silty,Karnataka,Maize,MOP
+68,42,42,22,53,6.5,303,Silty,Rajasthan,Wheat,Balanced NPK
+109,24,68,33,83,5.8,219,Clay,Telangana,Maize,DAP
+95,38,79,18,75,7.5,120,Loamy,Gujarat,Rice,Balanced NPK
+78,43,6,39,87,6.8,281,Sandy,Karnataka,Groundnut,MOP
+82,8,38,29,49,6.0,132,Sandy,Haryana,Wheat,DAP
+21,44,28,26,74,7.3,129,Silty,West Bengal,Wheat,Urea
+38,12,62,28,72,5.2,76,Loamy,Telangana,Maize,Urea
+75,19,20,33,66,6.7,204,Silty,Rajasthan,Groundnut,DAP
+64,9,61,39,73,6.4,184,Silty,West Bengal,Maize,DAP
+105,74,57,26,63,7.2,321,Loamy,Tamil Nadu,Maize,Balanced NPK
+46,79,31,26,88,4.8,269,Silty,Haryana,Groundnut,Lime
+85,37,44,27,41,6.5,108,Loamy,West Bengal,Maize,Balanced NPK
+95,57,34,34,48,6.1,240,Loamy,Haryana,Maize,Balanced NPK
+66,28,78,34,70,5.4,192,Silty,Andhra Pradesh,Maize,DAP
+35,27,8,33,94,4.9,238,Clay,Tamil Nadu,Rice,Urea
+109,6,12,39,86,5.2,173,Silty,Telangana,Wheat,DAP
+18,26,80,35,53,6.7,148,Loamy,Karnataka,Cotton,Urea
+48,10,67,22,83,4.6,270,Sandy,Punjab,Maize,DAP
+64,56,15,22,43,6.0,185,Clay,Andhra Pradesh,Groundnut,MOP
+58,15,36,34,58,7.1,124,Silty,Gujarat,Rice,DAP
+72,50,20,37,56,6.2,169,Sandy,Rajasthan,Wheat,MOP
+61,80,28,39,57,7.1,75,Silty,Kerala,Wheat,MOP
+53,33,64,37,45,6.3,80,Silty,West Bengal,Millets,Balanced NPK
+84,19,35,38,56,6.9,167,Silty,Telangana,Groundnut,DAP
+15,65,8,35,71,4.5,169,Loamy,Haryana,Wheat,Urea
+20,39,28,18,62,6.8,215,Clay,Rajasthan,Groundnut,Urea
+103,12,39,19,47,4.5,146,Silty,Telangana,Rice,DAP
+103,63,14,37,60,6.4,289,Silty,Rajasthan,Groundnut,MOP
+23,79,51,21,42,5.9,307,Sandy,Haryana,Rice,Urea
+114,44,76,36,78,4.6,118,Sandy,Punjab,Millets,Lime
+67,60,29,18,71,6.0,187,Clay,Tamil Nadu,Millets,MOP
+22,38,64,19,40,7.5,208,Sandy,Karnataka,Groundnut,Urea
+81,55,64,19,57,4.6,311,Silty,Rajasthan,Cotton,Lime
+12,16,41,38,56,4.8,94,Clay,Karnataka,Groundnut,Urea
+68,68,8,33,79,5.4,93,Sandy,Punjab,Wheat,MOP
+82,36,74,38,79,6.7,66,Loamy,Kerala,Groundnut,Balanced NPK
+39,37,64,30,58,6.8,321,Silty,Kerala,Wheat,Urea
+10,59,14,40,75,6.6,58,Clay,Haryana,Groundnut,Urea
+98,33,11,25,54,5.8,229,Silty,Punjab,Cotton,MOP
+59,75,80,34,55,6.1,131,Clay,Kerala,Groundnut,Balanced NPK
+31,56,40,37,95,4.6,166,Clay,Kerala,Rice,Urea
+44,54,69,20,71,5.2,110,Sandy,Haryana,Millets,Lime
+93,69,80,36,41,5.6,279,Silty,Andhra Pradesh,Wheat,Balanced NPK
+41,73,21,24,87,7.2,195,Loamy,Tamil Nadu,Millets,MOP
+95,46,70,37,52,4.6,262,Loamy,Andhra Pradesh,Rice,Lime
+67,67,29,37,44,5.0,297,Loamy,Andhra Pradesh,Wheat,MOP
+65,43,50,29,64,4.8,261,Loamy,West Bengal,Maize,Lime
+41,33,72,24,63,4.7,141,Clay,Kerala,Millets,Lime
+46,37,69,24,94,5.3,163,Clay,Karnataka,Cotton,Lime
+105,41,26,18,43,5.3,140,Clay,Haryana,Rice,MOP
+45,7,57,34,76,4.5,347,Silty,Rajasthan,Groundnut,DAP
+23,73,44,34,65,7.2,117,Sandy,West Bengal,Groundnut,Urea
+37,64,40,29,50,5.4,190,Silty,West Bengal,Maize,Urea
+75,14,41,30,86,7.5,307,Sandy,Gujarat,Groundnut,DAP
+35,77,65,39,59,6.5,179,Loamy,Andhra Pradesh,Groundnut,Urea
+71,76,59,32,85,5.9,240,Loamy,Haryana,Maize,Balanced NPK
+95,50,45,40,79,6.9,215,Loamy,Karnataka,Maize,Balanced NPK
+65,57,53,29,93,4.7,301,Loamy,Tamil Nadu,Cotton,Lime
+20,47,25,33,95,4.6,161,Silty,Tamil Nadu,Wheat,Urea
+115,11,78,25,69,6.6,274,Silty,Haryana,Wheat,DAP
+107,37,47,24,62,6.5,307,Sandy,Karnataka,Maize,Balanced NPK
+12,17,50,22,74,5.0,93,Clay,Tamil Nadu,Cotton,Urea
+31,44,29,26,56,6.6,349,Clay,Punjab,Groundnut,Urea
+106,55,64,39,78,5.0,221,Loamy,Telangana,Groundnut,Lime
+37,67,40,33,81,7.3,315,Clay,Gujarat,Wheat,Urea
+109,41,70,27,91,7.2,158,Loamy,West Bengal,Groundnut,Balanced NPK
+88,45,79,32,77,5.8,128,Clay,Tamil Nadu,Maize,Balanced NPK
+76,70,43,32,52,7.0,115,Loamy,Karnataka,Cotton,Balanced NPK
+70,74,54,18,84,5.1,256,Clay,Telangana,Cotton,Lime
+93,24,67,27,85,5.6,164,Sandy,Gujarat,Maize,DAP
+109,51,44,18,92,5.1,344,Silty,West Bengal,Groundnut,Lime
+65,54,64,34,88,7.0,148,Clay,Andhra Pradesh,Wheat,Balanced NPK
+71,59,21,37,72,6.0,270,Sandy,Karnataka,Cotton,MOP
+110,14,65,36,82,6.9,240,Sandy,Gujarat,Maize,DAP
+111,62,62,19,68,5.3,66,Clay,Rajasthan,Wheat,Lime
+39,9,37,39,92,6.6,230,Silty,Punjab,Maize,Urea
+17,24,34,31,66,5.8,78,Clay,West Bengal,Millets,Urea
+120,15,34,34,56,6.0,282,Clay,Rajasthan,Groundnut,DAP
+50,31,29,29,65,6.3,196,Loamy,Rajasthan,Wheat,MOP
+62,29,68,31,58,6.5,252,Silty,West Bengal,Rice,DAP
+25,14,46,40,86,7.0,112,Loamy,Rajasthan,Cotton,Urea
+108,26,54,33,43,5.0,91,Clay,Gujarat,Wheat,DAP
+62,10,61,36,81,6.6,329,Loamy,Telangana,Millets,DAP
+23,37,75,18,52,5.1,137,Silty,Karnataka,Maize,Urea
+49,21,43,22,82,6.1,292,Loamy,Andhra Pradesh,Maize,DAP
+38,24,51,29,81,5.4,209,Clay,Haryana,Groundnut,Urea
+65,31,67,24,57,6.4,289,Silty,Telangana,Wheat,Balanced NPK
+119,6,45,32,89,5.6,267,Clay,Tamil Nadu,Cotton,DAP
+37,51,31,26,58,6.6,159,Clay,Telangana,Maize,Urea
+82,7,23,40,90,6.5,248,Silty,Tamil Nadu,Millets,DAP
+58,61,6,27,91,5.9,191,Silty,Haryana,Wheat,MOP
+59,9,16,32,70,5.3,140,Sandy,Tamil Nadu,Wheat,DAP
+61,39,36,29,77,7.4,117,Silty,Tamil Nadu,Cotton,Balanced NPK
+91,18,60,37,79,4.6,129,Silty,Punjab,Rice,DAP
+106,66,69,29,47,7.2,126,Clay,Karnataka,Millets,Balanced NPK
+51,79,57,27,40,6.8,87,Sandy,Kerala,Wheat,Balanced NPK
+94,80,62,34,77,5.7,186,Sandy,Andhra Pradesh,Groundnut,Balanced NPK
+77,20,64,33,83,7.4,206,Loamy,Gujarat,Rice,DAP
+26,67,21,32,42,5.1,83,Silty,Rajasthan,Maize,Urea
+54,60,47,38,72,5.5,254,Loamy,Telangana,Rice,Balanced NPK
+58,17,19,23,54,5.0,285,Sandy,Kerala,Cotton,DAP
+62,63,59,30,63,4.9,219,Loamy,Haryana,Wheat,Lime
+22,45,68,26,87,7.3,137,Clay,Andhra Pradesh,Cotton,Urea
+25,35,69,35,45,5.9,152,Silty,Telangana,Rice,Urea
+86,11,7,20,54,6.5,266,Sandy,Haryana,Groundnut,DAP
+32,51,19,29,95,5.9,320,Loamy,West Bengal,Wheat,Urea
+94,80,46,29,92,7.2,338,Clay,Punjab,Maize,Balanced NPK
+42,56,65,19,91,4.6,231,Silty,Kerala,Millets,Lime
+53,51,8,21,54,7.0,244,Silty,Gujarat,Maize,MOP
+89,30,27,32,82,6.1,90,Clay,West Bengal,Millets,MOP
+71,13,50,18,86,5.0,121,Silty,Tamil Nadu,Rice,DAP
+79,73,18,19,60,6.0,301,Loamy,Telangana,Rice,MOP
+71,64,79,33,86,6.5,297,Loamy,Haryana,Rice,Balanced NPK
+60,25,79,23,63,7.2,73,Loamy,Karnataka,Wheat,DAP
+56,64,23,36,84,6.4,93,Clay,Andhra Pradesh,Millets,MOP
+43,16,45,31,84,6.7,210,Silty,Tamil Nadu,Maize,DAP
+65,23,29,36,66,6.9,326,Clay,Karnataka,Cotton,DAP
+44,29,76,18,85,7.5,206,Clay,Rajasthan,Rice,DAP
+25,51,14,34,40,6.7,245,Clay,Haryana,Maize,Urea
+29,65,17,29,40,6.4,106,Sandy,Gujarat,Cotton,Urea
+12,70,14,29,45,5.6,180,Silty,Telangana,Millets,Urea
+80,27,26,38,61,5.0,126,Clay,West Bengal,Cotton,DAP
+30,51,75,23,54,6.5,309,Sandy,Tamil Nadu,Rice,Urea
+36,15,40,26,91,5.5,105,Silty,Haryana,Wheat,Urea
+28,26,20,32,66,6.5,217,Clay,Punjab,Cotton,Urea
+58,74,54,18,46,6.1,94,Silty,Haryana,Maize,Balanced NPK
+23,69,62,31,68,7.1,186,Silty,Karnataka,Millets,Urea
+97,44,35,39,71,5.9,231,Clay,Tamil Nadu,Rice,Balanced NPK
+54,44,74,29,71,5.7,295,Silty,Gujarat,Cotton,Balanced NPK
+67,65,70,21,94,5.5,208,Silty,West Bengal,Cotton,Balanced NPK
+120,13,28,33,79,6.4,289,Sandy,Andhra Pradesh,Rice,DAP
+21,51,67,39,93,6.2,270,Clay,Rajasthan,Wheat,Urea
+57,70,73,39,46,5.8,58,Sandy,Gujarat,Groundnut,Balanced NPK
+89,7,37,39,81,5.8,269,Clay,Punjab,Groundnut,DAP
+69,48,38,28,62,6.3,216,Sandy,Haryana,Rice,Balanced NPK
+117,60,10,31,72,5.7,214,Silty,Karnataka,Rice,MOP
+78,35,53,34,50,6.7,255,Sandy,Telangana,Wheat,Balanced NPK
+82,23,22,21,68,6.8,95,Silty,Telangana,Maize,DAP
+16,36,70,38,68,6.8,319,Sandy,Telangana,Millets,Urea
+78,55,69,21,71,6.7,248,Sandy,Rajasthan,Wheat,Balanced NPK
+50,13,68,36,85,5.8,162,Silty,Kerala,Cotton,DAP
+75,31,39,31,83,6.7,342,Silty,Gujarat,Groundnut,Balanced NPK
+113,42,72,34,92,5.8,320,Sandy,Andhra Pradesh,Rice,Balanced NPK
+33,67,79,19,52,6.4,139,Silty,Punjab,Cotton,Urea
+118,54,29,27,95,6.9,258,Clay,Punjab,Maize,MOP
+89,22,40,27,92,6.7,76,Sandy,Rajasthan,Maize,DAP
+15,73,24,20,52,6.8,147,Clay,Kerala,Groundnut,Urea
+103,54,63,34,46,6.8,98,Clay,Haryana,Maize,Balanced NPK
+13,54,66,32,87,4.7,86,Loamy,Punjab,Millets,Urea
+99,73,35,32,93,7.1,341,Silty,Gujarat,Maize,Balanced NPK
+54,8,42,29,71,4.9,231,Loamy,Punjab,Groundnut,DAP
+106,57,35,29,73,5.9,62,Clay,Telangana,Groundnut,Balanced NPK
+75,11,50,35,45,6.6,72,Clay,West Bengal,Groundnut,DAP
+26,9,43,26,60,4.8,142,Sandy,Haryana,Groundnut,Urea
+50,49,27,19,43,5.6,210,Sandy,Telangana,Maize,MOP
+67,64,12,31,79,7.4,240,Loamy,Karnataka,Millets,MOP
+57,33,13,20,51,6.3,176,Loamy,Karnataka,Maize,MOP
+114,68,77,26,93,5.4,55,Silty,Gujarat,Millets,Lime
+10,66,56,26,57,5.6,317,Sandy,West Bengal,Cotton,Urea
+85,57,11,39,63,7.1,238,Sandy,Tamil Nadu,Maize,MOP
+28,30,33,21,86,7.2,294,Silty,Karnataka,Cotton,Urea
+17,24,28,29,47,5.3,293,Sandy,Haryana,Millets,Urea
+12,54,33,36,44,5.5,249,Silty,Gujarat,Maize,Urea
+108,54,60,26,42,6.6,233,Silty,West Bengal,Millets,Balanced NPK
+93,10,27,32,92,7.2,176,Silty,Rajasthan,Wheat,DAP
+10,29,11,37,67,6.4,87,Loamy,Andhra Pradesh,Wheat,Urea
+36,8,25,30,44,4.9,235,Sandy,Telangana,Millets,Urea
+63,61,30,30,89,7.0,170,Clay,Rajasthan,Millets,Balanced NPK
+102,48,62,26,53,7.2,258,Sandy,Haryana,Wheat,Balanced NPK
+104,29,24,37,93,5.5,72,Clay,Andhra Pradesh,Maize,DAP
+80,67,50,26,56,7.1,96,Silty,West Bengal,Wheat,Balanced NPK
+20,61,68,34,74,5.1,216,Sandy,West Bengal,Groundnut,Urea
+66,43,69,35,79,5.9,264,Clay,Telangana,Cotton,Balanced NPK
+97,33,78,28,87,4.7,120,Sandy,Telangana,Cotton,Lime
+32,21,18,40,50,5.8,173,Sandy,Andhra Pradesh,Maize,Urea
+75,69,49,21,94,6.6,56,Loamy,Punjab,Groundnut,Balanced NPK
+72,30,73,26,64,6.5,325,Clay,Karnataka,Groundnut,Balanced NPK
+50,12,63,27,64,6.0,50,Sandy,West Bengal,Rice,DAP
+44,67,65,26,80,5.5,336,Loamy,West Bengal,Groundnut,Balanced NPK
+101,44,14,30,48,6.1,258,Clay,Tamil Nadu,Maize,MOP
+70,49,28,27,56,7.0,165,Silty,Karnataka,Rice,MOP
+71,72,31,28,65,5.3,106,Loamy,Rajasthan,Groundnut,Lime
+109,69,54,38,76,6.3,91,Loamy,Andhra Pradesh,Cotton,Balanced NPK
+60,71,15,22,59,7.2,167,Loamy,Rajasthan,Rice,MOP
+17,14,13,22,90,4.8,254,Clay,West Bengal,Groundnut,Urea
+93,78,29,28,46,6.4,143,Clay,Rajasthan,Rice,MOP
+43,33,10,40,58,4.7,85,Sandy,Tamil Nadu,Maize,MOP
+41,41,42,25,83,5.6,152,Clay,Punjab,Wheat,Balanced NPK
+50,6,66,21,54,4.9,306,Silty,Telangana,Groundnut,DAP
+20,5,59,19,75,6.7,245,Sandy,Gujarat,Cotton,Urea
+120,52,19,40,81,6.4,174,Sandy,Gujarat,Rice,MOP
+42,53,80,38,47,4.8,59,Clay,Tamil Nadu,Groundnut,Lime
+42,44,53,21,74,5.3,300,Sandy,Telangana,Maize,Lime
+24,37,62,38,65,6.3,83,Loamy,West Bengal,Rice,Urea
+48,71,77,37,61,6.3,264,Loamy,Punjab,Wheat,Balanced NPK
+16,47,44,26,79,6.4,336,Sandy,Karnataka,Groundnut,Urea
+20,30,7,21,44,6.8,312,Sandy,Tamil Nadu,Groundnut,Urea
+40,72,19,18,53,4.7,180,Loamy,Telangana,Groundnut,MOP
+120,37,49,23,80,5.1,294,Silty,Andhra Pradesh,Wheat,Lime
+77,20,76,40,62,6.3,310,Silty,Andhra Pradesh,Wheat,DAP
+118,46,11,31,93,5.0,168,Silty,Tamil Nadu,Cotton,MOP
+108,19,40,19,58,5.4,117,Sandy,Rajasthan,Maize,DAP
+108,8,33,24,93,7.4,280,Silty,Haryana,Groundnut,DAP
+99,52,77,34,71,7.5,224,Sandy,Karnataka,Maize,Balanced NPK
+118,54,21,19,87,5.8,191,Sandy,Punjab,Maize,MOP
+35,40,75,20,40,6.1,180,Clay,Telangana,Rice,Urea
+66,48,45,27,42,5.4,317,Loamy,Punjab,Wheat,Lime
+104,8,65,30,47,6.2,180,Clay,Andhra Pradesh,Maize,DAP
+113,50,79,25,80,5.3,234,Clay,Haryana,Wheat,Lime
+59,62,58,33,61,6.6,51,Sandy,Rajasthan,Wheat,Balanced NPK
+37,21,70,32,83,6.4,176,Silty,Kerala,Millets,Urea
+63,21,49,24,57,6.2,309,Sandy,Karnataka,Maize,DAP
+52,31,14,29,91,5.0,282,Loamy,West Bengal,Groundnut,MOP
+87,73,67,39,43,6.7,324,Clay,West Bengal,Groundnut,Balanced NPK
+95,72,35,33,57,6.1,184,Loamy,Rajasthan,Wheat,Balanced NPK
+65,25,62,33,51,5.7,71,Clay,Kerala,Maize,DAP
+100,74,70,28,50,7.2,199,Clay,Andhra Pradesh,Maize,Balanced NPK
+19,43,15,32,86,6.8,61,Loamy,Punjab,Millets,Urea
+19,41,46,21,78,7.5,289,Loamy,Andhra Pradesh,Wheat,Urea
+102,32,32,23,41,6.6,157,Silty,Telangana,Rice,Balanced NPK
+66,80,68,34,43,6.7,249,Clay,Haryana,Wheat,Balanced NPK
+120,46,33,26,69,5.2,95,Loamy,Karnataka,Cotton,Lime
+105,48,72,20,91,5.6,202,Sandy,Andhra Pradesh,Cotton,Balanced NPK
+69,65,53,32,59,7.4,326,Loamy,Punjab,Groundnut,Balanced NPK
+115,53,21,20,91,5.6,174,Loamy,Rajasthan,Rice,MOP
+91,29,26,36,43,7.0,212,Silty,Rajasthan,Groundnut,DAP
+42,47,65,27,90,5.2,333,Loamy,West Bengal,Wheat,Lime
+32,60,13,31,81,6.4,192,Loamy,Haryana,Cotton,Urea
+94,31,42,18,65,6.3,111,Sandy,West Bengal,Wheat,Balanced NPK
+42,35,8,29,77,6.6,74,Loamy,Karnataka,Maize,MOP
+94,59,17,18,49,7.1,208,Loamy,Karnataka,Maize,MOP
+108,16,77,27,52,5.5,151,Sandy,Karnataka,Cotton,DAP
+81,12,37,26,81,5.5,165,Clay,Haryana,Rice,DAP
+118,52,62,35,95,5.5,256,Loamy,Haryana,Wheat,Balanced NPK
+58,7,37,23,54,7.0,297,Silty,Haryana,Rice,DAP
+28,6,57,22,72,5.6,307,Sandy,West Bengal,Wheat,Urea
+20,47,24,37,56,5.6,313,Silty,Punjab,Cotton,Urea
+94,21,57,21,75,5.9,233,Loamy,Andhra Pradesh,Cotton,DAP
+46,14,13,34,72,6.2,252,Loamy,Gujarat,Wheat,DAP
+51,16,64,23,76,4.8,278,Silty,Haryana,Millets,DAP
+18,65,77,37,94,6.2,341,Sandy,Karnataka,Millets,Urea
+46,16,48,39,55,4.6,306,Loamy,West Bengal,Wheat,DAP
+45,25,29,27,48,6.0,348,Sandy,Telangana,Rice,DAP
+71,43,72,35,77,4.9,160,Silty,Karnataka,Groundnut,Lime
+45,73,54,36,45,6.4,155,Clay,Punjab,Millets,Balanced NPK
+72,28,39,25,71,6.0,281,Sandy,Karnataka,Maize,DAP
+28,12,56,25,77,6.7,324,Loamy,West Bengal,Rice,Urea
+40,54,33,29,48,4.5,66,Sandy,Rajasthan,Maize,Lime
+12,20,78,28,70,6.6,279,Loamy,Haryana,Rice,Urea
+22,72,38,35,91,6.7,171,Clay,Tamil Nadu,Millets,Urea
+22,55,38,31,77,5.3,127,Sandy,Gujarat,Millets,Urea
+57,13,33,25,77,4.9,319,Loamy,Haryana,Cotton,DAP
+35,8,48,38,59,5.8,187,Loamy,Karnataka,Maize,Urea
+72,62,37,24,65,6.8,228,Sandy,Tamil Nadu,Maize,Balanced NPK
+32,77,23,40,49,6.0,302,Loamy,Andhra Pradesh,Cotton,Urea
+102,79,32,35,75,4.7,328,Loamy,Rajasthan,Cotton,Lime
+15,18,10,27,85,6.1,240,Loamy,Rajasthan,Cotton,Urea
+16,17,50,20,63,6.9,344,Sandy,West Bengal,Maize,Urea
+55,77,79,19,90,5.1,288,Silty,Telangana,Millets,Lime
+55,22,48,26,57,5.1,83,Sandy,Gujarat,Maize,DAP
+48,25,57,26,94,5.4,194,Silty,Tamil Nadu,Millets,DAP
+34,47,73,34,68,6.4,168,Silty,Tamil Nadu,Groundnut,Urea
+103,30,14,33,83,6.0,233,Loamy,Punjab,Maize,MOP
+18,34,33,23,76,6.5,50,Silty,West Bengal,Cotton,Urea
+84,57,28,39,81,4.8,124,Clay,Haryana,Maize,MOP
+93,36,23,29,84,5.7,197,Loamy,Andhra Pradesh,Rice,MOP
+48,39,9,24,94,6.2,105,Silty,Haryana,Millets,MOP
+80,42,24,35,69,5.3,308,Loamy,Punjab,Groundnut,MOP
+54,55,41,19,53,6.0,125,Sandy,Tamil Nadu,Maize,Balanced NPK
+30,31,47,37,69,5.6,325,Silty,Haryana,Groundnut,Urea
+101,9,44,32,56,6.7,251,Silty,Punjab,Groundnut,DAP
+110,71,50,28,47,5.0,131,Clay,Punjab,Wheat,Lime
+104,54,12,33,89,6.1,162,Silty,Tamil Nadu,Millets,MOP
+22,75,7,35,40,5.0,317,Loamy,Tamil Nadu,Wheat,Urea
+29,37,80,34,40,6.1,341,Sandy,Kerala,Wheat,Urea
+85,28,80,31,89,5.6,178,Clay,Rajasthan,Millets,DAP
+88,53,29,36,43,6.0,275,Silty,Haryana,Rice,MOP
+28,10,37,34,86,5.9,50,Sandy,Rajasthan,Maize,Urea
+16,13,63,31,52,4.6,335,Sandy,Rajasthan,Wheat,Urea
+37,23,17,34,49,5.0,117,Sandy,Kerala,Millets,Urea
+28,36,72,24,46,5.0,197,Loamy,Rajasthan,Maize,Urea
+20,66,14,19,53,4.9,221,Loamy,Andhra Pradesh,Wheat,Urea
+13,15,51,39,47,7.1,185,Sandy,Tamil Nadu,Millets,Urea
+37,12,39,29,53,6.2,88,Loamy,Rajasthan,Groundnut,Urea
+90,10,73,35,45,7.1,100,Loamy,Gujarat,Millets,DAP
+69,17,58,33,89,7.1,247,Sandy,Rajasthan,Maize,DAP
+74,39,8,30,48,7.2,269,Clay,Karnataka,Cotton,MOP
+41,48,45,30,54,6.0,52,Clay,West Bengal,Millets,Balanced NPK
+36,44,19,21,85,7.2,141,Sandy,Gujarat,Wheat,Urea
+20,66,18,18,42,7.2,220,Clay,Karnataka,Rice,Urea
+105,41,77,40,52,6.6,184,Clay,Punjab,Maize,Balanced NPK
+55,62,54,24,71,6.1,185,Sandy,Kerala,Millets,Balanced NPK
+99,55,22,34,52,4.7,51,Loamy,Punjab,Maize,MOP
+96,74,61,24,94,5.7,63,Loamy,Haryana,Wheat,Balanced NPK
+95,55,60,38,50,4.9,159,Silty,Rajasthan,Cotton,Lime
+68,71,51,36,61,6.5,266,Silty,Punjab,Wheat,Balanced NPK
+72,24,66,23,57,5.8,68,Loamy,Tamil Nadu,Maize,DAP
+94,19,28,37,66,5.0,279,Silty,Gujarat,Maize,DAP
+17,56,34,35,93,5.1,327,Loamy,West Bengal,Wheat,Urea
+53,44,79,21,61,4.9,226,Loamy,Karnataka,Wheat,Lime
+15,36,28,25,68,6.5,214,Loamy,Gujarat,Wheat,Urea
+64,70,6,33,73,6.9,212,Silty,Andhra Pradesh,Wheat,MOP
+15,72,46,35,70,5.5,99,Silty,Punjab,Cotton,Urea
+57,41,22,24,43,6.0,282,Silty,Tamil Nadu,Cotton,MOP
+62,58,13,35,71,7.0,317,Loamy,West Bengal,Wheat,MOP
+50,25,48,18,84,4.9,285,Sandy,Karnataka,Cotton,DAP
+11,39,43,26,64,6.8,159,Clay,Haryana,Wheat,Urea
+57,9,66,24,64,6.7,259,Clay,Karnataka,Cotton,DAP
+104,80,33,29,66,6.3,315,Sandy,Kerala,Rice,Balanced NPK
+12,53,43,18,95,7.4,302,Clay,West Bengal,Rice,Urea
+54,26,72,18,62,7.2,117,Sandy,Punjab,Millets,DAP
+30,54,67,40,87,5.3,119,Loamy,Kerala,Maize,Urea
+58,57,78,36,54,6.8,310,Loamy,Haryana,Wheat,Balanced NPK
+100,59,62,22,93,5.3,309,Clay,Telangana,Rice,Lime
+74,65,8,39,57,4.7,253,Loamy,Kerala,Groundnut,MOP
+116,19,34,38,44,6.5,108,Loamy,Punjab,Rice,DAP
+31,45,76,36,51,4.6,300,Clay,Telangana,Cotton,Urea
+113,72,54,31,55,6.8,173,Sandy,Gujarat,Groundnut,Balanced NPK
+84,54,36,34,86,5.2,307,Sandy,West Bengal,Maize,Lime
+111,61,19,18,80,5.2,271,Loamy,Andhra Pradesh,Wheat,MOP
+43,11,65,25,94,5.9,199,Clay,Haryana,Millets,DAP
+61,15,65,34,72,5.4,304,Loamy,Rajasthan,Wheat,DAP
+81,48,10,22,95,6.7,128,Loamy,Kerala,Wheat,MOP
+17,12,73,32,57,7.5,95,Clay,Andhra Pradesh,Wheat,Urea
+10,60,76,32,64,5.0,240,Sandy,Punjab,Wheat,Urea
+103,47,18,37,81,6.9,157,Loamy,Kerala,Wheat,MOP
+92,78,20,22,50,6.1,84,Sandy,Gujarat,Groundnut,MOP
+69,27,18,24,54,4.7,219,Loamy,Rajasthan,Maize,DAP
+29,73,37,21,55,4.8,76,Loamy,Telangana,Wheat,Urea
+68,62,61,34,71,6.0,267,Silty,Telangana,Maize,Balanced NPK
+111,49,75,23,59,7.2,185,Loamy,West Bengal,Groundnut,Balanced NPK
+36,63,14,30,64,4.7,255,Sandy,Gujarat,Cotton,Urea
+25,71,37,38,92,6.1,284,Loamy,Andhra Pradesh,Groundnut,Urea
+78,29,48,24,41,6.9,340,Loamy,West Bengal,Cotton,DAP
+59,75,8,40,80,4.6,301,Clay,Gujarat,Wheat,MOP
+77,11,11,34,90,6.8,265,Sandy,Gujarat,Wheat,DAP
+68,11,22,34,75,5.4,97,Sandy,Telangana,Maize,DAP
+109,26,77,36,52,5.9,136,Sandy,Haryana,Groundnut,DAP
+57,56,33,34,94,7.5,349,Sandy,Gujarat,Cotton,Balanced NPK
+47,53,61,37,64,7.3,173,Clay,Andhra Pradesh,Groundnut,Balanced NPK
+38,30,63,31,72,5.6,180,Loamy,Kerala,Maize,Urea
+74,38,19,34,44,7.0,224,Sandy,Andhra Pradesh,Rice,MOP
+12,58,48,30,94,5.1,77,Loamy,Gujarat,Millets,Urea
+46,8,75,33,65,6.4,241,Silty,Telangana,Rice,DAP
+42,37,11,36,54,4.8,313,Sandy,Tamil Nadu,Millets,MOP
+69,33,65,33,94,6.1,288,Sandy,Telangana,Cotton,Balanced NPK
+81,46,64,34,61,7.5,73,Sandy,West Bengal,Rice,Balanced NPK
+52,27,31,27,65,6.7,254,Loamy,Tamil Nadu,Millets,DAP
+84,70,55,35,58,5.8,349,Clay,Tamil Nadu,Wheat,Balanced NPK
+112,63,38,37,88,5.4,316,Sandy,Telangana,Groundnut,Lime
+17,25,6,23,55,5.4,63,Clay,Karnataka,Wheat,Urea
+42,54,48,29,59,7.2,290,Clay,Tamil Nadu,Cotton,Balanced NPK
+47,22,12,27,58,4.8,295,Silty,Kerala,Rice,DAP
+17,78,28,26,58,6.7,295,Silty,Kerala,Cotton,Urea
+42,67,66,22,67,4.6,124,Sandy,Tamil Nadu,Millets,Lime
+27,37,45,28,83,4.7,263,Silty,Andhra Pradesh,Groundnut,Urea
+55,22,75,40,84,7.2,181,Sandy,Tamil Nadu,Maize,DAP
+41,19,38,39,82,6.9,318,Clay,Telangana,Millets,DAP
+59,15,58,35,48,6.7,126,Sandy,West Bengal,Maize,DAP
+38,72,62,24,73,5.2,217,Clay,Punjab,Millets,Urea
+54,55,45,38,44,5.0,140,Clay,Tamil Nadu,Cotton,Lime
+10,13,34,20,73,6.1,91,Loamy,Gujarat,Maize,Urea
+24,61,69,29,64,5.4,163,Sandy,Kerala,Wheat,Urea
+48,9,25,32,55,6.1,63,Sandy,Telangana,Maize,DAP
+76,50,52,18,82,5.1,93,Sandy,West Bengal,Millets,Lime
+20,45,26,19,91,6.5,63,Sandy,Karnataka,Rice,Urea
+44,58,41,29,67,5.7,61,Silty,Kerala,Groundnut,Balanced NPK
+46,73,79,36,76,5.7,327,Loamy,Punjab,Rice,Balanced NPK
+44,80,44,39,44,6.9,292,Sandy,Kerala,Rice,Balanced NPK
+90,62,63,21,72,7.2,185,Silty,Kerala,Rice,Balanced NPK
+24,67,41,39,51,7.3,117,Sandy,Tamil Nadu,Rice,Urea
+10,70,46,38,80,4.7,127,Clay,Punjab,Millets,Urea
+94,36,16,30,77,5.2,133,Silty,Tamil Nadu,Wheat,MOP
+22,30,20,22,78,4.7,242,Clay,Rajasthan,Millets,Urea
+18,23,69,34,68,4.9,102,Loamy,Tamil Nadu,Groundnut,Urea
+51,44,66,37,78,5.6,318,Clay,Telangana,Groundnut,Balanced NPK
+62,64,73,36,53,6.3,86,Sandy,Telangana,Cotton,Balanced NPK
+94,28,47,27,53,6.1,263,Clay,Karnataka,Maize,DAP
+105,68,49,28,49,6.8,324,Silty,Punjab,Wheat,Balanced NPK
+105,14,54,26,57,5.4,221,Silty,Andhra Pradesh,Groundnut,DAP
+44,8,13,27,49,6.1,77,Silty,Haryana,Millets,DAP
+27,36,32,33,68,6.3,94,Loamy,West Bengal,Cotton,Urea
+29,59,48,35,62,5.4,149,Silty,Kerala,Cotton,Urea
+21,21,10,30,92,4.9,55,Clay,West Bengal,Rice,Urea
+37,28,13,31,66,4.8,59,Loamy,Gujarat,Rice,Urea
+90,77,76,33,62,5.7,248,Clay,Andhra Pradesh,Groundnut,Balanced NPK
+72,22,75,24,83,5.1,268,Silty,West Bengal,Wheat,DAP
+31,43,65,28,70,6.1,245,Loamy,Punjab,Millets,Urea
+120,5,39,29,50,6.8,262,Silty,Rajasthan,Rice,DAP
+13,20,14,19,69,4.6,137,Loamy,Karnataka,Cotton,Urea
+89,68,55,26,60,4.7,74,Clay,Karnataka,Maize,Lime
+23,67,38,24,65,7.1,139,Silty,Telangana,Maize,Urea
+29,11,69,27,80,6.6,171,Sandy,Gujarat,Cotton,Urea
+34,47,33,20,59,5.4,348,Clay,Karnataka,Wheat,Urea
+79,41,53,24,95,6.7,232,Silty,Rajasthan,Maize,Balanced NPK
+56,31,70,35,72,6.2,221,Clay,Haryana,Cotton,Balanced NPK
+69,78,31,32,89,4.8,141,Loamy,Haryana,Rice,Lime
+72,37,56,32,56,6.2,57,Clay,Kerala,Groundnut,Balanced NPK
+45,59,62,35,69,6.2,326,Loamy,Rajasthan,Groundnut,Balanced NPK
+61,40,66,24,74,6.6,61,Silty,Haryana,Millets,Balanced NPK
+19,34,51,39,62,6.9,332,Clay,Kerala,Wheat,Urea
+66,15,15,31,50,5.0,331,Clay,Andhra Pradesh,Cotton,DAP
+69,64,75,29,66,6.6,190,Sandy,Andhra Pradesh,Maize,Balanced NPK
+37,53,48,31,55,6.0,180,Sandy,Gujarat,Cotton,Urea
+80,55,71,40,47,6.3,227,Sandy,Telangana,Rice,Balanced NPK
+108,62,45,35,54,6.6,149,Sandy,West Bengal,Wheat,Balanced NPK
+38,28,44,40,44,6.9,144,Sandy,Tamil Nadu,Maize,Urea
+97,25,76,21,57,6.3,232,Clay,Kerala,Maize,DAP
+87,10,41,26,57,6.1,88,Silty,Telangana,Groundnut,DAP
+115,36,62,25,65,7.0,297,Silty,Kerala,Rice,Balanced NPK
+15,69,38,19,84,6.6,76,Sandy,Gujarat,Millets,Urea
+30,29,62,34,46,5.5,99,Silty,Rajasthan,Rice,Urea
+99,65,9,18,87,4.7,200,Silty,Andhra Pradesh,Rice,MOP
+75,53,79,27,65,6.9,61,Loamy,Kerala,Rice,Balanced NPK
+86,12,63,38,58,5.3,270,Sandy,Telangana,Millets,DAP
+30,51,71,19,40,6.8,334,Loamy,Punjab,Maize,Urea
+68,66,78,32,79,7.3,221,Clay,Telangana,Maize,Balanced NPK
+70,31,24,32,67,6.9,179,Silty,Kerala,Maize,MOP
+38,37,39,29,85,6.8,264,Clay,Punjab,Cotton,Urea
+99,71,38,31,81,4.8,184,Sandy,Telangana,Millets,Lime
+41,61,26,39,77,7.1,161,Silty,West Bengal,Rice,MOP
+117,61,19,35,62,5.7,238,Silty,Telangana,Rice,MOP
+79,26,71,18,86,7.0,221,Clay,Gujarat,Wheat,DAP
+30,37,14,34,84,6.9,244,Sandy,Telangana,Maize,Urea
+36,79,59,37,68,6.1,196,Clay,Punjab,Groundnut,Urea
+104,16,53,29,68,5.2,317,Sandy,Andhra Pradesh,Rice,DAP
+30,44,53,32,48,5.5,113,Silty,Punjab,Millets,Urea
+24,7,75,23,55,5.8,132,Silty,Kerala,Cotton,Urea
+18,30,32,37,62,6.3,145,Clay,Karnataka,Wheat,Urea
+26,6,55,26,94,6.2,83,Silty,Andhra Pradesh,Groundnut,Urea
+36,52,10,23,78,5.5,185,Silty,Punjab,Rice,Urea
+20,70,50,28,44,5.7,261,Loamy,Rajasthan,Millets,Urea
+93,30,29,21,45,6.8,57,Clay,Rajasthan,Groundnut,MOP
+51,71,5,18,71,7.3,243,Loamy,Kerala,Cotton,MOP
+72,41,59,21,84,5.2,103,Loamy,West Bengal,Millets,Lime
+97,15,29,35,80,5.5,53,Silty,West Bengal,Rice,DAP
+95,16,21,35,55,4.9,88,Loamy,Rajasthan,Groundnut,DAP
+77,78,64,34,47,6.9,51,Clay,Karnataka,Wheat,Balanced NPK
+64,58,58,27,75,5.6,208,Silty,Andhra Pradesh,Cotton,Balanced NPK
+86,28,69,21,46,5.4,131,Loamy,Punjab,Groundnut,DAP
+25,25,58,36,42,5.7,269,Sandy,West Bengal,Groundnut,Urea
+44,39,29,38,60,7.0,273,Sandy,Gujarat,Groundnut,MOP
+77,13,77,30,43,5.3,257,Clay,Rajasthan,Millets,DAP
+107,60,56,25,71,7.4,269,Clay,Haryana,Wheat,Balanced NPK
+113,73,38,40,62,5.4,319,Loamy,Andhra Pradesh,Wheat,Lime
+50,11,51,27,65,4.9,203,Sandy,Andhra Pradesh,Cotton,DAP
+96,9,70,25,82,6.4,306,Loamy,Punjab,Cotton,DAP
+117,60,51,18,59,6.2,142,Silty,Rajasthan,Millets,Balanced NPK
+120,15,49,38,94,5.7,146,Clay,Gujarat,Rice,DAP
+59,21,15,22,88,7.3,155,Sandy,Rajasthan,Millets,DAP
+80,18,40,28,79,4.6,331,Clay,Gujarat,Maize,DAP
+63,67,53,35,51,7.4,350,Sandy,Karnataka,Cotton,Balanced NPK
+65,62,73,25,93,5.0,104,Loamy,Andhra Pradesh,Maize,Lime
+51,55,80,40,67,7.1,90,Silty,Rajasthan,Maize,Balanced NPK
+94,54,55,23,76,6.5,71,Loamy,West Bengal,Groundnut,Balanced NPK
+39,70,37,29,43,5.5,307,Silty,Rajasthan,Wheat,Urea
+84,31,76,30,91,7.1,305,Clay,West Bengal,Maize,Balanced NPK
+64,38,64,36,51,5.2,322,Sandy,Karnataka,Rice,Lime
+120,61,50,22,88,6.2,158,Clay,Haryana,Rice,Balanced NPK
+60,47,71,24,94,4.9,94,Clay,West Bengal,Groundnut,Lime
+117,40,72,32,42,5.4,280,Silty,West Bengal,Millets,Lime
+74,65,39,38,65,6.7,131,Loamy,Tamil Nadu,Wheat,Balanced NPK
+81,61,63,37,51,6.8,176,Sandy,Haryana,Rice,Balanced NPK
+87,67,24,19,77,6.4,217,Silty,Rajasthan,Millets,MOP
+69,17,62,27,91,4.9,138,Clay,Telangana,Cotton,DAP
+75,67,14,29,82,4.6,200,Silty,Gujarat,Wheat,MOP
+107,10,73,20,59,5.7,329,Silty,Telangana,Groundnut,DAP
+65,21,63,29,49,4.7,345,Silty,Gujarat,Groundnut,DAP
+76,5,60,18,91,4.9,315,Sandy,Haryana,Groundnut,DAP
+102,17,25,32,52,4.7,297,Silty,Tamil Nadu,Millets,DAP
+66,72,32,27,63,6.8,289,Loamy,Andhra Pradesh,Cotton,Balanced NPK
+60,28,50,27,87,6.1,275,Clay,Gujarat,Cotton,DAP
+88,13,50,28,64,6.9,181,Silty,Andhra Pradesh,Rice,DAP
+90,6,72,21,62,6.5,82,Loamy,Punjab,Groundnut,DAP
+25,55,29,40,82,7.0,182,Sandy,Kerala,Cotton,Urea
+61,6,27,21,74,6.0,159,Loamy,Haryana,Groundnut,DAP
+29,77,30,24,78,6.8,174,Silty,West Bengal,Maize,Urea
+50,32,41,21,75,7.0,127,Loamy,Gujarat,Rice,Balanced NPK
+62,16,11,35,91,7.4,226,Silty,Punjab,Cotton,DAP
+17,70,18,32,59,5.6,343,Sandy,Andhra Pradesh,Millets,Urea
+16,48,37,21,76,6.5,293,Silty,Andhra Pradesh,Wheat,Urea
+20,44,27,25,66,4.6,238,Loamy,West Bengal,Rice,Urea
+44,65,41,21,44,6.8,163,Sandy,Telangana,Wheat,Balanced NPK
+86,43,36,24,95,6.3,247,Sandy,Punjab,Rice,Balanced NPK
+44,64,70,22,55,5.7,323,Clay,Tamil Nadu,Wheat,Balanced NPK
+90,70,70,36,63,5.7,195,Sandy,Rajasthan,Cotton,Balanced NPK
+45,22,12,36,57,6.3,147,Clay,Karnataka,Maize,DAP
+22,57,53,30,94,6.5,87,Sandy,West Bengal,Cotton,Urea
+74,76,80,35,80,7.0,296,Silty,West Bengal,Rice,Balanced NPK
+103,30,56,40,43,5.0,198,Clay,Karnataka,Millets,Lime
+70,74,65,38,46,6.9,170,Loamy,Telangana,Millets,Balanced NPK
+52,16,70,24,84,4.5,246,Silty,Tamil Nadu,Wheat,DAP
+119,14,79,18,77,5.2,305,Sandy,Andhra Pradesh,Wheat,DAP
+13,36,8,27,50,5.9,118,Sandy,Haryana,Maize,Urea
+73,20,20,37,81,6.6,219,Silty,Haryana,Rice,DAP
+117,18,42,19,79,6.1,72,Sandy,Tamil Nadu,Wheat,DAP
+101,77,20,30,70,4.8,238,Clay,West Bengal,Wheat,MOP
+115,50,9,24,66,6.1,147,Sandy,Telangana,Maize,MOP
+18,5,19,31,59,4.9,147,Sandy,Telangana,Rice,Urea
+55,5,72,24,75,6.3,139,Clay,Punjab,Groundnut,DAP
+102,40,79,25,42,7.4,89,Clay,Karnataka,Maize,Balanced NPK
+19,27,49,37,56,5.8,329,Clay,Andhra Pradesh,Groundnut,Urea
+83,49,9,38,75,5.1,139,Clay,Tamil Nadu,Cotton,MOP
+36,45,13,24,66,7.4,242,Sandy,Rajasthan,Maize,Urea
+67,22,48,40,50,4.6,319,Sandy,Karnataka,Millets,DAP
+30,32,23,26,44,5.1,337,Loamy,Haryana,Cotton,Urea
+17,5,56,32,57,5.3,196,Sandy,Kerala,Wheat,Urea
+83,73,40,23,93,7.5,80,Silty,Haryana,Millets,Balanced NPK
+53,14,24,39,95,7.5,51,Clay,Punjab,Groundnut,DAP
+83,71,56,19,94,6.8,312,Clay,Punjab,Rice,Balanced NPK
+45,57,50,38,94,6.3,159,Clay,Andhra Pradesh,Cotton,Balanced NPK
+101,65,73,18,92,7.4,106,Silty,Punjab,Millets,Balanced NPK
+43,63,80,39,52,6.0,68,Silty,Tamil Nadu,Maize,Balanced NPK
+119,22,23,29,93,5.6,194,Sandy,Tamil Nadu,Millets,DAP
+33,7,32,30,90,6.8,257,Silty,Telangana,Rice,Urea
+69,44,58,40,50,5.1,93,Loamy,Rajasthan,Maize,Lime
+64,70,48,32,44,6.2,121,Sandy,Karnataka,Rice,Balanced NPK
+119,58,18,37,41,5.4,58,Sandy,Gujarat,Millets,MOP
+117,42,30,35,77,5.0,235,Clay,Haryana,Groundnut,Lime
+106,33,12,32,51,6.2,251,Sandy,Rajasthan,Wheat,MOP
+103,56,64,18,82,5.6,125,Sandy,Kerala,Maize,Balanced NPK
+114,75,40,35,91,6.5,109,Clay,West Bengal,Groundnut,Balanced NPK
+120,36,39,39,56,7.2,345,Silty,West Bengal,Groundnut,Balanced NPK
+24,63,64,39,93,4.9,77,Clay,Rajasthan,Millets,Urea
+84,75,65,19,43,6.9,56,Sandy,Punjab,Cotton,Balanced NPK
+67,49,78,28,69,7.5,286,Sandy,Karnataka,Rice,Balanced NPK
+45,78,47,20,49,5.2,100,Loamy,Karnataka,Maize,Lime
+39,62,6,33,62,7.1,260,Loamy,Telangana,Cotton,Urea
+19,15,12,30,47,5.1,328,Loamy,Tamil Nadu,Groundnut,Urea
+48,43,62,23,49,5.6,289,Sandy,Punjab,Rice,Balanced NPK
+104,68,63,33,86,6.4,80,Silty,Gujarat,Cotton,Balanced NPK
+56,57,53,19,53,5.7,111,Clay,Telangana,Maize,Balanced NPK
+94,79,70,25,62,7.2,206,Clay,Rajasthan,Cotton,Balanced NPK
+58,69,7,20,83,5.6,340,Clay,Haryana,Wheat,MOP
+108,46,17,19,75,5.9,100,Clay,Andhra Pradesh,Wheat,MOP
+97,61,49,18,81,5.7,206,Silty,Telangana,Rice,Balanced NPK
+102,32,77,34,54,6.1,278,Loamy,Telangana,Rice,Balanced NPK
+61,24,6,33,72,7.0,341,Clay,Karnataka,Cotton,DAP
+74,27,29,34,87,5.8,118,Clay,Tamil Nadu,Cotton,DAP
+25,24,66,23,76,5.7,313,Loamy,Tamil Nadu,Rice,Urea
+76,44,17,19,53,7.2,334,Silty,West Bengal,Wheat,MOP
+20,23,79,32,91,6.4,237,Sandy,Gujarat,Maize,Urea
+102,69,37,26,95,6.2,167,Loamy,Punjab,Millets,Balanced NPK
+61,71,16,39,59,6.8,243,Loamy,Andhra Pradesh,Groundnut,MOP
+73,54,5,32,69,5.7,135,Sandy,Karnataka,Maize,MOP
+37,70,21,32,59,6.9,168,Loamy,Kerala,Rice,Urea
+113,24,49,29,81,5.8,318,Silty,West Bengal,Cotton,DAP
+119,65,63,29,79,7.2,248,Silty,Andhra Pradesh,Rice,Balanced NPK
+33,75,79,35,61,6.2,179,Sandy,West Bengal,Cotton,Urea
+50,63,33,26,71,6.1,92,Sandy,West Bengal,Wheat,Balanced NPK
+36,31,23,37,51,7.2,315,Loamy,Haryana,Maize,Urea
+60,67,44,24,53,5.6,240,Silty,Andhra Pradesh,Rice,Balanced NPK
+110,37,72,20,43,5.6,60,Loamy,Rajasthan,Maize,Balanced NPK
+101,22,28,25,67,6.3,113,Loamy,Kerala,Millets,DAP
+103,48,12,21,82,5.3,132,Loamy,Andhra Pradesh,Cotton,MOP
+16,16,64,18,90,6.5,158,Sandy,Andhra Pradesh,Millets,Urea
+59,33,48,24,94,4.8,113,Sandy,Gujarat,Rice,Lime
+77,67,42,21,73,6.8,313,Loamy,Andhra Pradesh,Maize,Balanced NPK
+44,54,20,30,89,5.0,256,Sandy,Kerala,Maize,MOP
+83,34,23,32,50,6.9,322,Clay,West Bengal,Cotton,MOP
+16,29,68,32,94,5.0,216,Clay,Tamil Nadu,Millets,Urea
+81,45,8,37,56,4.6,334,Sandy,Gujarat,Wheat,MOP
+80,31,12,25,85,6.6,240,Silty,Rajasthan,Millets,MOP
+19,68,54,36,50,4.8,314,Loamy,Haryana,Millets,Urea
+40,11,52,39,58,5.2,341,Loamy,Haryana,Wheat,DAP
+51,50,64,31,63,6.6,168,Sandy,Gujarat,Cotton,Balanced NPK
+48,16,14,36,56,5.7,241,Loamy,Punjab,Cotton,DAP
+76,11,25,29,93,5.7,219,Silty,West Bengal,Rice,DAP
+54,37,78,31,94,6.9,319,Loamy,Andhra Pradesh,Maize,Balanced NPK
+60,31,27,31,80,5.4,142,Loamy,Andhra Pradesh,Groundnut,MOP
+98,72,67,30,61,7.1,249,Sandy,Gujarat,Maize,Balanced NPK
+87,60,7,21,74,6.6,337,Loamy,Haryana,Millets,MOP
+109,44,6,36,41,6.3,126,Silty,Haryana,Maize,MOP
+16,48,77,29,82,5.4,65,Loamy,Punjab,Millets,Urea
+33,24,71,25,66,5.3,316,Sandy,Kerala,Rice,Urea
+108,65,48,26,78,6.1,296,Silty,Kerala,Rice,Balanced NPK
+24,42,42,32,66,4.6,264,Sandy,Kerala,Rice,Urea
+95,57,65,25,56,7.2,169,Silty,Punjab,Groundnut,Balanced NPK
+85,69,23,30,66,6.7,141,Sandy,Rajasthan,Rice,MOP
+11,79,38,31,55,6.7,291,Loamy,Rajasthan,Rice,Urea
+17,77,50,24,77,6.2,180,Sandy,Tamil Nadu,Groundnut,Urea
+117,36,73,30,85,5.8,247,Sandy,Karnataka,Cotton,Balanced NPK
+108,58,46,22,81,6.2,242,Silty,Tamil Nadu,Cotton,Balanced NPK
+39,54,25,19,52,5.3,339,Sandy,West Bengal,Maize,Urea
+91,14,56,37,78,4.7,204,Sandy,Punjab,Millets,DAP
+14,79,31,30,87,5.6,101,Loamy,Kerala,Groundnut,Urea
+81,50,63,18,58,6.1,283,Loamy,Andhra Pradesh,Wheat,Balanced NPK
+115,74,41,27,53,5.3,166,Clay,Telangana,Wheat,Lime
+78,22,34,25,86,5.0,197,Silty,Telangana,Rice,DAP
+79,20,16,19,68,5.3,71,Sandy,Tamil Nadu,Cotton,DAP
+83,61,57,27,48,7.0,216,Clay,Punjab,Millets,Balanced NPK
+82,79,48,23,40,6.0,182,Clay,Kerala,Millets,Balanced NPK
+113,62,41,22,54,5.0,195,Clay,Punjab,Maize,Lime
+74,72,18,26,84,7.1,236,Sandy,Andhra Pradesh,Wheat,MOP
+90,15,21,24,59,7.3,86,Clay,Gujarat,Cotton,DAP
+96,37,77,29,59,7.4,75,Sandy,Kerala,Wheat,Balanced NPK
+92,77,70,27,66,6.9,110,Clay,Kerala,Millets,Balanced NPK
+26,31,64,19,51,5.1,295,Silty,Rajasthan,Millets,Urea
+107,61,22,36,61,5.4,297,Clay,Tamil Nadu,Millets,MOP
+63,36,51,32,71,6.7,251,Sandy,Gujarat,Rice,Balanced NPK
+78,65,42,39,58,5.0,124,Sandy,Rajasthan,Wheat,Lime
+77,26,39,39,68,5.1,167,Sandy,Rajasthan,Millets,DAP
+89,34,29,39,49,6.6,176,Loamy,Andhra Pradesh,Groundnut,MOP
+76,64,80,36,53,5.4,275,Sandy,Kerala,Maize,Lime
+11,18,70,21,40,6.2,225,Sandy,Kerala,Millets,Urea
+98,50,9,36,85,5.3,118,Loamy,Karnataka,Maize,MOP
+37,10,73,26,41,6.9,271,Silty,Gujarat,Groundnut,Urea
+71,79,57,22,69,6.5,295,Silty,Andhra Pradesh,Groundnut,Balanced NPK
+92,66,50,29,94,5.6,143,Clay,Telangana,Millets,Balanced NPK
+38,68,49,20,80,7.4,175,Silty,Karnataka,Wheat,Urea
+120,65,5,20,94,7.2,154,Silty,Karnataka,Rice,MOP
+103,65,66,22,42,5.6,231,Silty,Telangana,Wheat,Balanced NPK
+83,44,31,27,48,6.3,184,Silty,Kerala,Maize,Balanced NPK
+14,23,61,28,46,5.7,225,Silty,Punjab,Cotton,Urea
+40,80,61,24,57,5.8,168,Sandy,Tamil Nadu,Cotton,Balanced NPK
+79,36,15,28,85,6.3,187,Loamy,Andhra Pradesh,Groundnut,MOP
+24,13,62,24,46,7.5,128,Silty,Karnataka,Groundnut,Urea
+73,70,21,32,87,5.5,274,Sandy,Haryana,Millets,MOP
+83,24,29,26,67,4.7,290,Clay,Telangana,Millets,DAP
+91,63,9,37,57,5.2,195,Sandy,Tamil Nadu,Maize,MOP
+61,55,38,19,45,6.5,149,Silty,Karnataka,Groundnut,Balanced NPK
+28,37,54,28,84,7.0,278,Loamy,Karnataka,Wheat,Urea
+92,80,31,26,94,6.1,94,Silty,Haryana,Rice,Balanced NPK
+40,61,10,26,67,5.0,278,Clay,Karnataka,Groundnut,MOP
+69,22,29,21,83,6.4,57,Silty,Kerala,Millets,DAP
+120,16,11,19,41,4.9,96,Clay,Tamil Nadu,Wheat,DAP
+68,49,50,34,77,4.9,97,Sandy,Tamil Nadu,Wheat,Lime
+55,39,20,23,67,5.1,243,Clay,Tamil Nadu,Wheat,MOP
+60,44,10,27,75,6.1,175,Clay,Punjab,Maize,MOP
+60,42,19,22,55,4.6,218,Clay,West Bengal,Millets,MOP
+116,56,14,40,71,7.0,180,Sandy,Gujarat,Millets,MOP
+114,32,26,36,46,7.3,308,Sandy,Telangana,Maize,MOP
+39,14,37,19,58,5.6,333,Loamy,Telangana,Maize,Urea
+49,23,57,26,79,5.5,240,Silty,Gujarat,Groundnut,DAP
+16,8,20,33,74,6.5,336,Loamy,Haryana,Maize,Urea
+12,16,48,29,45,5.2,325,Silty,Haryana,Maize,Urea
+107,74,59,26,62,6.6,60,Loamy,Andhra Pradesh,Wheat,Balanced NPK
+31,71,19,19,79,4.8,218,Loamy,Andhra Pradesh,Wheat,Urea
+84,31,63,35,86,5.1,92,Loamy,Rajasthan,Wheat,Lime
+41,31,33,33,59,6.6,314,Loamy,Kerala,Millets,Balanced NPK
+68,61,22,36,88,5.6,318,Loamy,Haryana,Wheat,MOP
+92,5,79,25,62,7.1,201,Clay,Haryana,Cotton,DAP
+94,43,31,20,46,4.9,138,Silty,Karnataka,Cotton,Lime
+84,32,51,27,71,7.1,115,Sandy,Tamil Nadu,Wheat,Balanced NPK
+18,12,64,25,88,5.9,157,Clay,Telangana,Millets,Urea
+97,53,40,35,60,6.7,163,Sandy,Telangana,Rice,Balanced NPK
+37,58,35,21,83,5.6,310,Loamy,Punjab,Cotton,Urea
+112,12,18,40,81,5.5,184,Silty,Karnataka,Millets,DAP
+54,38,56,31,53,5.8,250,Silty,Punjab,Rice,Balanced NPK
+32,73,12,31,43,6.4,122,Silty,Tamil Nadu,Groundnut,Urea
+70,79,39,31,81,6.6,274,Silty,Kerala,Maize,Balanced NPK
+10,38,71,23,46,4.6,92,Clay,Andhra Pradesh,Millets,Urea
+88,26,35,26,70,5.3,110,Loamy,Punjab,Millets,DAP
+95,68,64,31,53,6.3,89,Silty,Karnataka,Cotton,Balanced NPK
+116,38,67,27,87,7.3,67,Sandy,West Bengal,Rice,Balanced NPK
+67,12,6,33,68,5.1,180,Silty,Karnataka,Maize,DAP
+22,13,19,29,79,7.4,104,Clay,Tamil Nadu,Millets,Urea
+77,22,55,28,57,6.2,348,Clay,Telangana,Cotton,DAP
+21,36,35,19,85,7.0,118,Sandy,Telangana,Maize,Urea
+45,26,69,28,41,7.1,249,Clay,Telangana,Millets,DAP
+40,58,16,24,44,7.0,205,Loamy,Tamil Nadu,Millets,MOP
+40,61,68,24,76,7.0,331,Silty,Karnataka,Maize,Balanced NPK
+70,34,23,32,85,6.5,168,Clay,Kerala,Millets,MOP
+94,37,49,20,80,5.0,197,Silty,Telangana,Cotton,Lime
+34,31,80,25,85,6.6,107,Clay,Karnataka,Wheat,Urea
+93,35,66,29,61,5.3,165,Loamy,Telangana,Rice,Lime
+62,50,8,40,63,6.2,124,Sandy,Telangana,Rice,MOP
+75,63,77,36,83,7.0,102,Clay,West Bengal,Wheat,Balanced NPK
+106,22,72,25,93,6.2,126,Sandy,Kerala,Millets,DAP
+18,71,45,38,72,7.0,240,Clay,Gujarat,Millets,Urea
+97,24,60,38,46,5.9,106,Sandy,West Bengal,Rice,DAP
+57,48,70,21,55,6.9,217,Sandy,Andhra Pradesh,Groundnut,Balanced NPK
+82,74,45,21,66,7.4,150,Silty,Tamil Nadu,Rice,Balanced NPK
+11,38,9,31,64,5.7,106,Loamy,Andhra Pradesh,Groundnut,Urea
+75,13,32,18,61,7.1,98,Loamy,Karnataka,Rice,DAP
+99,73,41,30,43,6.8,199,Clay,Punjab,Cotton,Balanced NPK
+79,21,35,30,66,4.9,63,Clay,Tamil Nadu,Millets,DAP
+98,23,23,18,42,7.2,138,Sandy,Tamil Nadu,Cotton,DAP
+10,37,59,24,55,7.4,288,Loamy,West Bengal,Millets,Urea
+115,80,70,40,67,7.2,114,Sandy,Gujarat,Cotton,Balanced NPK
+105,29,12,19,81,4.5,131,Clay,West Bengal,Cotton,DAP
+68,50,69,19,70,5.7,190,Silty,Tamil Nadu,Rice,Balanced NPK
+34,22,57,33,60,6.0,248,Loamy,Andhra Pradesh,Cotton,Urea
+70,63,12,19,67,6.7,135,Sandy,Tamil Nadu,Groundnut,MOP
+18,35,47,28,41,7.1,197,Sandy,Andhra Pradesh,Millets,Urea
+114,36,37,32,62,4.5,50,Loamy,Tamil Nadu,Cotton,Lime
+82,55,29,31,88,6.3,141,Clay,Telangana,Cotton,MOP
+32,15,35,24,91,4.7,264,Sandy,Karnataka,Millets,Urea
+62,8,12,30,88,5.3,259,Sandy,Telangana,Cotton,DAP
+88,19,7,28,78,5.6,121,Sandy,Gujarat,Maize,DAP
+101,20,26,26,90,5.4,247,Sandy,Kerala,Groundnut,DAP
+37,49,21,32,92,6.9,139,Loamy,Punjab,Maize,Urea
+22,37,75,29,50,5.1,287,Sandy,Andhra Pradesh,Wheat,Urea
+27,15,45,21,81,5.7,301,Clay,Gujarat,Groundnut,Urea
+45,51,24,36,72,6.7,90,Sandy,Kerala,Groundnut,MOP
+10,54,20,23,48,7.0,127,Loamy,West Bengal,Groundnut,Urea
+84,19,8,18,65,5.0,128,Silty,Rajasthan,Rice,DAP
+70,50,59,18,52,5.1,293,Clay,West Bengal,Wheat,Lime
+71,8,20,21,77,4.6,240,Clay,Gujarat,Millets,DAP
+116,62,54,36,41,5.5,347,Clay,Rajasthan,Wheat,Balanced NPK
+109,8,67,22,80,5.7,288,Sandy,Rajasthan,Cotton,DAP
+33,11,65,22,65,6.1,278,Silty,Andhra Pradesh,Groundnut,Urea
+24,8,25,19,42,7.3,249,Sandy,Haryana,Cotton,Urea
+16,13,10,30,56,6.6,197,Clay,Punjab,Cotton,Urea
+93,79,61,20,77,6.5,154,Clay,Haryana,Maize,Balanced NPK
+97,15,41,26,56,5.1,278,Loamy,West Bengal,Cotton,DAP
+17,65,44,20,61,7.1,281,Sandy,Haryana,Wheat,Urea
+54,43,74,18,67,4.8,102,Sandy,Andhra Pradesh,Rice,Lime
+98,42,34,28,94,5.8,207,Sandy,Punjab,Wheat,Balanced NPK
+66,28,44,22,78,4.9,317,Loamy,Andhra Pradesh,Maize,DAP
+96,78,58,32,46,6.6,210,Sandy,Gujarat,Rice,Balanced NPK
+32,58,9,25,78,6.3,273,Sandy,Gujarat,Millets,Urea
+111,25,23,21,43,4.8,178,Loamy,Kerala,Cotton,DAP
+11,26,68,20,85,7.0,267,Sandy,Punjab,Rice,Urea
+69,64,61,34,63,6.7,174,Sandy,Gujarat,Cotton,Balanced NPK
+41,31,44,33,58,7.4,255,Loamy,Karnataka,Rice,Balanced NPK
+79,46,20,19,69,6.0,255,Silty,Rajasthan,Groundnut,MOP
+107,31,79,33,86,5.3,207,Sandy,Karnataka,Groundnut,Lime
+85,72,34,28,67,6.7,91,Sandy,West Bengal,Maize,Balanced NPK
+107,79,21,22,52,7.0,126,Silty,Haryana,Wheat,MOP
+93,49,8,34,57,6.0,138,Clay,Rajasthan,Wheat,MOP
+57,78,64,39,73,4.8,280,Loamy,Gujarat,Groundnut,Lime
+44,20,40,27,49,7.1,316,Loamy,Andhra Pradesh,Millets,DAP
+31,8,67,22,88,6.0,214,Sandy,Punjab,Wheat,Urea
+93,47,38,28,84,5.2,136,Silty,Andhra Pradesh,Maize,Lime
+43,69,64,30,46,6.4,289,Silty,Kerala,Groundnut,Balanced NPK
+115,17,22,32,82,4.9,86,Silty,Haryana,Maize,DAP
+20,26,49,20,83,6.3,281,Loamy,Rajasthan,Rice,Urea
+46,49,11,25,91,4.9,343,Sandy,Kerala,Millets,MOP
+36,33,29,28,60,7.4,276,Sandy,West Bengal,Millets,Urea
+83,13,37,20,91,4.8,115,Loamy,Andhra Pradesh,Millets,DAP
+10,62,74,27,52,6.6,178,Loamy,Kerala,Maize,Urea
+86,29,34,27,59,6.0,166,Clay,Karnataka,Rice,DAP
+49,23,9,21,54,4.9,108,Silty,Tamil Nadu,Maize,DAP
+60,27,76,37,83,6.7,234,Sandy,West Bengal,Groundnut,DAP
+39,43,73,38,85,5.1,146,Loamy,Tamil Nadu,Maize,Urea
+73,49,23,35,77,6.7,310,Clay,Rajasthan,Cotton,MOP
+117,9,25,23,47,5.0,193,Loamy,Tamil Nadu,Wheat,DAP
+102,22,27,21,58,5.6,180,Clay,Andhra Pradesh,Maize,DAP
+59,74,59,31,70,6.1,131,Clay,Rajasthan,Cotton,Balanced NPK
+79,56,49,35,59,5.3,341,Silty,Rajasthan,Rice,Lime
+118,8,68,27,45,4.9,330,Clay,Andhra Pradesh,Rice,DAP
+36,73,19,22,60,7.4,169,Loamy,Telangana,Rice,Urea
+83,23,43,35,87,7.2,204,Loamy,Punjab,Maize,DAP
+100,46,70,30,65,7.3,77,Silty,Rajasthan,Wheat,Balanced NPK
+29,40,23,27,95,6.6,57,Clay,Karnataka,Cotton,Urea
+75,73,38,35,51,6.4,181,Loamy,Rajasthan,Groundnut,Balanced NPK
+72,28,70,39,85,5.8,125,Sandy,West Bengal,Rice,DAP
+59,50,53,20,47,7.4,237,Sandy,Karnataka,Maize,Balanced NPK
+96,20,13,34,47,6.4,72,Silty,Karnataka,Maize,DAP
+67,5,39,20,72,5.3,269,Clay,Karnataka,Groundnut,DAP
+119,51,23,32,92,4.5,97,Sandy,Telangana,Wheat,MOP
+27,13,10,33,41,6.0,187,Sandy,Punjab,Wheat,Urea
+22,79,72,26,69,7.2,273,Silty,Tamil Nadu,Maize,Urea
+82,16,15,22,75,7.1,76,Loamy,West Bengal,Cotton,DAP
+53,37,48,26,50,5.1,340,Sandy,Kerala,Maize,Lime
+69,35,78,18,65,7.4,173,Loamy,West Bengal,Rice,Balanced NPK
+14,50,34,26,73,6.6,324,Clay,Tamil Nadu,Maize,Urea
+47,36,45,37,51,5.9,106,Loamy,Haryana,Wheat,Balanced NPK
+102,11,80,18,65,6.8,225,Sandy,Telangana,Cotton,DAP
+73,29,62,22,57,4.8,283,Sandy,Andhra Pradesh,Wheat,DAP
+54,46,53,26,87,5.5,309,Loamy,Andhra Pradesh,Maize,Balanced NPK
+87,14,16,38,95,7.0,62,Silty,Gujarat,Wheat,DAP
+33,48,73,24,85,7.4,59,Silty,Rajasthan,Groundnut,Urea
+120,77,74,32,49,7.2,216,Clay,Punjab,Wheat,Balanced NPK
+97,43,76,21,68,5.1,250,Sandy,Rajasthan,Wheat,Lime
+24,49,58,38,83,6.5,73,Loamy,Tamil Nadu,Cotton,Urea
+94,58,29,35,40,4.8,178,Loamy,Telangana,Rice,MOP
+115,9,8,31,52,5.7,316,Sandy,Andhra Pradesh,Maize,DAP
+104,33,69,31,70,6.3,278,Sandy,Gujarat,Maize,Balanced NPK
+115,73,55,19,87,5.2,229,Loamy,Rajasthan,Cotton,Lime
+73,66,50,39,51,5.3,243,Silty,Punjab,Groundnut,Lime
+31,17,36,32,64,5.9,68,Silty,Rajasthan,Millets,Urea
+54,57,75,33,88,6.8,51,Loamy,Haryana,Rice,Balanced NPK
+56,42,37,31,64,7.2,223,Clay,Rajasthan,Millets,Balanced NPK
+102,17,15,26,92,7.3,186,Clay,West Bengal,Maize,DAP
+116,52,6,31,76,6.3,267,Silty,Haryana,Rice,MOP
+106,67,15,34,87,5.7,337,Loamy,Punjab,Groundnut,MOP
+100,39,48,21,81,5.3,223,Sandy,Rajasthan,Maize,Lime
+14,57,74,29,51,4.7,268,Loamy,Punjab,Millets,Urea
+83,25,24,18,80,7.0,172,Sandy,Telangana,Wheat,DAP
+112,22,36,23,78,5.5,200,Clay,Haryana,Groundnut,DAP
+53,59,19,24,53,6.8,222,Loamy,Tamil Nadu,Millets,MOP
+23,48,53,36,64,6.8,140,Clay,Andhra Pradesh,Maize,Urea
+17,10,51,36,48,7.2,125,Clay,Gujarat,Cotton,Urea
+103,64,7,34,60,4.6,224,Silty,Telangana,Millets,MOP
+50,67,68,27,63,6.8,160,Silty,Tamil Nadu,Cotton,Balanced NPK
+25,69,47,31,65,5.6,179,Loamy,Karnataka,Maize,Urea
+88,33,11,28,75,7.4,94,Silty,West Bengal,Millets,MOP
+58,80,14,35,57,7.2,280,Loamy,Punjab,Maize,MOP
+21,55,16,25,60,5.0,274,Silty,Haryana,Maize,Urea
+42,21,29,29,47,7.0,242,Clay,Kerala,Maize,DAP
+29,28,52,32,62,5.0,244,Sandy,Karnataka,Wheat,Urea
+50,59,25,30,95,6.1,336,Loamy,Rajasthan,Maize,MOP
+67,14,57,20,56,5.1,302,Loamy,Haryana,Wheat,DAP
+47,47,77,26,65,5.9,307,Silty,Karnataka,Millets,Balanced NPK
+51,48,14,40,64,7.3,186,Silty,Gujarat,Cotton,MOP
+70,8,71,31,78,6.4,156,Clay,Haryana,Wheat,DAP
+66,30,76,26,59,6.6,303,Loamy,Telangana,Groundnut,Balanced NPK
+12,66,63,25,94,7.2,112,Loamy,Telangana,Rice,Urea
+114,68,16,19,90,5.1,143,Sandy,Rajasthan,Maize,MOP
+108,59,60,24,77,5.8,199,Clay,Tamil Nadu,Millets,Balanced NPK
+111,79,6,37,94,4.7,131,Loamy,Punjab,Groundnut,MOP
+86,9,30,21,79,4.8,307,Loamy,Haryana,Groundnut,DAP
+24,61,44,35,66,6.6,120,Clay,Andhra Pradesh,Maize,Urea
+67,22,69,27,93,5.9,308,Silty,Gujarat,Rice,DAP
+17,70,70,34,95,6.2,83,Clay,Rajasthan,Cotton,Urea
+70,37,59,27,54,4.7,154,Silty,Andhra Pradesh,Rice,Lime
+94,22,15,20,64,5.2,272,Clay,West Bengal,Rice,DAP
+99,63,69,29,94,6.9,259,Silty,Kerala,Wheat,Balanced NPK
+27,16,68,39,80,6.8,193,Clay,Gujarat,Wheat,Urea
+23,66,7,25,48,5.7,341,Clay,Tamil Nadu,Millets,Urea
+96,57,28,34,49,6.3,144,Clay,Andhra Pradesh,Groundnut,MOP
+83,60,69,38,94,7.1,249,Clay,Tamil Nadu,Groundnut,Balanced NPK
+68,43,53,25,60,5.6,166,Loamy,Gujarat,Wheat,Balanced NPK
+104,6,32,21,59,7.0,211,Silty,Karnataka,Groundnut,DAP
+83,10,56,35,56,7.1,201,Sandy,West Bengal,Cotton,DAP
+32,23,62,31,65,7.1,62,Silty,Kerala,Groundnut,Urea
+61,43,15,38,56,6.2,105,Sandy,Kerala,Rice,MOP
+107,36,53,34,41,5.5,259,Sandy,Kerala,Millets,Balanced NPK
+107,31,15,40,79,5.7,194,Sandy,West Bengal,Maize,MOP
+56,79,8,23,85,6.0,52,Silty,Telangana,Rice,MOP
+17,58,8,18,54,5.7,127,Silty,Haryana,Wheat,Urea
+64,74,25,38,75,6.9,171,Loamy,Punjab,Wheat,MOP
+67,52,52,39,72,4.9,186,Silty,Rajasthan,Groundnut,Lime
+19,54,77,40,88,4.6,62,Clay,Kerala,Rice,Urea
+21,14,53,20,82,6.7,266,Loamy,Rajasthan,Maize,Urea
+76,41,59,39,84,5.0,120,Loamy,Andhra Pradesh,Maize,Lime
+13,62,80,22,50,5.9,284,Silty,Gujarat,Groundnut,Urea
+120,62,20,25,84,6.0,268,Sandy,West Bengal,Cotton,MOP
+74,13,5,19,90,6.6,345,Sandy,Punjab,Maize,DAP
+60,13,69,34,50,5.9,227,Clay,Tamil Nadu,Rice,DAP
+31,16,40,28,53,7.1,73,Loamy,Gujarat,Rice,Urea
+106,49,63,27,86,5.2,233,Sandy,Telangana,Maize,Lime
+57,43,57,30,94,6.8,161,Clay,Rajasthan,Maize,Balanced NPK
+71,40,25,30,52,7.0,275,Sandy,Haryana,Maize,MOP
+86,70,50,35,65,6.8,300,Silty,Andhra Pradesh,Millets,Balanced NPK
+74,14,9,34,84,5.4,302,Loamy,Haryana,Rice,DAP
+37,56,69,19,48,5.7,127,Sandy,Karnataka,Groundnut,Urea
+111,43,19,20,83,7.4,67,Sandy,Tamil Nadu,Cotton,MOP
+106,49,55,36,64,5.6,197,Silty,Rajasthan,Maize,Balanced NPK
+47,45,49,34,86,5.2,83,Silty,Gujarat,Millets,Lime
+35,34,17,23,95,5.9,249,Sandy,Haryana,Maize,Urea
+50,68,74,23,77,7.0,204,Sandy,Andhra Pradesh,Groundnut,Balanced NPK
+30,60,9,38,68,4.7,198,Loamy,Andhra Pradesh,Cotton,Urea
+74,56,80,32,88,5.6,168,Clay,Tamil Nadu,Millets,Balanced NPK
+50,12,7,27,43,6.8,308,Sandy,Karnataka,Millets,DAP
+10,37,76,26,79,7.1,348,Sandy,Haryana,Groundnut,Urea
+64,64,59,24,63,6.8,95,Silty,West Bengal,Rice,Balanced NPK
+66,40,79,31,95,6.9,169,Silty,Rajasthan,Cotton,Balanced NPK
+119,62,60,22,58,5.4,83,Loamy,Andhra Pradesh,Maize,Lime
+108,29,63,20,57,6.7,200,Sandy,Karnataka,Cotton,DAP
+102,58,40,23,73,4.7,51,Loamy,West Bengal,Maize,Lime
+76,39,56,35,87,5.3,198,Loamy,Gujarat,Wheat,Lime
+112,35,77,29,53,5.5,82,Loamy,Punjab,Maize,Balanced NPK
+51,78,57,27,75,5.9,257,Silty,Haryana,Cotton,Balanced NPK
+66,7,12,39,75,6.6,86,Clay,Punjab,Wheat,DAP
+89,46,75,25,60,7.1,85,Sandy,Rajasthan,Wheat,Balanced NPK
+19,34,37,24,92,6.4,114,Clay,Andhra Pradesh,Maize,Urea
+58,76,55,25,76,6.7,320,Silty,Tamil Nadu,Wheat,Balanced NPK
+87,22,34,20,86,7.4,336,Silty,Telangana,Maize,DAP
+78,55,52,24,88,4.9,255,Sandy,Gujarat,Rice,Lime
+78,16,38,32,62,7.4,99,Clay,Punjab,Cotton,DAP
+65,24,62,37,64,6.5,258,Loamy,Telangana,Rice,DAP
+76,33,22,40,42,6.0,59,Sandy,Kerala,Cotton,MOP
+100,75,68,18,42,4.6,283,Silty,Haryana,Cotton,Lime
+18,43,57,31,61,4.8,202,Sandy,Tamil Nadu,Groundnut,Urea
+91,30,39,21,74,7.3,304,Loamy,Telangana,Maize,Balanced NPK
+65,52,60,20,85,4.5,255,Sandy,Telangana,Cotton,Lime
+37,50,54,24,70,5.6,220,Loamy,Kerala,Maize,Urea
+40,62,55,33,48,7.4,281,Loamy,Gujarat,Cotton,Balanced NPK
+59,51,48,22,40,6.7,153,Clay,Gujarat,Cotton,Balanced NPK
+42,46,15,33,41,5.7,291,Sandy,Karnataka,Groundnut,MOP
+94,75,46,36,89,5.1,277,Sandy,Punjab,Cotton,Lime
+31,70,49,32,80,6.0,273,Sandy,Rajasthan,Wheat,Urea
+29,32,20,31,61,5.7,294,Sandy,Karnataka,Wheat,Urea
+38,66,23,39,54,5.8,139,Clay,Punjab,Groundnut,Urea
+54,62,12,36,63,5.1,86,Loamy,Gujarat,Wheat,MOP
+37,35,67,26,89,5.3,308,Sandy,Andhra Pradesh,Cotton,Urea
+67,44,34,29,48,5.3,100,Loamy,Kerala,Maize,Lime
+93,41,17,19,79,6.6,307,Sandy,Haryana,Groundnut,MOP
+112,54,53,24,44,5.8,310,Clay,Punjab,Wheat,Balanced NPK
+18,18,70,33,79,7.2,119,Sandy,Karnataka,Cotton,Urea
+76,58,71,23,91,5.2,282,Loamy,Telangana,Maize,Lime
+24,70,5,28,94,6.5,194,Sandy,Telangana,Millets,Urea
+118,54,24,37,94,6.7,168,Sandy,Haryana,Wheat,MOP
+74,65,62,25,57,6.4,244,Clay,Kerala,Groundnut,Balanced NPK
+39,24,66,28,50,6.6,215,Sandy,Haryana,Cotton,Urea
+37,22,50,35,62,6.1,147,Loamy,Andhra Pradesh,Maize,Urea
+116,74,68,20,88,5.4,229,Silty,Karnataka,Rice,Lime
+72,59,14,18,40,5.7,335,Sandy,Tamil Nadu,Maize,MOP
+32,78,49,28,91,6.9,303,Clay,Rajasthan,Rice,Urea
+45,35,28,25,83,7.1,149,Silty,West Bengal,Rice,MOP
+80,45,46,35,95,6.3,177,Sandy,Rajasthan,Wheat,Balanced NPK
+120,58,30,40,77,5.7,293,Sandy,Andhra Pradesh,Groundnut,Balanced NPK
+56,25,54,29,86,6.9,139,Silty,Rajasthan,Wheat,DAP
+90,17,34,34,68,7.2,83,Silty,Kerala,Wheat,DAP
+43,46,62,20,56,5.2,199,Sandy,Telangana,Millets,Lime
+30,35,31,37,91,5.4,227,Silty,Telangana,Groundnut,Urea
+19,5,23,20,61,6.8,272,Clay,Punjab,Millets,Urea
+37,73,22,36,72,7.2,206,Clay,Punjab,Rice,Urea
+97,66,46,33,80,6.6,281,Loamy,Punjab,Maize,Balanced NPK
+48,41,79,36,40,5.1,327,Sandy,Rajasthan,Cotton,Lime
+108,49,33,36,62,6.4,198,Loamy,Tamil Nadu,Millets,Balanced NPK
+28,33,26,40,87,6.1,292,Loamy,Andhra Pradesh,Groundnut,Urea
+61,76,10,19,72,5.1,301,Sandy,Tamil Nadu,Rice,MOP
+61,61,80,26,64,5.6,198,Loamy,Telangana,Groundnut,Balanced NPK
+32,78,23,38,49,5.1,269,Clay,Punjab,Groundnut,Urea
+63,63,72,22,84,6.3,337,Loamy,West Bengal,Maize,Balanced NPK
+71,64,62,26,65,6.2,296,Clay,West Bengal,Groundnut,Balanced NPK
+53,12,34,40,65,5.6,338,Clay,Haryana,Wheat,DAP
+37,74,45,32,44,7.3,237,Sandy,Andhra Pradesh,Rice,Urea
+109,12,50,21,64,7.1,140,Clay,West Bengal,Cotton,DAP
+99,34,74,35,47,5.8,75,Clay,Kerala,Groundnut,Balanced NPK
+71,72,10,24,72,4.6,97,Silty,Telangana,Wheat,MOP
+113,36,74,18,49,7.4,172,Silty,West Bengal,Cotton,Balanced NPK
+16,27,15,27,89,5.9,123,Loamy,Punjab,Millets,Urea
+33,7,16,19,43,7.4,268,Clay,Karnataka,Wheat,Urea
+77,57,64,34,90,5.5,60,Clay,West Bengal,Groundnut,Balanced NPK
+85,21,69,24,77,7.0,287,Sandy,Gujarat,Wheat,DAP
+54,36,70,32,52,6.8,61,Clay,Kerala,Millets,Balanced NPK
+107,35,79,40,53,5.4,210,Silty,Rajasthan,Rice,Lime
+84,59,57,37,43,5.0,280,Clay,Punjab,Groundnut,Lime
+119,66,28,20,59,6.8,302,Loamy,Rajasthan,Wheat,MOP
+32,8,6,29,54,7.0,275,Loamy,Haryana,Groundnut,Urea
+63,41,72,21,95,6.1,339,Silty,West Bengal,Groundnut,Balanced NPK
+94,6,12,27,59,7.5,58,Sandy,Punjab,Maize,DAP
+73,35,43,35,51,5.3,297,Sandy,Andhra Pradesh,Cotton,Lime
+83,59,30,24,66,6.8,270,Sandy,Haryana,Wheat,Balanced NPK
+34,12,51,30,69,7.3,182,Silty,Karnataka,Groundnut,Urea
+70,54,57,25,61,4.9,199,Loamy,Rajasthan,Wheat,Lime
+82,60,44,25,44,4.7,109,Loamy,Haryana,Rice,Lime
+40,26,66,38,93,7.4,79,Loamy,Punjab,Cotton,DAP
+53,53,7,26,40,4.8,87,Loamy,Andhra Pradesh,Maize,MOP
+12,79,33,26,49,5.4,348,Clay,Rajasthan,Wheat,Urea
+62,46,77,18,95,5.4,226,Silty,Punjab,Cotton,Lime
+120,71,73,40,71,4.7,192,Sandy,Rajasthan,Cotton,Lime
+19,27,40,26,91,5.4,245,Silty,Tamil Nadu,Wheat,Urea
+83,80,12,40,68,7.2,154,Clay,Tamil Nadu,Rice,MOP
+71,30,36,36,68,6.2,241,Loamy,Punjab,Maize,Balanced NPK
+88,64,53,29,51,5.4,309,Clay,Haryana,Cotton,Lime
+81,39,67,37,67,5.0,260,Loamy,Karnataka,Wheat,Lime
+64,55,18,25,68,5.2,335,Clay,Rajasthan,Millets,MOP
+94,48,70,35,86,6.3,118,Silty,Rajasthan,Wheat,Balanced NPK
+30,63,8,19,70,6.9,308,Silty,Karnataka,Groundnut,Urea
+79,75,46,22,58,5.3,249,Silty,Andhra Pradesh,Millets,Lime
+13,64,32,18,51,6.2,84,Clay,Tamil Nadu,Maize,Urea
+75,58,18,25,79,7.0,91,Sandy,Gujarat,Maize,MOP
+82,31,12,40,46,6.0,102,Clay,Andhra Pradesh,Rice,MOP
+106,24,67,33,86,5.2,342,Silty,Rajasthan,Wheat,DAP
+102,5,45,40,86,4.5,141,Silty,Kerala,Millets,DAP
+80,11,7,33,47,4.5,94,Loamy,Rajasthan,Rice,DAP
+17,22,36,32,74,5.3,269,Sandy,Karnataka,Cotton,Urea
+54,60,69,30,53,4.8,138,Clay,Rajasthan,Wheat,Lime
+72,38,80,35,78,7.0,198,Sandy,West Bengal,Millets,Balanced NPK
+70,72,78,26,55,6.0,94,Loamy,West Bengal,Wheat,Balanced NPK
+69,24,59,25,60,7.3,304,Sandy,Andhra Pradesh,Rice,DAP
+45,49,21,33,51,7.4,261,Silty,Gujarat,Cotton,MOP
+51,74,60,39,88,6.4,148,Clay,West Bengal,Cotton,Balanced NPK
+91,62,37,25,87,7.5,260,Clay,Punjab,Millets,Balanced NPK
+46,26,71,33,79,7.0,77,Silty,Gujarat,Millets,DAP
+118,18,69,24,49,4.6,117,Loamy,Telangana,Rice,DAP
+73,60,60,40,69,6.9,200,Clay,Gujarat,Wheat,Balanced NPK
+53,76,72,22,93,6.5,154,Clay,West Bengal,Groundnut,Balanced NPK
+95,18,17,38,45,5.3,282,Loamy,Telangana,Wheat,DAP
+120,71,48,24,92,6.1,317,Sandy,Rajasthan,Groundnut,Balanced NPK
+79,38,67,32,47,7.2,168,Clay,Telangana,Wheat,Balanced NPK
+58,76,32,34,47,4.9,115,Silty,Gujarat,Millets,Lime
+26,44,51,40,60,5.9,171,Clay,Andhra Pradesh,Groundnut,Urea
+89,57,23,26,45,5.4,214,Clay,Tamil Nadu,Rice,MOP
+24,76,68,27,87,5.8,282,Clay,Punjab,Wheat,Urea
+87,20,15,26,79,7.0,119,Loamy,Punjab,Cotton,DAP
+46,22,58,37,41,7.0,294,Silty,Punjab,Millets,DAP
+103,56,60,30,51,7.0,304,Sandy,Punjab,Groundnut,Balanced NPK
+42,15,50,24,68,7.2,233,Sandy,Tamil Nadu,Maize,DAP
+38,73,7,30,87,6.9,256,Loamy,Haryana,Groundnut,Urea
+36,10,71,39,63,6.4,261,Loamy,Gujarat,Millets,Urea
+35,47,9,36,57,6.2,215,Loamy,Haryana,Maize,Urea
+35,59,72,20,56,7.4,289,Clay,Karnataka,Groundnut,Urea
+95,23,44,19,52,5.0,233,Sandy,Rajasthan,Millets,DAP
+112,20,51,35,69,6.8,205,Clay,Andhra Pradesh,Groundnut,DAP
+25,23,35,24,61,5.1,245,Silty,Haryana,Cotton,Urea
+37,11,24,21,89,6.3,82,Sandy,Punjab,Rice,Urea
+117,79,80,28,47,5.8,205,Silty,Andhra Pradesh,Rice,Balanced NPK
+90,32,8,29,92,5.5,292,Clay,Punjab,Cotton,MOP
+43,32,29,26,45,6.3,321,Sandy,Telangana,Millets,MOP
+71,12,24,21,75,4.8,101,Clay,Tamil Nadu,Groundnut,DAP
+117,31,10,27,73,5.8,181,Silty,Karnataka,Maize,MOP
+93,9,64,34,70,6.4,107,Sandy,Gujarat,Cotton,DAP
+62,17,28,27,56,4.6,287,Sandy,Gujarat,Cotton,DAP
+22,37,24,38,57,6.8,59,Loamy,Telangana,Rice,Urea
+40,39,36,36,87,6.5,141,Sandy,Andhra Pradesh,Millets,Balanced NPK
+16,46,70,37,65,5.1,309,Sandy,Karnataka,Millets,Urea
+103,26,12,36,75,6.5,130,Sandy,West Bengal,Wheat,DAP
+73,13,32,18,43,7.1,110,Loamy,Gujarat,Groundnut,DAP
+36,55,37,32,73,4.7,123,Silty,Gujarat,Rice,Urea
+18,31,60,27,94,5.6,156,Loamy,Andhra Pradesh,Millets,Urea
+68,34,15,29,92,4.7,189,Sandy,Karnataka,Cotton,MOP
+110,63,58,23,90,6.5,134,Silty,Gujarat,Rice,Balanced NPK
+79,12,8,28,72,7.3,253,Clay,Kerala,Wheat,DAP
+48,37,39,19,58,5.5,104,Loamy,Rajasthan,Millets,Balanced NPK
+85,34,78,19,56,5.9,316,Silty,Haryana,Rice,Balanced NPK
+81,20,62,23,93,6.7,287,Clay,Andhra Pradesh,Maize,DAP
+110,44,7,40,51,6.0,283,Sandy,Punjab,Wheat,MOP
+53,51,15,24,63,7.2,147,Sandy,Haryana,Wheat,MOP
+20,62,28,18,91,4.6,182,Sandy,Gujarat,Maize,Urea
+106,48,24,24,44,7.0,56,Silty,Haryana,Wheat,MOP
+18,72,8,27,58,6.0,287,Sandy,Tamil Nadu,Rice,Urea
+65,32,37,37,73,5.9,244,Loamy,Andhra Pradesh,Rice,Balanced NPK
+63,28,39,31,44,7.2,113,Clay,Andhra Pradesh,Maize,DAP
+26,64,67,34,41,5.6,220,Silty,Haryana,Wheat,Urea
+14,53,14,22,84,5.8,52,Loamy,Punjab,Rice,Urea
+33,51,56,32,72,6.2,203,Clay,West Bengal,Cotton,Urea
+55,9,60,18,63,6.9,226,Sandy,Kerala,Wheat,DAP
+117,33,79,36,87,4.7,339,Clay,Andhra Pradesh,Maize,Lime
+16,48,61,32,87,6.1,309,Clay,Gujarat,Groundnut,Urea
+83,47,77,20,70,4.9,163,Sandy,Tamil Nadu,Millets,Lime
+81,70,62,23,65,6.5,94,Silty,Tamil Nadu,Maize,Balanced NPK
+67,52,47,27,56,5.5,224,Loamy,Telangana,Wheat,Balanced NPK
+68,45,18,33,41,4.7,218,Sandy,Tamil Nadu,Maize,MOP
+30,71,68,36,55,6.2,81,Sandy,Tamil Nadu,Rice,Urea
+50,48,49,34,81,4.9,234,Loamy,Gujarat,Maize,Lime
+32,70,80,23,56,6.1,258,Sandy,Haryana,Millets,Urea
+33,26,41,34,89,5.6,310,Silty,Telangana,Cotton,Urea
+81,30,71,35,79,5.8,125,Silty,Gujarat,Wheat,Balanced NPK
+30,19,26,28,70,5.1,185,Silty,Haryana,Maize,Urea
+39,41,23,30,63,7.3,100,Clay,Rajasthan,Millets,Urea
+71,25,72,28,94,6.8,281,Silty,Andhra Pradesh,Rice,DAP
+90,67,37,23,41,5.4,290,Clay,Punjab,Millets,Lime
+42,17,26,22,71,7.0,346,Silty,Telangana,Rice,DAP
+91,6,57,33,50,5.0,286,Loamy,Karnataka,Millets,DAP
+53,15,62,20,59,5.6,286,Sandy,Telangana,Millets,DAP
+17,53,24,34,61,5.1,281,Sandy,Rajasthan,Groundnut,Urea
+63,49,71,34,71,5.1,153,Clay,Rajasthan,Maize,Lime
+49,80,9,23,77,5.2,180,Sandy,Rajasthan,Wheat,MOP
+97,55,62,36,68,7.4,111,Silty,Rajasthan,Maize,Balanced NPK
+106,22,23,40,55,7.1,216,Loamy,Punjab,Groundnut,DAP
+90,22,71,36,77,5.9,75,Silty,Rajasthan,Maize,DAP
+34,31,22,40,89,6.1,283,Clay,Punjab,Wheat,Urea
+98,74,79,28,40,7.5,254,Clay,Rajasthan,Maize,Balanced NPK
+104,13,73,21,63,6.3,75,Sandy,Telangana,Groundnut,DAP
+39,78,43,36,82,6.5,282,Sandy,Karnataka,Cotton,Urea
+55,15,68,22,61,5.4,104,Clay,Punjab,Groundnut,DAP
+117,65,73,34,48,7.4,118,Clay,West Bengal,Wheat,Balanced NPK
+106,40,23,24,65,7.5,145,Silty,Karnataka,Wheat,MOP
+25,79,76,30,50,6.5,155,Sandy,Haryana,Groundnut,Urea
+13,29,30,30,89,7.3,248,Clay,Telangana,Cotton,Urea
+26,26,40,35,44,5.0,277,Sandy,Karnataka,Rice,Urea
+78,26,5,35,60,6.6,260,Clay,Karnataka,Maize,DAP
+114,32,25,35,75,5.6,69,Clay,Karnataka,Rice,MOP
+69,12,76,39,67,5.0,133,Clay,Punjab,Groundnut,DAP
+70,8,77,29,94,7.5,292,Sandy,Karnataka,Millets,DAP
+98,19,73,36,77,6.2,273,Clay,Andhra Pradesh,Groundnut,DAP
+115,33,33,26,92,6.3,68,Sandy,Andhra Pradesh,Millets,Balanced NPK
+26,21,58,19,41,6.0,190,Sandy,Punjab,Maize,Urea
+64,64,42,24,75,5.3,279,Loamy,Rajasthan,Cotton,Lime
+55,14,77,30,65,7.0,316,Clay,Tamil Nadu,Millets,DAP
+101,7,41,23,62,5.7,232,Silty,Punjab,Maize,DAP
+40,33,75,26,62,4.6,348,Clay,Kerala,Cotton,Lime
+76,51,71,36,83,5.1,124,Silty,Haryana,Maize,Lime
+45,63,78,39,47,6.7,157,Loamy,Rajasthan,Rice,Balanced NPK
+31,77,26,22,91,4.6,248,Loamy,Andhra Pradesh,Groundnut,Urea
+21,35,29,37,93,7.4,214,Silty,Gujarat,Millets,Urea
+107,29,71,37,62,6.3,54,Silty,Andhra Pradesh,Rice,DAP
+34,54,49,24,93,5.1,73,Silty,Rajasthan,Groundnut,Urea
+54,10,42,26,58,4.7,125,Loamy,Rajasthan,Millets,DAP
+66,16,37,28,75,5.4,103,Loamy,Rajasthan,Maize,DAP
+100,36,32,24,77,6.0,114,Loamy,West Bengal,Rice,Balanced NPK
+87,49,48,19,87,6.7,224,Loamy,Andhra Pradesh,Rice,Balanced NPK
+77,18,68,32,95,6.1,201,Sandy,Telangana,Groundnut,DAP
+83,46,72,40,42,7.4,158,Clay,Karnataka,Maize,Balanced NPK
+58,74,57,40,55,4.7,340,Sandy,Kerala,Groundnut,Lime
+115,55,47,25,49,7.2,317,Loamy,Haryana,Maize,Balanced NPK
+46,23,55,37,56,6.4,225,Sandy,Haryana,Maize,DAP
+15,62,54,36,93,6.6,161,Clay,Telangana,Wheat,Urea
+24,51,45,38,58,7.3,73,Silty,West Bengal,Maize,Urea
+26,54,69,22,76,7.0,241,Clay,West Bengal,Maize,Urea
+88,73,27,23,71,7.0,87,Sandy,Karnataka,Millets,MOP
+88,22,25,26,66,4.8,273,Silty,Punjab,Groundnut,DAP
+72,67,7,22,90,6.9,60,Loamy,Telangana,Groundnut,MOP
+91,19,38,18,56,4.7,169,Clay,Kerala,Groundnut,DAP
+34,65,40,40,90,5.3,281,Sandy,Punjab,Maize,Urea
+14,67,75,38,67,6.0,85,Clay,Haryana,Millets,Urea
+43,80,31,20,60,6.9,199,Clay,West Bengal,Rice,Balanced NPK
+80,55,54,19,57,6.4,89,Sandy,Tamil Nadu,Millets,Balanced NPK
+27,32,45,19,55,6.5,121,Sandy,West Bengal,Maize,Urea
+101,18,28,33,76,5.9,61,Clay,Gujarat,Millets,DAP
+22,6,51,21,90,5.1,330,Loamy,West Bengal,Rice,Urea
+31,52,44,28,76,7.5,134,Loamy,Telangana,Rice,Urea
+45,14,14,35,95,5.8,250,Sandy,Rajasthan,Rice,DAP
+40,21,70,21,75,7.1,333,Silty,Andhra Pradesh,Groundnut,DAP
+88,36,61,18,82,5.7,120,Loamy,Gujarat,Rice,Balanced NPK
+46,6,8,32,69,5.0,309,Silty,Tamil Nadu,Groundnut,DAP
+58,19,26,33,87,5.0,88,Silty,Tamil Nadu,Maize,DAP
+22,61,8,26,71,6.4,252,Silty,Rajasthan,Rice,Urea
+82,62,8,21,84,7.0,224,Silty,Gujarat,Groundnut,MOP
+86,24,68,26,72,7.0,121,Silty,Andhra Pradesh,Rice,DAP
+71,32,70,34,58,6.4,106,Sandy,Andhra Pradesh,Cotton,Balanced NPK
+99,67,39,38,87,6.6,139,Silty,Telangana,Millets,Balanced NPK
+85,44,45,30,52,5.9,198,Sandy,Punjab,Maize,Balanced NPK
+71,27,28,31,91,6.9,275,Clay,Gujarat,Maize,DAP
+60,26,12,33,78,6.0,264,Loamy,Telangana,Maize,DAP
+55,40,14,19,85,5.8,213,Sandy,Kerala,Wheat,MOP
+35,28,50,33,72,6.2,332,Silty,Gujarat,Rice,Urea
+93,55,17,29,67,5.2,72,Clay,West Bengal,Maize,MOP
+26,76,20,19,40,7.4,297,Sandy,Karnataka,Wheat,Urea
+21,22,29,21,63,7.3,200,Loamy,West Bengal,Millets,Urea
+81,42,18,23,48,6.2,289,Loamy,Telangana,Cotton,MOP
+34,50,10,40,89,6.2,250,Loamy,Rajasthan,Rice,Urea
+39,18,69,29,54,5.0,153,Clay,Tamil Nadu,Groundnut,Urea
+39,34,28,28,42,7.2,100,Sandy,Punjab,Maize,Urea
+27,27,34,30,42,6.6,310,Loamy,Andhra Pradesh,Millets,Urea
+36,6,72,19,80,7.2,220,Loamy,Punjab,Cotton,Urea
+102,61,9,36,67,5.0,324,Sandy,Rajasthan,Groundnut,MOP
+97,67,45,31,82,5.9,72,Sandy,West Bengal,Millets,Balanced NPK
+64,11,13,27,60,5.9,312,Clay,Karnataka,Groundnut,DAP
+72,65,57,28,69,6.6,108,Loamy,Tamil Nadu,Millets,Balanced NPK
+30,28,33,20,47,7.4,112,Silty,West Bengal,Cotton,Urea
+59,20,45,34,82,6.6,100,Loamy,Tamil Nadu,Rice,DAP
+43,53,20,40,68,6.9,296,Loamy,West Bengal,Millets,MOP
+29,77,69,23,41,6.1,334,Silty,Andhra Pradesh,Cotton,Urea
+104,7,5,21,43,6.4,321,Loamy,Kerala,Groundnut,DAP
+76,28,8,27,81,7.1,100,Silty,Rajasthan,Cotton,DAP
+34,39,73,22,95,7.0,265,Sandy,Haryana,Groundnut,Urea
+93,35,56,30,92,5.0,118,Loamy,Andhra Pradesh,Cotton,Lime
+17,9,47,24,56,4.6,185,Silty,Rajasthan,Millets,Urea
+41,10,45,21,92,4.9,263,Clay,Kerala,Wheat,DAP
+107,5,46,36,61,6.0,328,Sandy,Gujarat,Millets,DAP
+12,10,39,37,67,4.6,169,Sandy,Telangana,Rice,Urea
+55,59,47,36,53,5.7,157,Clay,Andhra Pradesh,Wheat,Balanced NPK
+66,36,21,33,47,6.5,204,Loamy,Andhra Pradesh,Millets,MOP
+26,5,12,27,40,6.2,237,Loamy,Rajasthan,Millets,Urea
+80,22,20,23,43,4.8,100,Clay,Karnataka,Rice,DAP
+101,33,71,24,92,4.8,69,Silty,Andhra Pradesh,Wheat,Lime
+75,64,64,21,68,5.8,307,Loamy,Punjab,Groundnut,Balanced NPK
+62,61,13,40,93,5.9,105,Clay,Andhra Pradesh,Wheat,MOP
+106,41,45,22,66,5.8,226,Sandy,Karnataka,Maize,Balanced NPK
+39,31,77,18,71,6.7,155,Clay,Karnataka,Wheat,Urea
+105,68,73,24,65,6.9,197,Loamy,Kerala,Cotton,Balanced NPK
+52,9,6,33,91,6.4,148,Clay,West Bengal,Rice,DAP
+106,56,15,24,43,6.2,259,Clay,Kerala,Maize,MOP
+71,31,68,27,43,6.9,76,Sandy,Kerala,Wheat,Balanced NPK
+18,66,27,21,62,5.4,96,Sandy,Rajasthan,Wheat,Urea
+88,20,10,36,83,7.2,234,Sandy,Rajasthan,Maize,DAP
+110,30,29,19,73,4.8,287,Clay,Karnataka,Groundnut,MOP
+55,17,39,34,47,5.0,218,Loamy,Tamil Nadu,Rice,DAP
+84,53,13,40,43,6.8,52,Clay,Karnataka,Wheat,MOP
+70,59,20,31,94,6.4,91,Clay,Tamil Nadu,Wheat,MOP
+68,44,50,33,48,6.6,123,Sandy,Kerala,Wheat,Balanced NPK
+108,24,55,24,60,5.6,288,Silty,Telangana,Millets,DAP
+17,13,32,26,47,5.1,90,Clay,Kerala,Cotton,Urea
+76,78,71,28,55,4.7,104,Clay,Andhra Pradesh,Rice,Lime
+16,73,50,31,93,5.3,314,Silty,Punjab,Cotton,Urea
+51,9,48,18,62,4.6,304,Clay,Karnataka,Wheat,DAP
+96,59,66,27,84,5.5,344,Silty,Haryana,Groundnut,Balanced NPK
+18,50,79,29,78,7.2,59,Clay,Kerala,Millets,Urea
+20,78,80,32,42,6.7,129,Clay,Gujarat,Groundnut,Urea
+101,42,38,21,49,7.1,294,Clay,Tamil Nadu,Maize,Balanced NPK
+71,11,18,24,55,6.1,216,Clay,Tamil Nadu,Rice,DAP
+111,56,70,23,76,6.2,238,Clay,Haryana,Groundnut,Balanced NPK
+71,41,19,24,87,5.8,299,Loamy,Karnataka,Wheat,MOP
+21,55,65,37,60,6.1,203,Clay,Telangana,Wheat,Urea
+58,46,21,24,83,6.3,347,Sandy,Haryana,Wheat,MOP
+118,41,10,32,49,6.5,144,Sandy,Gujarat,Wheat,MOP
+40,31,33,36,54,5.8,129,Clay,Punjab,Millets,Balanced NPK
+99,46,12,27,58,6.3,141,Loamy,West Bengal,Cotton,MOP
+17,34,18,18,55,5.5,153,Loamy,West Bengal,Cotton,Urea
+38,13,46,34,44,4.7,179,Silty,Karnataka,Rice,Urea
+43,23,31,24,57,5.1,96,Silty,Rajasthan,Millets,DAP
+102,33,30,32,94,6.9,95,Loamy,Rajasthan,Millets,Balanced NPK
+31,31,5,30,59,5.2,278,Loamy,Telangana,Rice,Urea
+110,80,50,18,55,6.2,55,Sandy,Gujarat,Wheat,Balanced NPK
+97,60,55,33,79,6.9,200,Silty,West Bengal,Groundnut,Balanced NPK
+91,26,34,29,62,7.1,237,Loamy,Andhra Pradesh,Millets,DAP
+76,33,5,37,69,7.4,145,Loamy,Telangana,Groundnut,MOP
+39,68,5,35,51,6.9,172,Clay,Gujarat,Rice,Urea
+76,50,62,25,71,4.8,145,Silty,Haryana,Maize,Lime
+27,10,71,20,62,7.2,69,Sandy,Andhra Pradesh,Cotton,Urea
+70,6,79,24,52,4.8,333,Sandy,West Bengal,Rice,DAP
+63,61,74,30,69,6.3,88,Clay,Kerala,Groundnut,Balanced NPK
+95,11,10,26,57,5.1,335,Silty,Punjab,Maize,DAP
+50,80,70,32,65,5.7,238,Silty,West Bengal,Rice,Balanced NPK
+58,26,20,32,53,5.2,334,Sandy,Haryana,Wheat,DAP
+118,50,25,40,86,4.5,50,Sandy,Kerala,Wheat,MOP
+25,58,40,25,61,7.4,321,Sandy,Kerala,Cotton,Urea
+108,9,5,20,69,4.6,319,Loamy,West Bengal,Millets,DAP
+33,47,18,37,88,4.8,110,Clay,Tamil Nadu,Maize,Urea
+108,53,24,40,72,6.9,240,Silty,West Bengal,Maize,MOP
+101,39,37,30,71,5.1,282,Silty,Punjab,Millets,Lime
+16,35,62,35,92,7.2,124,Loamy,Karnataka,Millets,Urea
+67,76,15,29,78,4.9,258,Silty,Telangana,Rice,MOP
+39,41,59,20,61,4.8,160,Sandy,Tamil Nadu,Cotton,Urea
+79,9,11,27,50,6.8,331,Silty,Karnataka,Groundnut,DAP
+43,20,59,26,69,5.3,58,Clay,Karnataka,Maize,DAP
+46,7,55,35,54,5.3,153,Sandy,Andhra Pradesh,Rice,DAP
+106,7,30,26,43,5.4,136,Sandy,West Bengal,Wheat,DAP
+21,65,36,40,82,5.6,58,Loamy,Tamil Nadu,Millets,Urea
+57,8,28,21,88,6.4,214,Sandy,Tamil Nadu,Maize,DAP
+76,13,45,20,74,5.0,350,Clay,Karnataka,Groundnut,DAP
+29,35,15,40,47,7.5,73,Clay,Tamil Nadu,Maize,Urea
+44,48,37,40,77,5.3,282,Silty,Telangana,Cotton,Lime
+114,41,68,31,57,4.8,264,Clay,Tamil Nadu,Maize,Lime
+18,34,48,20,50,7.1,247,Silty,Kerala,Groundnut,Urea
+90,62,24,30,52,6.7,109,Clay,Kerala,Cotton,MOP
+41,62,56,36,71,6.3,275,Clay,West Bengal,Maize,Balanced NPK
+18,69,66,35,61,5.5,341,Loamy,Kerala,Wheat,Urea
+19,11,17,18,92,6.0,258,Sandy,Andhra Pradesh,Groundnut,Urea
+57,12,28,26,83,4.9,201,Loamy,West Bengal,Rice,DAP
+78,26,19,20,71,5.1,192,Loamy,Haryana,Cotton,DAP
+83,70,78,30,54,6.5,110,Loamy,Kerala,Wheat,Balanced NPK
+48,28,17,24,65,6.6,304,Loamy,Gujarat,Groundnut,DAP
+58,71,29,37,44,6.6,156,Clay,Tamil Nadu,Cotton,MOP
+90,28,63,22,84,5.7,184,Loamy,Telangana,Maize,DAP
+78,24,19,33,56,5.4,306,Sandy,Telangana,Millets,DAP
+49,38,55,18,94,6.2,70,Sandy,Karnataka,Maize,Balanced NPK
+53,67,5,26,89,7.4,135,Clay,Telangana,Maize,MOP
+15,60,23,30,54,5.3,191,Clay,Telangana,Maize,Urea
+120,71,57,35,56,6.1,165,Silty,Kerala,Rice,Balanced NPK
+84,13,46,22,78,5.2,215,Clay,Rajasthan,Cotton,DAP
+114,39,79,26,81,5.6,253,Silty,Kerala,Groundnut,Balanced NPK
+27,58,75,36,77,6.8,210,Clay,Punjab,Cotton,Urea
+53,77,42,29,45,4.8,62,Loamy,West Bengal,Millets,Lime
+82,49,7,32,73,5.4,83,Clay,Haryana,Millets,MOP
+76,16,54,40,58,6.5,145,Silty,Punjab,Wheat,DAP
+27,65,74,20,40,7.1,57,Sandy,Punjab,Millets,Urea
+41,76,63,30,48,6.2,52,Sandy,Haryana,Cotton,Balanced NPK
+88,64,35,37,59,7.0,167,Sandy,West Bengal,Wheat,Balanced NPK
+20,69,26,18,69,6.2,119,Loamy,Karnataka,Wheat,Urea
+50,42,55,28,78,5.8,257,Loamy,Karnataka,Groundnut,Balanced NPK
+42,16,56,25,87,5.4,305,Clay,Haryana,Maize,DAP
+95,33,11,38,66,5.4,103,Loamy,Telangana,Rice,MOP
+21,63,67,26,89,5.7,311,Silty,Tamil Nadu,Groundnut,Urea
+57,61,77,40,46,6.9,314,Silty,Kerala,Millets,Balanced NPK
+104,31,46,21,78,6.4,274,Silty,Telangana,Wheat,Balanced NPK
+74,71,77,24,76,7.4,96,Sandy,Gujarat,Wheat,Balanced NPK
+21,17,21,18,45,4.7,148,Silty,Punjab,Maize,Urea
+66,69,60,19,87,6.8,321,Sandy,Punjab,Rice,Balanced NPK
+17,40,23,25,42,5.0,122,Loamy,Telangana,Rice,Urea
+96,28,66,29,63,7.2,249,Silty,Rajasthan,Cotton,DAP
+103,79,51,39,95,5.1,269,Loamy,Punjab,Rice,Lime
+75,70,48,26,81,6.9,197,Loamy,West Bengal,Maize,Balanced NPK
+87,53,7,36,95,6.2,319,Loamy,Punjab,Millets,MOP
+113,45,42,33,81,5.8,165,Silty,Haryana,Cotton,Balanced NPK
+52,36,45,36,50,4.7,347,Loamy,Gujarat,Cotton,Lime
+26,17,57,23,84,6.2,338,Loamy,Tamil Nadu,Millets,Urea
+92,24,73,23,88,5.8,79,Sandy,Telangana,Groundnut,DAP
+103,52,37,19,70,7.0,228,Silty,Kerala,Wheat,Balanced NPK
+43,70,45,30,68,4.9,311,Silty,West Bengal,Millets,Lime
+12,65,11,22,76,6.0,67,Clay,Haryana,Cotton,Urea
+20,50,41,29,79,5.9,139,Loamy,Karnataka,Maize,Urea
+117,51,38,40,72,6.1,198,Sandy,Gujarat,Cotton,Balanced NPK
+98,65,17,38,40,4.8,172,Clay,West Bengal,Cotton,MOP
+73,29,61,33,43,4.7,313,Clay,Telangana,Groundnut,DAP
+109,60,69,23,46,5.6,318,Clay,Rajasthan,Wheat,Balanced NPK
+20,61,38,35,61,5.0,166,Clay,West Bengal,Cotton,Urea
+63,70,59,31,62,7.3,169,Loamy,Tamil Nadu,Groundnut,Balanced NPK
+78,72,39,40,91,6.7,147,Loamy,Tamil Nadu,Millets,Balanced NPK
+42,5,12,33,55,6.4,55,Loamy,Punjab,Rice,DAP
+48,26,21,27,41,5.2,231,Clay,Haryana,Groundnut,DAP
+109,42,49,35,44,6.6,81,Loamy,West Bengal,Cotton,Balanced NPK
+90,45,6,38,78,4.8,127,Sandy,Kerala,Wheat,MOP
+119,70,68,27,59,5.4,278,Loamy,Telangana,Millets,Lime
+109,17,35,39,83,7.2,267,Loamy,Gujarat,Maize,DAP
+96,14,29,24,79,5.8,191,Silty,Kerala,Maize,DAP
+37,62,5,23,93,5.1,162,Sandy,Tamil Nadu,Cotton,Urea
+99,67,48,36,61,6.7,341,Clay,Kerala,Wheat,Balanced NPK
+27,8,26,21,71,7.4,170,Silty,West Bengal,Wheat,Urea
+46,70,40,26,91,5.8,154,Loamy,Kerala,Rice,Balanced NPK
+92,27,60,26,50,5.0,277,Loamy,Telangana,Maize,DAP
+31,66,46,33,73,5.4,333,Silty,Gujarat,Wheat,Urea
+30,73,19,39,91,6.6,340,Sandy,Gujarat,Maize,Urea
+91,35,27,26,72,6.6,330,Loamy,Gujarat,Cotton,MOP
+47,58,25,26,68,6.5,242,Clay,Tamil Nadu,Cotton,MOP
+92,5,10,22,52,6.3,125,Clay,Rajasthan,Groundnut,DAP
+76,33,45,36,60,6.7,105,Sandy,Tamil Nadu,Wheat,Balanced NPK
+101,32,56,19,94,5.7,321,Sandy,Punjab,Millets,Balanced NPK
+26,13,77,37,67,4.6,98,Clay,Telangana,Rice,Urea
+60,48,34,34,64,6.7,313,Clay,Kerala,Millets,Balanced NPK
+114,80,18,30,79,6.1,217,Silty,West Bengal,Groundnut,MOP
+71,61,77,26,46,5.5,167,Loamy,Rajasthan,Maize,Balanced NPK
+95,36,9,35,41,4.6,188,Silty,Karnataka,Rice,MOP
+116,53,38,33,57,6.4,260,Silty,Telangana,Maize,Balanced NPK
+42,20,76,23,88,6.9,208,Loamy,Haryana,Cotton,DAP
+97,6,47,39,40,7.0,56,Sandy,Gujarat,Rice,DAP
+104,50,15,38,51,4.7,300,Silty,Punjab,Rice,MOP
+52,7,62,34,44,5.2,136,Loamy,Andhra Pradesh,Rice,DAP
+120,60,43,39,49,6.5,126,Sandy,West Bengal,Cotton,Balanced NPK
+70,9,74,37,76,4.7,286,Sandy,Andhra Pradesh,Cotton,DAP
+76,57,60,35,85,6.9,179,Silty,Haryana,Groundnut,Balanced NPK
+94,16,62,31,82,4.7,299,Silty,Kerala,Millets,DAP
+85,71,24,28,90,6.4,289,Sandy,Rajasthan,Wheat,MOP
+66,9,72,23,45,5.3,182,Loamy,Andhra Pradesh,Maize,DAP
+65,61,42,38,86,6.4,337,Clay,Rajasthan,Maize,Balanced NPK
+35,23,75,27,43,5.9,167,Silty,Gujarat,Groundnut,Urea
+28,25,16,39,56,5.7,296,Clay,Rajasthan,Wheat,Urea
+84,57,5,18,95,7.4,319,Loamy,Telangana,Cotton,MOP
+95,31,24,27,87,4.9,213,Clay,Punjab,Wheat,MOP
+94,11,16,24,49,7.3,190,Sandy,Haryana,Millets,DAP
+39,35,47,32,75,7.4,309,Clay,Haryana,Millets,Urea
+27,77,75,29,90,5.0,283,Loamy,Punjab,Wheat,Urea
+86,22,9,18,70,4.9,209,Sandy,West Bengal,Millets,DAP
+108,65,76,25,74,6.4,100,Sandy,Haryana,Cotton,Balanced NPK
+53,35,62,29,62,6.6,209,Sandy,Telangana,Groundnut,Balanced NPK
+71,20,56,32,51,7.3,132,Clay,Tamil Nadu,Wheat,DAP
+76,60,77,26,58,5.9,217,Silty,Andhra Pradesh,Rice,Balanced NPK
+50,52,73,28,52,6.6,74,Silty,Gujarat,Maize,Balanced NPK
+107,25,63,32,85,4.7,164,Silty,Kerala,Rice,DAP
+54,13,33,31,65,7.4,273,Clay,Andhra Pradesh,Groundnut,DAP
+76,19,15,24,56,5.7,243,Clay,Rajasthan,Rice,DAP
+86,74,51,31,73,5.3,188,Clay,Andhra Pradesh,Rice,Lime
+96,67,48,19,53,5.9,246,Sandy,Haryana,Cotton,Balanced NPK
+71,48,29,31,70,6.7,82,Silty,Telangana,Wheat,MOP
+68,70,50,21,59,6.7,186,Clay,Gujarat,Groundnut,Balanced NPK
+61,20,23,19,93,7.2,340,Silty,Kerala,Groundnut,DAP
+87,23,30,33,58,5.5,81,Sandy,Andhra Pradesh,Wheat,DAP
+52,16,52,34,45,6.6,74,Silty,Karnataka,Millets,DAP
+58,79,69,30,79,5.6,116,Sandy,Kerala,Maize,Balanced NPK
+51,45,19,24,57,7.2,253,Loamy,Telangana,Millets,MOP
+17,30,73,38,70,5.6,254,Clay,Kerala,Groundnut,Urea
+82,37,35,26,41,5.9,95,Clay,West Bengal,Millets,Balanced NPK
+21,49,46,23,52,5.7,134,Clay,Gujarat,Cotton,Urea
+89,26,26,32,62,5.6,112,Loamy,Gujarat,Cotton,DAP
+50,12,19,19,83,4.5,86,Loamy,Andhra Pradesh,Groundnut,DAP
+59,13,15,29,56,4.8,293,Clay,Telangana,Cotton,DAP
+52,57,31,40,80,5.5,101,Loamy,Tamil Nadu,Wheat,Balanced NPK
+89,68,52,18,95,7.2,62,Silty,Andhra Pradesh,Wheat,Balanced NPK
+56,27,31,31,79,4.9,231,Silty,Telangana,Millets,DAP
+114,39,29,35,91,6.1,162,Clay,Gujarat,Millets,MOP
+97,14,52,34,82,5.6,333,Silty,Karnataka,Millets,DAP
+34,46,28,40,42,6.1,80,Loamy,Rajasthan,Cotton,Urea
+17,9,10,27,58,6.3,278,Clay,Andhra Pradesh,Cotton,Urea
+24,12,21,19,40,6.9,62,Silty,Andhra Pradesh,Millets,Urea
+114,76,18,32,65,5.9,145,Silty,Punjab,Wheat,MOP
+110,40,68,36,56,6.9,70,Sandy,Karnataka,Cotton,Balanced NPK
+72,31,20,29,86,5.3,101,Sandy,Karnataka,Rice,MOP
+69,64,36,26,54,5.5,258,Loamy,Rajasthan,Wheat,Balanced NPK
+85,57,41,26,69,5.2,334,Silty,Punjab,Cotton,Lime
+109,24,15,40,72,6.5,259,Loamy,Rajasthan,Millets,DAP
+110,51,63,23,48,4.5,265,Loamy,Punjab,Rice,Lime
+19,68,14,25,43,7.3,80,Clay,Punjab,Maize,Urea
+14,46,35,33,48,6.7,286,Loamy,Tamil Nadu,Maize,Urea
+95,59,71,28,88,6.9,200,Silty,Rajasthan,Groundnut,Balanced NPK
+104,65,52,27,68,7.0,50,Sandy,Rajasthan,Maize,Balanced NPK
+16,54,69,29,49,6.8,261,Sandy,Tamil Nadu,Groundnut,Urea
+78,62,71,33,72,5.9,180,Clay,Gujarat,Groundnut,Balanced NPK
+59,44,46,28,83,4.6,102,Silty,West Bengal,Maize,Lime
+45,69,36,35,53,7.1,148,Clay,Gujarat,Cotton,Balanced NPK
+32,54,23,22,90,6.8,123,Clay,Punjab,Cotton,Urea
+70,64,38,27,87,4.9,200,Silty,Haryana,Groundnut,Lime
+65,53,60,29,77,5.2,90,Silty,Andhra Pradesh,Wheat,Lime
+117,69,31,38,80,7.3,181,Sandy,Tamil Nadu,Groundnut,Balanced NPK
+45,11,45,31,78,5.5,236,Sandy,Gujarat,Rice,DAP
+90,65,61,29,95,5.9,169,Loamy,West Bengal,Millets,Balanced NPK
+47,24,47,40,62,7.4,238,Silty,West Bengal,Maize,DAP
+27,13,80,21,93,6.7,209,Clay,Rajasthan,Groundnut,Urea
+120,46,43,21,81,6.5,84,Loamy,Telangana,Millets,Balanced NPK
+14,44,57,24,80,6.4,310,Sandy,Haryana,Rice,Urea
+28,23,6,33,85,7.1,187,Loamy,Kerala,Maize,Urea
+44,55,64,30,90,6.5,194,Sandy,Kerala,Wheat,Balanced NPK
+87,23,33,18,77,7.5,316,Sandy,Tamil Nadu,Wheat,DAP
+112,60,25,26,60,7.2,110,Silty,Karnataka,Cotton,MOP
+65,25,14,30,93,5.7,124,Clay,Punjab,Cotton,DAP
+118,48,46,35,91,6.8,153,Sandy,Kerala,Cotton,Balanced NPK
+61,56,29,32,47,5.4,111,Sandy,Gujarat,Groundnut,MOP
+77,75,35,35,84,7.3,134,Clay,Andhra Pradesh,Rice,Balanced NPK
+32,21,59,25,57,7.4,340,Clay,Punjab,Maize,Urea
+100,10,36,35,59,5.5,101,Loamy,Karnataka,Wheat,DAP
+75,62,6,18,89,6.0,281,Loamy,Rajasthan,Wheat,MOP
+41,69,48,25,47,7.3,301,Loamy,Kerala,Groundnut,Balanced NPK
+104,55,69,19,72,7.2,55,Loamy,West Bengal,Wheat,Balanced NPK
+81,27,37,33,65,7.5,344,Sandy,Gujarat,Maize,DAP
+28,26,77,34,65,6.2,55,Silty,Karnataka,Millets,Urea
+117,30,25,20,81,5.2,207,Clay,Haryana,Maize,MOP
+58,43,50,39,94,5.4,71,Clay,Andhra Pradesh,Groundnut,Lime
+26,35,38,33,46,5.5,240,Clay,Telangana,Groundnut,Urea
+24,15,40,35,77,4.6,124,Loamy,Punjab,Groundnut,Urea
+96,40,5,36,68,5.9,160,Clay,Tamil Nadu,Cotton,MOP
+28,65,76,18,46,4.8,300,Loamy,Karnataka,Rice,Urea
+103,34,70,29,67,5.9,122,Silty,Telangana,Rice,Balanced NPK
+86,70,62,40,59,5.1,255,Clay,Tamil Nadu,Groundnut,Lime
+110,62,40,29,58,5.8,147,Sandy,Karnataka,Wheat,Balanced NPK
+67,36,65,40,76,6.3,156,Clay,Haryana,Cotton,Balanced NPK
+115,57,63,18,40,6.2,269,Sandy,Rajasthan,Cotton,Balanced NPK
+82,21,77,22,66,7.5,117,Clay,Haryana,Maize,DAP
+53,78,29,27,95,5.1,330,Sandy,Andhra Pradesh,Cotton,MOP
+18,24,55,23,94,7.1,93,Clay,Telangana,Millets,Urea
+111,77,34,37,60,6.6,271,Loamy,Rajasthan,Maize,Balanced NPK
+24,69,29,37,67,5.7,316,Sandy,Gujarat,Maize,Urea
+86,36,32,22,91,7.0,103,Loamy,Haryana,Rice,Balanced NPK
+60,56,38,30,44,6.8,243,Clay,Punjab,Cotton,Balanced NPK
+74,26,23,23,73,5.9,192,Silty,Punjab,Rice,DAP
+56,78,34,23,72,5.8,189,Silty,Kerala,Groundnut,Balanced NPK
+93,71,15,36,68,7.2,105,Sandy,West Bengal,Groundnut,MOP
+82,38,9,26,90,4.8,257,Clay,West Bengal,Maize,MOP
+57,43,68,30,41,7.4,54,Clay,Karnataka,Groundnut,Balanced NPK
+42,69,56,39,41,6.7,224,Clay,Telangana,Groundnut,Balanced NPK
+41,68,54,23,62,6.2,312,Clay,Telangana,Rice,Balanced NPK
+52,77,50,31,72,6.2,262,Clay,Andhra Pradesh,Rice,Balanced NPK
+36,12,36,25,45,5.2,76,Silty,Tamil Nadu,Rice,Urea
+89,72,35,36,49,5.9,99,Silty,Tamil Nadu,Wheat,Balanced NPK
+113,56,55,32,81,5.0,118,Silty,Kerala,Millets,Lime
+21,55,32,32,90,6.0,182,Clay,Punjab,Millets,Urea
+16,55,77,18,40,5.8,337,Sandy,Telangana,Millets,Urea
+15,39,5,33,78,7.0,54,Loamy,Punjab,Millets,Urea
+22,46,23,23,66,7.0,197,Clay,West Bengal,Millets,Urea
+112,32,69,40,63,4.7,281,Clay,Karnataka,Wheat,Lime
+103,75,69,36,57,4.7,178,Sandy,Andhra Pradesh,Wheat,Lime
+45,38,47,22,47,5.7,210,Silty,Gujarat,Wheat,Balanced NPK
+42,28,73,37,55,7.4,91,Clay,Haryana,Rice,DAP
+73,34,20,38,61,5.3,334,Clay,Karnataka,Wheat,MOP
+11,10,21,32,88,6.1,305,Sandy,West Bengal,Maize,Urea
+32,56,19,33,88,5.9,101,Silty,Tamil Nadu,Wheat,Urea
+113,6,31,19,51,5.9,279,Loamy,West Bengal,Cotton,DAP
+71,72,6,23,61,5.2,102,Silty,Rajasthan,Maize,MOP
+63,71,77,31,64,6.7,83,Clay,Punjab,Cotton,Balanced NPK
+68,19,43,24,83,5.2,250,Loamy,Gujarat,Millets,DAP
+56,6,37,37,51,7.4,193,Silty,Gujarat,Groundnut,DAP
+28,32,52,24,89,4.9,308,Clay,Gujarat,Millets,Urea
+48,50,36,25,67,6.8,252,Silty,Haryana,Cotton,Balanced NPK
+54,43,20,29,49,5.4,143,Loamy,Karnataka,Wheat,MOP
+37,59,27,25,89,5.8,243,Silty,Telangana,Rice,Urea
+107,36,9,34,44,6.7,227,Clay,Haryana,Cotton,MOP
+57,16,59,29,41,6.7,73,Silty,Haryana,Millets,DAP
+37,64,30,25,47,5.0,195,Sandy,West Bengal,Maize,Urea
+66,26,62,21,56,6.6,202,Clay,Punjab,Groundnut,DAP
+76,21,73,23,83,7.0,267,Clay,Karnataka,Maize,DAP
+117,24,27,34,70,6.2,63,Silty,Haryana,Maize,DAP
+41,35,38,37,74,7.1,121,Loamy,Punjab,Groundnut,Balanced NPK
+11,48,71,24,74,5.6,240,Sandy,Telangana,Maize,Urea
+86,65,77,24,40,7.4,341,Loamy,Punjab,Groundnut,Balanced NPK
+48,35,34,37,41,5.3,180,Loamy,West Bengal,Maize,Lime
+67,37,44,33,66,4.5,154,Clay,Gujarat,Groundnut,Lime
+67,66,29,35,56,5.6,273,Loamy,Tamil Nadu,Groundnut,MOP
+20,43,18,25,83,5.4,128,Loamy,West Bengal,Maize,Urea
+81,17,30,39,70,5.7,233,Silty,Gujarat,Wheat,DAP
+60,8,29,31,95,6.9,339,Silty,Gujarat,Groundnut,DAP
+12,14,41,40,74,6.7,85,Loamy,Gujarat,Rice,Urea
+16,31,9,24,49,4.8,216,Loamy,Telangana,Groundnut,Urea
+64,11,41,33,57,7.1,235,Loamy,Gujarat,Millets,DAP
+45,5,34,21,44,5.8,131,Silty,Punjab,Rice,DAP
+34,74,68,21,89,5.5,288,Sandy,Karnataka,Rice,Urea
+44,37,28,22,62,6.8,252,Clay,Andhra Pradesh,Groundnut,MOP
+73,47,70,21,45,6.0,235,Silty,Gujarat,Maize,Balanced NPK
+88,76,56,40,42,4.6,104,Loamy,Kerala,Rice,Lime
+26,6,34,30,41,6.1,59,Sandy,Andhra Pradesh,Groundnut,Urea
+117,76,59,39,68,6.9,65,Clay,Telangana,Maize,Balanced NPK
+30,9,55,20,55,5.5,149,Clay,West Bengal,Rice,Urea
+115,19,12,37,91,6.2,243,Clay,Rajasthan,Wheat,DAP
+14,12,17,18,66,6.6,257,Clay,Punjab,Millets,Urea
+40,74,40,35,46,5.6,195,Silty,Gujarat,Rice,Balanced NPK
+21,11,66,40,43,5.6,347,Loamy,Rajasthan,Wheat,Urea
+93,31,53,30,78,5.0,180,Silty,Haryana,Cotton,Lime
+44,71,13,38,72,5.9,107,Loamy,Karnataka,Maize,MOP
+86,33,46,18,56,6.6,178,Loamy,Kerala,Rice,Balanced NPK
+47,61,22,30,66,4.6,242,Loamy,Telangana,Wheat,MOP
+106,22,36,28,85,5.0,103,Sandy,Haryana,Wheat,DAP
+63,56,57,23,88,6.0,59,Loamy,Punjab,Maize,Balanced NPK
+86,51,43,32,69,5.0,238,Silty,Rajasthan,Wheat,Lime
+98,64,72,40,51,6.0,123,Clay,Gujarat,Maize,Balanced NPK
+63,18,59,20,75,7.5,127,Sandy,Tamil Nadu,Millets,DAP
+27,44,7,31,53,5.5,174,Loamy,Gujarat,Groundnut,Urea
+30,57,77,32,69,6.6,217,Loamy,Gujarat,Maize,Urea
+119,53,11,38,54,5.1,171,Silty,Andhra Pradesh,Cotton,MOP
+31,69,79,29,74,5.6,268,Silty,Gujarat,Groundnut,Urea
+44,24,31,22,41,7.4,308,Silty,Andhra Pradesh,Rice,DAP
+33,25,20,38,51,7.0,127,Loamy,Punjab,Cotton,Urea
+30,8,21,26,86,7.0,253,Clay,Karnataka,Rice,Urea
+68,25,12,36,53,5.2,144,Loamy,Haryana,Maize,DAP
+41,80,68,33,68,5.4,108,Silty,Gujarat,Rice,Lime
+13,9,27,34,74,7.0,231,Silty,Telangana,Millets,Urea
+80,63,58,24,53,4.8,185,Silty,Kerala,Maize,Lime
+41,31,30,29,52,7.5,56,Clay,Kerala,Rice,Balanced NPK
+113,9,51,21,42,5.9,228,Sandy,Gujarat,Wheat,DAP
+116,50,37,18,86,6.0,62,Loamy,Gujarat,Millets,Balanced NPK
+70,22,16,21,66,5.6,84,Loamy,Gujarat,Maize,DAP
+101,34,69,24,75,6.3,295,Clay,Karnataka,Wheat,Balanced NPK
+89,72,73,32,84,6.8,337,Sandy,Karnataka,Wheat,Balanced NPK
+96,47,70,35,63,6.5,281,Silty,Telangana,Wheat,Balanced NPK
+82,63,24,19,63,5.4,260,Silty,Punjab,Wheat,MOP
+13,30,13,23,54,6.8,339,Sandy,Tamil Nadu,Millets,Urea
+37,15,78,23,82,7.4,315,Loamy,Andhra Pradesh,Groundnut,Urea
+109,15,67,33,91,5.1,247,Loamy,Tamil Nadu,Maize,DAP
+71,75,19,29,43,6.2,225,Silty,Kerala,Millets,MOP
+79,57,54,28,80,7.1,110,Sandy,West Bengal,Cotton,Balanced NPK
+89,20,52,19,51,5.0,341,Clay,Kerala,Rice,DAP
+96,75,12,29,74,6.2,137,Loamy,Haryana,Maize,MOP
+53,58,55,36,94,5.4,327,Loamy,Rajasthan,Cotton,Lime
+71,8,50,35,51,7.4,291,Sandy,Andhra Pradesh,Maize,DAP
+87,34,9,34,90,4.6,324,Clay,Punjab,Cotton,MOP
+13,55,17,26,94,6.6,96,Sandy,Punjab,Cotton,Urea
+40,16,14,31,42,7.4,275,Loamy,Haryana,Wheat,DAP
+55,69,50,40,69,6.4,108,Sandy,Gujarat,Cotton,Balanced NPK
+27,16,71,21,60,6.2,344,Clay,Haryana,Millets,Urea
+117,58,55,22,75,5.0,196,Sandy,Telangana,Groundnut,Lime
+21,55,64,40,83,7.0,315,Sandy,West Bengal,Wheat,Urea
+112,23,11,24,57,5.7,65,Loamy,Gujarat,Cotton,DAP
+37,70,27,39,81,6.1,223,Silty,Tamil Nadu,Millets,Urea
+32,43,48,22,74,6.8,342,Sandy,Tamil Nadu,Maize,Urea
+17,19,12,33,43,7.1,239,Loamy,Punjab,Wheat,Urea
+113,27,58,18,67,6.9,326,Sandy,Tamil Nadu,Rice,DAP
+62,80,56,38,82,7.4,346,Sandy,Gujarat,Cotton,Balanced NPK
+92,49,52,19,76,6.5,281,Loamy,Tamil Nadu,Groundnut,Balanced NPK
+45,5,38,37,56,5.0,325,Silty,West Bengal,Cotton,DAP
+20,39,36,24,89,4.6,272,Silty,Punjab,Millets,Urea
+101,21,46,25,80,4.9,114,Sandy,West Bengal,Millets,DAP
+74,40,65,30,49,6.0,319,Silty,Gujarat,Wheat,Balanced NPK
+18,48,73,21,44,5.2,252,Silty,Kerala,Cotton,Urea
+78,41,9,34,92,6.5,151,Clay,Tamil Nadu,Millets,MOP
+11,22,8,24,88,7.1,64,Loamy,Kerala,Millets,Urea
+66,15,51,31,49,5.2,97,Clay,Tamil Nadu,Wheat,DAP
+120,77,50,24,91,5.0,308,Clay,Karnataka,Millets,Lime
+91,80,79,27,61,7.2,82,Clay,Tamil Nadu,Millets,Balanced NPK
+73,33,56,29,62,5.2,204,Silty,Tamil Nadu,Rice,Lime
+96,80,13,31,71,6.4,288,Sandy,Telangana,Groundnut,MOP
+87,25,58,37,59,6.4,89,Clay,Karnataka,Millets,DAP
+78,12,16,21,48,6.5,296,Sandy,Gujarat,Wheat,DAP
+94,75,42,27,64,5.3,93,Clay,West Bengal,Rice,Lime
+41,46,23,18,84,4.7,240,Clay,Gujarat,Rice,MOP
+85,23,75,32,57,5.7,133,Clay,Andhra Pradesh,Groundnut,DAP
+87,73,61,33,75,6.1,153,Silty,Tamil Nadu,Wheat,Balanced NPK
+26,72,46,27,45,4.8,242,Clay,Punjab,Wheat,Urea
+41,72,80,26,67,6.7,307,Silty,Telangana,Cotton,Balanced NPK
+75,11,54,33,65,7.1,121,Loamy,Rajasthan,Rice,DAP
+101,13,46,29,58,6.4,316,Loamy,West Bengal,Rice,DAP
+64,30,74,32,47,5.6,318,Sandy,Punjab,Millets,Balanced NPK
+33,26,44,34,65,7.0,323,Silty,West Bengal,Rice,Urea
+104,13,11,32,87,6.8,282,Sandy,Kerala,Wheat,DAP
+85,35,9,32,72,6.9,156,Clay,Haryana,Wheat,MOP
+46,31,11,33,77,5.7,242,Clay,West Bengal,Wheat,MOP
+11,69,13,39,67,5.6,286,Loamy,Karnataka,Groundnut,Urea
+38,5,79,18,80,5.1,200,Loamy,Gujarat,Millets,Urea
+60,20,6,19,68,7.1,242,Sandy,Kerala,Rice,DAP
+54,31,65,27,65,7.4,172,Silty,Punjab,Maize,Balanced NPK
+37,62,11,38,75,6.7,114,Sandy,Andhra Pradesh,Rice,Urea
