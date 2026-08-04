@@ -1,228 +1,213 @@
+# 🌱 Soil Health Analyzer
 
-🌱 Fertilizer Soil Health Analyzer
-📌 Project Overview
+A Machine Learning-based web application that analyzes soil health using soil parameters and recommends suitable fertilizers to improve crop productivity and soil fertility.
 
-The Fertilizer Soil Health Analyzer is a smart agriculture application that helps farmers and agricultural professionals analyze soil health and receive fertilizer recommendations based on soil nutrient values.
+## Project Overview
 
-The system evaluates important soil parameters such as Nitrogen (N), Phosphorus (P), Potassium (K), pH, Moisture, Temperature, and Humidity. Based on these values, it predicts the most suitable fertilizer and provides suggestions to improve soil fertility.
+The Soil Health Analyzer predicts the most suitable fertilizer based on soil nutrient values such as Nitrogen (N), Phosphorus (P), Potassium (K), pH, moisture, temperature, humidity, and rainfall. The application uses a trained Machine Learning model to provide quick and accurate recommendations through a web interface.
 
-🎯 Objectives
-Analyze soil nutrient levels.
-Detect nutrient deficiencies.
-Recommend suitable fertilizers.
-Improve crop productivity.
-Reduce unnecessary fertilizer usage.
-Promote sustainable farming.
-✨ Features
-🌱 Soil Health Analysis
-Analyze NPK values
-Check soil pH
-Measure moisture
-Temperature analysis
-Humidity analysis
-🧪 Fertilizer Recommendation
-Predict best fertilizer
-Nutrient deficiency detection
-Quantity recommendation
-Organic fertilizer suggestions
-📊 Reports
-Soil Health Score
-Nutrient Status
-Recommendations
-Download Report (PDF)
-👤 User Management
-User Registration
-Login
-Profile Management
-Previous Analysis History
-🛠 Technology Stack
-Category	Technology
-Frontend	HTML5, CSS3, JavaScript
-Backend	Python
-Framework	Flask
-Machine Learning	Scikit-learn
-Database	SQLite / MySQL
-Data Analysis	Pandas, NumPy
-Visualization	Matplotlib, Plotly
-Deployment	Render / Railway / Heroku
-📁 Project Structure
-Fertilizer-Soil-Health-Analyzer/
+## Features
+
+- Soil health analysis
+- Fertilizer recommendation
+- Crop recommendation (optional)
+- User-friendly web interface
+- Machine Learning-based prediction
+- Fast and accurate results
+
+## Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- Python
+- Flask
+
+### Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
+
+### Model Storage
+- Joblib
+
+### Tools
+- VS Code
+- Git
+- GitHub
+
+## Project Structure
+
+```text
+Soil-Health-Analyzer/
 │
 ├── app.py
+├── train.py
+├── dataset.csv
+├── model.pkl
 ├── requirements.txt
 ├── README.md
-├── config.py
-│
-├── models/
-│   ├── fertilizer_model.pkl
-│   ├── soil_model.pkl
-│   └── scaler.pkl
-│
-├── dataset/
-│   ├── soil_data.csv
-│   ├── fertilizer.csv
-│   └── crop_data.csv
-│
-├── static/
-│   ├── css/
-│   │   └── style.css
-│   ├── js/
-│   │   └── script.js
-│   ├── images/
-│   └── icons/
 │
 ├── templates/
 │   ├── index.html
-│   ├── login.html
-│   ├── register.html
-│   ├── dashboard.html
-│   ├── analyze.html
-│   ├── result.html
-│   ├── history.html
-│   └── report.html
+│   └── result.html
 │
-├── database/
-│   └── soil_health.db
+├── static/
+│   ├── style.css
+│   └── script.js
 │
-├── utils/
-│   ├── prediction.py
-│   ├── preprocessing.py
-│   ├── recommendation.py
-│   └── report_generator.py
-│
-├── uploads/
-│
-├── reports/
-│
-├── screenshots/
-│
-└── docs/
-    ├── Project_Report.pdf
-    └── Presentation.pptx
-⚙️ System Workflow
-User Login
-      │
-      ▼
-Enter Soil Parameters
-      │
-      ▼
-Data Validation
-      │
-      ▼
-Machine Learning Prediction
-      │
-      ▼
-Soil Health Analysis
-      │
-      ▼
-Fertilizer Recommendation
-      │
-      ▼
-Generate Report
-      │
-      ▼
-Store Analysis History
-🧠 Machine Learning Process
-Collect soil dataset.
-Clean and preprocess data.
-Handle missing values.
-Feature scaling.
-Train ML model.
-Evaluate model accuracy.
-Save trained model (.pkl).
-Integrate with Flask application.
-Predict fertilizer recommendations.
-📋 Input Parameters
-Parameter	Description
-Nitrogen (N)	Nitrogen level
-Phosphorus (P)	Phosphorus level
-Potassium (K)	Potassium level
-pH	Soil acidity/alkalinity
-Moisture	Soil moisture percentage
-Temperature	Environmental temperature
-Humidity	Relative humidity
-Crop Type	Selected crop
-📈 Output
+└── images/
+```
 
-The system provides:
+## Dataset
 
-Soil Health Score
-Soil Condition
-Nutrient Deficiency
-Recommended Fertilizer
-Organic Alternatives
-Improvement Tips
-Future Care Recommendations
-🗄 Database Tables
-Users
-User ID
-Name
-Email
-Password
-Soil Analysis
-Analysis ID
-User ID
-Date
-N
-P
-K
-pH
-Moisture
-Temperature
-Humidity
-Crop
-Recommended Fertilizer
-Soil Score
-🚀 Installation
-git clone https://github.com/username/Fertilizer-Soil-Health-Analyzer.git
+The dataset contains the following attributes:
 
-cd Fertilizer-Soil-Health-Analyzer
+- Nitrogen (N)
+- Phosphorus (P)
+- Potassium (K)
+- Temperature
+- Humidity
+- Moisture
+- Rainfall
+- Soil pH
+- Soil Type
+- Crop Type
+- Fertilizer
 
+## Workflow
+
+1. Load Dataset
+2. Data Preprocessing
+3. Feature Selection
+4. Train Machine Learning Model
+5. Evaluate Model
+6. Save Model
+7. Deploy with Flask
+8. Predict Fertilizer
+
+## Machine Learning Algorithm
+
+Random Forest Classifier
+
+## Data Preprocessing
+
+- Handle missing values
+- Remove duplicate records
+- Label Encoding
+- Train-Test Split
+- Feature Scaling (if required)
+
+## Input Parameters
+
+- Nitrogen
+- Phosphorus
+- Potassium
+- Temperature
+- Humidity
+- Moisture
+- Rainfall
+- Soil pH
+
+## Output
+
+- Recommended Fertilizer
+- Soil Health Status
+- Crop Recommendation
+
+## System Architecture
+
+```text
+User
+  │
+  ▼
+Web Interface
+  │
+  ▼
+Flask Backend
+  │
+  ▼
+Machine Learning Model
+  │
+  ▼
+Prediction
+  │
+  ▼
+Result
+```
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/Soil-Health-Analyzer.git
+```
+
+Move to the project folder
+
+```bash
+cd Soil-Health-Analyzer
+```
+
+Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
+Run the application
+
+```bash
 python app.py
+```
 
-Open:
+Open the application in your browser
 
-http://127.0.0.1:5000
-📸 Screenshots
-Home Page
-Login Page
-Dashboard
-Soil Analysis Form
-Prediction Result
-Soil Report
-History Page
-🔮 Future Enhancements
-IoT sensor integration
-Real-time soil monitoring
-Weather API integration
-Satellite imagery support
-AI chatbot for farmers
-Mobile application
-Voice assistance in regional languages
-SMS alerts and notifications
-Crop disease prediction
-Fertilizer price comparison
-🎯 Advantages
-Saves farmers' time.
-Improves fertilizer efficiency.
-Reduces soil degradation.
-Increases crop yield.
-Minimizes fertilizer waste.
-Supports precision agriculture.
-User-friendly interface.
-Fast and accurate recommendations.
-📚 Applications
-Agriculture
-Smart Farming
-Research Institutes
-Agricultural Universities
-Government Agriculture Departments
-Fertilizer Companies
-Precision Farming Projects
-👨‍💻 Team
-Project Name: Fertilizer Soil Health Analyzer
-Domain: Agriculture Technology (AgriTech)
-📄 License
-This project is intended for educational and research purposes. You may modify and extend it for learning or academic use
+```text
+http://127.0.0.1:5000/
+```
+
+## Requirements
+
+```text
+Flask
+pandas
+numpy
+scikit-learn
+joblib
+```
+## Applications
+
+- Smart Agriculture
+- Precision Farming
+- Fertilizer Recommendation
+- Soil Testing Laboratories
+- Agricultural Research
+- Farmer Advisory Systems
+
+## Future Enhancements
+
+- Mobile Application
+- Weather API Integration
+- IoT Sensor Integration
+- Cloud Deployment
+- GPS-Based Recommendations
+- Deep Learning Models
+- Multi-language Support
+- Real-time Soil Monitoring
+
+## License
+This project is licensed under the MIT License.
+## Author
+**VyshnaviReddy**
+- Python
+- SQL
+- Machine Learning
+- Flask
+- HTML
+- CSS
+
